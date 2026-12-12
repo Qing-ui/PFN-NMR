@@ -1,0 +1,4 @@
+/* Native UI rendering; no size, weight, opacity or scaling overrides. */
+:root{font-family:"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif}
+html:lang(en){font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+body,button,input,select,textarea{font-family:inherit;font-synthesis:none;text-rendering:auto;text-shadow:none}

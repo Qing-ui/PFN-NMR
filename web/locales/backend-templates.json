@@ -1,0 +1,329 @@
+[
+  {
+    "parts": [
+      "第",
+      "行需有3列：δC、碳类型、关联δH；用制表符或逗号分列"
+    ],
+    "file": "atomic.py",
+    "line": 75
+  },
+  {
+    "parts": [
+      "第",
+      "行碳类型需为C、CH、CH2、CH3或未知"
+    ],
+    "file": "atomic.py",
+    "line": 77
+  },
+  {
+    "parts": [
+      "第",
+      "行δC必须是有限数值"
+    ],
+    "file": "atomic.py",
+    "line": 80
+  },
+  {
+    "parts": [
+      "第",
+      "行关联氢过多，请检查列分隔"
+    ],
+    "file": "atomic.py",
+    "line": 85
+  },
+  {
+    "parts": [
+      "",
+      "应为逐行数组，每行格式为",
+      ""
+    ],
+    "file": "atomic.py",
+    "line": 31
+  },
+  {
+    "parts": [
+      "第",
+      "行δC不是数值"
+    ],
+    "file": "atomic.py",
+    "line": 79
+  },
+  {
+    "parts": [
+      "第",
+      "行δH格式无效；多个位移用分号分隔，等价氢可写1.20×3"
+    ],
+    "file": "atomic.py",
+    "line": 88
+  },
+  {
+    "parts": [
+      "第",
+      "行δH必须是有限数值"
+    ],
+    "file": "atomic.py",
+    "line": 90
+  },
+  {
+    "parts": [
+      "",
+      "个类别的独立Calibration结构组少于",
+      "个"
+    ],
+    "file": "calibration.py",
+    "line": 60
+  },
+  {
+    "parts": [
+      "本机校准预算为",
+      "行；当前",
+      "行，需另建明确的校准划分"
+    ],
+    "file": "calibration.py",
+    "line": 63
+  },
+  {
+    "parts": [
+      "",
+      "条记录所在结构组跨Context／校准／评估角色，请修正原划分。"
+    ],
+    "file": "datasets.py",
+    "line": 149
+  },
+  {
+    "parts": [
+      "只有",
+      "条合格记录，导入至少需要2条。"
+    ],
+    "file": "datasets.py",
+    "line": 150
+  },
+  {
+    "parts": [
+      "样本ID重复，记录序号",
+      "（共",
+      "条）；重复ID的记录均排除，请修正原文件"
+    ],
+    "file": "datasets.py",
+    "line": 96
+  },
+  {
+    "parts": [
+      "独立Calibration阳性和阴性各需至少",
+      "个结构组；保留0.5"
+    ],
+    "file": "decisions.py",
+    "line": 46
+  },
+  {
+    "parts": [
+      "独立Calibration超过本机",
+      "行预算，需明确调整划分"
+    ],
+    "file": "decisions.py",
+    "line": 129
+  },
+  {
+    "parts": [
+      "缺少",
+      ""
+    ],
+    "file": "doctor.py",
+    "line": 21
+  },
+  {
+    "parts": [
+      "",
+      "需要",
+      "，当前",
+      ""
+    ],
+    "file": "doctor.py",
+    "line": 22
+  },
+  {
+    "parts": [
+      "",
+      "需要",
+      "，当前",
+      ""
+    ],
+    "file": "model_registry.py",
+    "line": 80
+  },
+  {
+    "parts": [
+      "样本",
+      "只接受sample_id、carbon_rows、proton_rows；不能包含结构、标签或原子目标"
+    ],
+    "file": "nmr_input.py",
+    "line": 22
+  },
+  {
+    "parts": [
+      "样本",
+      "名称需非空、不超过200字且互不重复"
+    ],
+    "file": "nmr_input.py",
+    "line": 25
+  },
+  {
+    "parts": [
+      "",
+      "需要至少一个已观测碳峰"
+    ],
+    "file": "nmr_input.py",
+    "line": 34
+  },
+  {
+    "parts": [
+      "",
+      "的内部关联编号需为绝对值不超过16777215的整数，避免固定float32协议混淆编号"
+    ],
+    "file": "nmr_input.py",
+    "line": 38
+  },
+  {
+    "parts": [
+      "",
+      "的碳共振关联编号重复；相同位移的不同共振应保留不同编号"
+    ],
+    "file": "nmr_input.py",
+    "line": 40
+  },
+  {
+    "parts": [
+      "",
+      "的关联氢引用了不存在的碳峰"
+    ],
+    "file": "nmr_input.py",
+    "line": 42
+  },
+  {
+    "parts": [
+      "",
+      "的碳类型需为-1未知或0／1／2／3"
+    ],
+    "file": "nmr_input.py",
+    "line": 44
+  },
+  {
+    "parts": [
+      "",
+      "的",
+      "应为逐行数组，每行",
+      "个数值"
+    ],
+    "file": "nmr_input.py",
+    "line": 30
+  },
+  {
+    "parts": [
+      "",
+      "的",
+      "需为固定float32协议可表示的有限数值，不能用布尔值或字符串代替位移"
+    ],
+    "file": "nmr_input.py",
+    "line": 32
+  },
+  {
+    "parts": [
+      "",
+      "的Calibration超过512行预算"
+    ],
+    "file": "service.py",
+    "line": 410
+  },
+  {
+    "parts": [
+      "目标集合第",
+      "项（",
+      "）：",
+      ""
+    ],
+    "translate_values": [
+      2
+    ],
+    "file": "target_sets.py",
+    "line": 1
+  },
+  {
+    "parts": [
+      "当前任务仅支持CH₀；所选目标必须有可观测碳类型0：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "CH₀目标需要0个已观测氢的关联记录；等价氢可有相同位移，不能把单个HSQC交叉峰当作完整氢计数：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "当前任务仅支持CH；所选目标必须有可观测碳类型1：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "CH目标需要1个已观测氢的关联记录；等价氢可有相同位移，不能把单个HSQC交叉峰当作完整氢计数：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "当前任务仅支持CH₂；所选目标必须有可观测碳类型2：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "CH₂目标需要2个已观测氢的关联记录；等价氢可有相同位移，不能把单个HSQC交叉峰当作完整氢计数：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "当前任务仅支持CH₃；所选目标必须有可观测碳类型3：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "CH₃目标需要3个已观测氢的关联记录；等价氢可有相同位移，不能把单个HSQC交叉峰当作完整氢计数：",
+      ""
+    ]
+  },
+  {
+    "parts": [
+      "SMILES 原子映射号重复：",
+      " · ",
+      ""
+    ],
+    "file": "private_atomic.py"
+  },
+  {
+    "parts": [
+      "碳峰 ID 没有对应的 SMILES 碳原子映射号：",
+      " · ",
+      ""
+    ],
+    "file": "private_atomic.py"
+  },
+  {
+    "parts": [
+      "碳峰类型与对应的 SMILES 碳原子不一致：",
+      " · ",
+      ""
+    ],
+    "file": "private_atomic.py"
+  },
+  {
+    "parts": [
+      "逐碳分类需要至少两个有 Context 峰的环境；当前可用环境：",
+      ""
+    ],
+    "file": "private_atomic.py"
+  }
+]

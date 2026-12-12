@@ -1,0 +1,43 @@
+{
+  "model_id": "fragment_final_0519f99bf21f",
+  "label": "Fragment specialist",
+  "adapter": "tabpfn_v3_context_checkpoint_v1",
+  "model_version": "V3",
+  "context_required": true,
+  "native_single_label_class_limit": 160,
+  "tabpfn_package": "8.0.8",
+  "torch_package": "2.8.0",
+  "checkpoint": {
+    "project_relative_path": "models/final_20261118/tabpfn-v3-fragment-7809e4d2835953a2271b0183892077fb9c6dcd5f31c783612bc9bb48335d5322.ckpt",
+    "sha256": "7809e4d2835953a2271b0183892077fb9c6dcd5f31c783612bc9bb48335d5322",
+    "byte_size": 212804739
+  },
+  "compatibility": {
+    "context_contracts": [
+      {
+        "entity": "molecule",
+        "target_kind": "multilabel",
+        "feature_schema_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "feature_protocol_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "variants": [
+          "full",
+          "no_c_type_full",
+          "no_hsqc",
+          "c_shift_only",
+          "hsqc_only"
+        ],
+        "preprocessing": "context_mask_v1",
+        "manyclass": false
+      }
+    ]
+  },
+  "deployment": {
+    "role": "fragment",
+    "priority": 100
+  },
+  "provenance": {
+    "kind": "fine_tuned",
+    "training_run": "released-checkpoint"
+  },
+  "specialist_slot": "M2"
+}

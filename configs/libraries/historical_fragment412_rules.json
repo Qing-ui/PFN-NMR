@@ -1,0 +1,49 @@
+{
+  "algorithm": "recovered_ring_safe_induced_v1",
+  "label_source": "original 412 frozen train-support dictionary",
+  "original_rdkit_version": "2025.09.3",
+  "vocabulary_sha256": "1f6dcce9bbf53bd2fb6745f93e91cde413183cc3095e4e90bfa06418d022db90",
+  "original_files": {
+    "ring_safe_fragment_engine_v2.py": "9ea72542334559131a172de0b71fab42ccb4e42e7faa4052fbb5ed964d7cc4d8",
+    "run_coconut_ring_safe_full_v3.py": "e0328fe13e6adb729636fe6b569a6410780298ffa0f2d6e4f71091b7fc3eb304",
+    "build_fragment412_multilabel_shared_v3.py": "508393395664a4b5d88db44f22c6ac6b3703cc00a8be5e9c9022f289d22bf843",
+    "audit_fragment412_multilabel_shared_v3.py": "3db53b8f05b3ab9253e57957a7fdb2778c0c562c8b0fde21315722a6a525c8b4",
+    "protocol.json": "c0d91102233685c2f828176074b29d83c6313a592604e63114bd82d0e9c5f38b",
+    "summary.json": "90225ecb251ce2451c683296ff251d519433972487a23f3cfd4bfb29dc9a2320"
+  },
+  "pure_function_ast_sha256": {
+    "ring_systems": "fe890b57941274ef0ded0254256e66b7914142c653a2d5593f2d96516e1eb1fa",
+    "ring_safe": "e0c4dc0da8b8cae154b677a76f39d051d2ced828b851454565daef9c674ed972",
+    "blocks": "7fc4261552eed49dc6c9048b8c13f46f9eb8c526669e2e05295a73b8459e2f20",
+    "induced_graph": "718b2202019fd1286bddd1a5cff6bef45f7a2bb5d5ed0d9dacc3c066226410fd",
+    "graph_key": "23e8a83a4f7eeea942ea1ace2bfb6cb3a6c73fcb85da8cde2a3de451152cf76b",
+    "query_from_key": "d929a3ddfa1cf6065c8e3e4eb1ae85108299e8de9093627421f60163b3820cbf",
+    "boundary": "383d91c2ac0a1c8d8a1ea14ca917d00925b7912818facfd2097a0845e28a3561",
+    "heavy_atom_graph_from_smiles": "4be03797d5664f9be3b19dff630c061f38916b756a1bfe3bbf674f550f4d87c1",
+    "enumerate_molecule": "9c7b2d7f49fb29d386c59ea234e7905f3b9b72cb9aebc7510e3f65730f2671f5"
+  },
+  "bounds": {
+    "dictionary_heavy_atoms": [
+      2,
+      10
+    ],
+    "min_train_molecule_support": 5000,
+    "maximum_occurrences_per_molecule": 250000,
+    "seconds_guard": 180
+  },
+  "identity": [
+    "element",
+    "formal_charge",
+    "aromaticity",
+    "internal_bond_types"
+  ],
+  "ignored_in_identity": [
+    "hydrogen",
+    "isotopes",
+    "stereochemistry",
+    "external_substitution"
+  ],
+  "ring_rule": "cyclic-bond connected components remain whole; bridge bonds between otherwise separate rings do not merge systems",
+  "execution": "known-reference preparation only; not called for unknown Query or online feature retrieval",
+  "status": "pure graph rules restored; full frozen412 task indexing and model/UI integration remain pending"
+}

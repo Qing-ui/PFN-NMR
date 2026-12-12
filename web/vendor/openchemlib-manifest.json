@@ -1,0 +1,9 @@
+{
+  "package": "openchemlib",
+  "version": "9.25.1",
+  "registry_integrity": "sha512-nt/apU8pSAH55WmWgUR5CBw61LfL7/barRRAbn2qm4G6Q/9xdW33o5tHzgQDCeaHMyQdr03R1aJiJjvpZA6AUw==",
+  "source": "https://github.com/cheminfo/openchemlib-js",
+  "license": "BSD-3-Clause",
+  "file_sha256": "6c4e3e30f6b13f1cdfbf200a85556ec432ac02a344a985530c5b08297e6d0b30",
+  "runtime_network": "none; served from local project"
+}

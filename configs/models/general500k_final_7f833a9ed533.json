@@ -1,0 +1,72 @@
+{
+  "model_id": "general500k_final_7f833a9ed533",
+  "label": "General model · 500k",
+  "adapter": "tabpfn_v3_context_checkpoint_v1",
+  "model_version": "V3",
+  "context_required": true,
+  "native_single_label_class_limit": 160,
+  "tabpfn_package": "8.0.8",
+  "torch_package": "2.8.0",
+  "checkpoint": {
+    "project_relative_path": "models/final_20261118/tabpfn-v3-general500k-8066e31ec2643a4990aaea22e42f218358327b1eeff73178d0535612c66541fa.ckpt",
+    "sha256": "8066e31ec2643a4990aaea22e42f218358327b1eeff73178d0535612c66541fa",
+    "byte_size": 212804739
+  },
+  "compatibility": {
+    "context_contracts": [
+      {
+        "entity": "molecule",
+        "target_kind": "single_label",
+        "feature_schema_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "feature_protocol_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "variants": [
+          "full",
+          "no_c_type_full",
+          "no_hsqc",
+          "c_shift_only",
+          "hsqc_only"
+        ],
+        "preprocessing": "context_mask_v1",
+        "manyclass": true
+      },
+      {
+        "entity": "molecule",
+        "target_kind": "multilabel",
+        "feature_schema_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "feature_protocol_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "variants": [
+          "full",
+          "no_c_type_full",
+          "no_hsqc",
+          "c_shift_only",
+          "hsqc_only"
+        ],
+        "preprocessing": "context_mask_v1",
+        "manyclass": false
+      },
+      {
+        "entity": "carbon_resonance",
+        "target_kind": "single_label",
+        "feature_schema_sha256": "c862d7665e7631a1a5fe159e67154b052cfacc701839cdb92901871d19b9d0b6",
+        "feature_protocol_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "variants": [
+          "full",
+          "no_c_type_full",
+          "no_hsqc",
+          "c_shift_only",
+          "hsqc_only"
+        ],
+        "preprocessing": "context_mask_v1",
+        "manyclass": true
+      }
+    ]
+  },
+  "deployment": {
+    "role": "general",
+    "priority": 10
+  },
+  "provenance": {
+    "kind": "fine_tuned",
+    "training_run": "released-checkpoint"
+  }
+}

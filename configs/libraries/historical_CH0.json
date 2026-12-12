@@ -1,0 +1,1611 @@
+{
+  "version": "historical-carbon-task-v1",
+  "family": "carbon_CH0",
+  "hydrogen_count": 0,
+  "classes": [
+    "CH0:source_class_97",
+    "CH0:source_class_115",
+    "CH0:source_class_139",
+    "CH0:source_class_87",
+    "CH0:source_class_64",
+    "CH0:source_class_160",
+    "CH0:source_class_106",
+    "CH0:source_class_69",
+    "CH0:source_class_110",
+    "CH0:source_class_49",
+    "CH0:source_class_94",
+    "CH0:source_class_34",
+    "CH0:source_class_159",
+    "CH0:source_class_40",
+    "CH0:source_class_26",
+    "CH0:source_class_28",
+    "CH0:source_class_78",
+    "CH0:source_class_60",
+    "CH0:source_class_11",
+    "CH0:source_class_59",
+    "CH0:source_class_56",
+    "CH0:source_class_127",
+    "CH0:source_class_103",
+    "CH0:source_class_128",
+    "CH0:source_class_125",
+    "CH0:source_class_38",
+    "CH0:source_class_147",
+    "CH0:source_class_15",
+    "CH0:source_class_9",
+    "CH0:source_class_71",
+    "CH0:source_class_88",
+    "CH0:source_class_107",
+    "CH0:source_class_77",
+    "CH0:source_class_73",
+    "CH0:source_class_81",
+    "CH0:source_class_100",
+    "CH0:source_class_17",
+    "CH0:source_class_91",
+    "CH0:source_class_70",
+    "CH0:source_class_48",
+    "CH0:source_class_63",
+    "CH0:source_class_74",
+    "CH0:source_class_8",
+    "CH0:source_class_33",
+    "CH0:source_class_5",
+    "CH0:source_class_21",
+    "CH0:source_class_37",
+    "CH0:source_class_32",
+    "CH0:source_class_99",
+    "CH0:source_class_86",
+    "CH0:source_class_67",
+    "CH0:source_class_58",
+    "CH0:source_class_153",
+    "CH0:source_class_98",
+    "CH0:source_class_155",
+    "CH0:source_class_130",
+    "CH0:source_class_61",
+    "CH0:source_class_149",
+    "CH0:source_class_123",
+    "CH0:source_class_120",
+    "CH0:source_class_93",
+    "CH0:source_class_27",
+    "CH0:source_class_95",
+    "CH0:source_class_132",
+    "CH0:source_class_76",
+    "CH0:source_class_44",
+    "CH0:source_class_189",
+    "CH0:source_class_161",
+    "CH0:source_class_124",
+    "CH0:source_class_108",
+    "CH0:source_class_12",
+    "CH0:source_class_105",
+    "CH0:source_class_104",
+    "CH0:source_class_66",
+    "CH0:source_class_30",
+    "CH0:source_class_181",
+    "CH0:source_class_148",
+    "CH0:source_class_168",
+    "CH0:source_class_135",
+    "CH0:source_class_65"
+  ],
+  "definitions": [
+    {
+      "rank": 98,
+      "center_element": "C",
+      "center_hybridization": "sp",
+      "local_environment": "C(sp) : single-C(sp), triple-C(sp)",
+      "occurrences": 6284,
+      "class_index": 97,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        3938,
+        474,
+        500
+      ],
+      "observed_structure_groups": [
+        1049,
+        123,
+        135
+      ]
+    },
+    {
+      "rank": 116,
+      "center_element": "C",
+      "center_hybridization": "sp",
+      "local_environment": "C(sp) : single-C(sp2), triple-N(sp)",
+      "occurrences": 3714,
+      "class_index": 115,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2257,
+        298,
+        235
+      ],
+      "observed_structure_groups": [
+        1725,
+        239,
+        180
+      ]
+    },
+    {
+      "rank": 140,
+      "center_element": "C",
+      "center_hybridization": "sp",
+      "local_environment": "C(sp) : single-C(sp3), triple-N(sp)",
+      "occurrences": 2123,
+      "class_index": 139,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1274,
+        123,
+        153
+      ],
+      "observed_structure_groups": [
+        773,
+        80,
+        101
+      ]
+    },
+    {
+      "rank": 88,
+      "center_element": "C",
+      "center_hybridization": "sp",
+      "local_environment": "C(sp) : triple-C(sp), single-C(sp2)",
+      "occurrences": 8460,
+      "class_index": 87,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        4227,
+        494,
+        521
+      ],
+      "observed_structure_groups": [
+        1997,
+        254,
+        235
+      ]
+    },
+    {
+      "rank": 65,
+      "center_element": "C",
+      "center_hybridization": "sp",
+      "local_environment": "C(sp) : triple-C(sp), single-C(sp3)",
+      "occurrences": 25453,
+      "class_index": 64,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        8205,
+        957,
+        1006
+      ],
+      "observed_structure_groups": [
+        3775,
+        478,
+        463
+      ]
+    },
+    {
+      "rank": 161,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp), unsaturated-C(sp2), single-C(sp3)",
+      "occurrences": 1273,
+      "class_index": 160,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        788,
+        93,
+        93
+      ],
+      "observed_structure_groups": [
+        374,
+        50,
+        42
+      ]
+    },
+    {
+      "rank": 107,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp), unsaturated-C(sp2), unsaturated-C(sp2)",
+      "occurrences": 4486,
+      "class_index": 106,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1993,
+        249,
+        200
+      ],
+      "observed_structure_groups": [
+        1577,
+        215,
+        163
+      ]
+    },
+    {
+      "rank": 70,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-C(sp2), unsaturated-C(sp2)",
+      "occurrences": 17731,
+      "class_index": 69,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        10264,
+        1237,
+        1249
+      ],
+      "observed_structure_groups": [
+        6499,
+        778,
+        798
+      ]
+    },
+    {
+      "rank": 111,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-C(sp2), unsaturated-N(sp2)",
+      "occurrences": 4177,
+      "class_index": 110,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2420,
+        276,
+        287
+      ],
+      "observed_structure_groups": [
+        1649,
+        187,
+        193
+      ]
+    },
+    {
+      "rank": 50,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-C(sp2), unsaturated-O(sp2)",
+      "occurrences": 49896,
+      "class_index": 49,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        31328,
+        3894,
+        3846
+      ],
+      "observed_structure_groups": [
+        17967,
+        2218,
+        2206
+      ]
+    },
+    {
+      "rank": 95,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-C(sp3), unsaturated-N(sp2)",
+      "occurrences": 7484,
+      "class_index": 94,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        4531,
+        505,
+        564
+      ],
+      "observed_structure_groups": [
+        2602,
+        294,
+        324
+      ]
+    },
+    {
+      "rank": 35,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-C(sp3), unsaturated-O(sp2)",
+      "occurrences": 94757,
+      "class_index": 34,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        56915,
+        6977,
+        7316
+      ],
+      "observed_structure_groups": [
+        32178,
+        3969,
+        4030
+      ]
+    },
+    {
+      "rank": 160,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 1310,
+      "class_index": 159,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        769,
+        91,
+        73
+      ],
+      "observed_structure_groups": [
+        636,
+        71,
+        65
+      ]
+    },
+    {
+      "rank": 41,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 62682,
+      "class_index": 40,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        36879,
+        4505,
+        4739
+      ],
+      "observed_structure_groups": [
+        25845,
+        3168,
+        3313
+      ]
+    },
+    {
+      "rank": 27,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), single-O(sp2), unsaturated-O(sp2)",
+      "occurrences": 161859,
+      "class_index": 26,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        90962,
+        11085,
+        11378
+      ],
+      "observed_structure_groups": [
+        46656,
+        5785,
+        5898
+      ]
+    },
+    {
+      "rank": 29,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-C(sp2), single-C(sp3)",
+      "occurrences": 148288,
+      "class_index": 28,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        86649,
+        10693,
+        10727
+      ],
+      "observed_structure_groups": [
+        37538,
+        4548,
+        4687
+      ]
+    },
+    {
+      "rank": 79,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-C(sp2), single-N(sp2)",
+      "occurrences": 13421,
+      "class_index": 78,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        5899,
+        696,
+        759
+      ],
+      "observed_structure_groups": [
+        3742,
+        438,
+        501
+      ]
+    },
+    {
+      "rank": 61,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-C(sp2), single-O(sp2)",
+      "occurrences": 28664,
+      "class_index": 60,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        17413,
+        2140,
+        2102
+      ],
+      "observed_structure_groups": [
+        11326,
+        1419,
+        1381
+      ]
+    },
+    {
+      "rank": 12,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-C(sp2), unsaturated-C(sp2)",
+      "occurrences": 354669,
+      "class_index": 11,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        208039,
+        25537,
+        26451
+      ],
+      "observed_structure_groups": [
+        99390,
+        12237,
+        12468
+      ]
+    },
+    {
+      "rank": 60,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-C(sp2), unsaturated-N(sp2)",
+      "occurrences": 31056,
+      "class_index": 59,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        16704,
+        2049,
+        2150
+      ],
+      "observed_structure_groups": [
+        11648,
+        1451,
+        1426
+      ]
+    },
+    {
+      "rank": 57,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-C(sp2), unsaturated-O(sp2)",
+      "occurrences": 33466,
+      "class_index": 56,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        21213,
+        2641,
+        2542
+      ],
+      "observed_structure_groups": [
+        14137,
+        1757,
+        1738
+      ]
+    },
+    {
+      "rank": 128,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-N(sp2), single-O(sp2)",
+      "occurrences": 2496,
+      "class_index": 127,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1216,
+        163,
+        140
+      ],
+      "observed_structure_groups": [
+        958,
+        130,
+        115
+      ]
+    },
+    {
+      "rank": 104,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 4912,
+      "class_index": 103,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        3098,
+        391,
+        438
+      ],
+      "observed_structure_groups": [
+        2860,
+        368,
+        399
+      ]
+    },
+    {
+      "rank": 129,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp2), unsaturated-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 2489,
+      "class_index": 128,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1198,
+        128,
+        206
+      ],
+      "observed_structure_groups": [
+        995,
+        112,
+        141
+      ]
+    },
+    {
+      "rank": 126,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), single-C(sp3), unsaturated-N(sp2)",
+      "occurrences": 2816,
+      "class_index": 125,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1581,
+        213,
+        211
+      ],
+      "observed_structure_groups": [
+        840,
+        117,
+        103
+      ]
+    },
+    {
+      "rank": 39,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), single-C(sp3), unsaturated-O(sp2)",
+      "occurrences": 72976,
+      "class_index": 38,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        41148,
+        4925,
+        5184
+      ],
+      "observed_structure_groups": [
+        21854,
+        2670,
+        2752
+      ]
+    },
+    {
+      "rank": 148,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), single-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 1585,
+      "class_index": 147,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        867,
+        128,
+        123
+      ],
+      "observed_structure_groups": [
+        714,
+        101,
+        90
+      ]
+    },
+    {
+      "rank": 16,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), single-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 281765,
+      "class_index": 15,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        129625,
+        15827,
+        16563
+      ],
+      "observed_structure_groups": [
+        56720,
+        6984,
+        7141
+      ]
+    },
+    {
+      "rank": 10,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), single-O(sp2), unsaturated-O(sp2)",
+      "occurrences": 484462,
+      "class_index": 9,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        196283,
+        23620,
+        25587
+      ],
+      "observed_structure_groups": [
+        83257,
+        10181,
+        10508
+      ]
+    },
+    {
+      "rank": 72,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), unsaturated-N(sp2), single-O(sp2)",
+      "occurrences": 16535,
+      "class_index": 71,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        4508,
+        586,
+        500
+      ],
+      "observed_structure_groups": [
+        2211,
+        291,
+        259
+      ]
+    },
+    {
+      "rank": 89,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), unsaturated-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 8200,
+      "class_index": 88,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        5284,
+        743,
+        643
+      ],
+      "observed_structure_groups": [
+        4577,
+        621,
+        555
+      ]
+    },
+    {
+      "rank": 108,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-C(sp3), unsaturated-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 4474,
+      "class_index": 107,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2765,
+        372,
+        381
+      ],
+      "observed_structure_groups": [
+        2435,
+        335,
+        330
+      ]
+    },
+    {
+      "rank": 78,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-N(sp2), single-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 14038,
+      "class_index": 77,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        5445,
+        708,
+        649
+      ],
+      "observed_structure_groups": [
+        4160,
+        529,
+        515
+      ]
+    },
+    {
+      "rank": 74,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-N(sp2), single-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 16177,
+      "class_index": 73,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        10223,
+        1284,
+        1258
+      ],
+      "observed_structure_groups": [
+        8427,
+        1042,
+        1031
+      ]
+    },
+    {
+      "rank": 82,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-N(sp2), single-O(sp2), unsaturated-O(sp2)",
+      "occurrences": 10694,
+      "class_index": 81,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        6506,
+        858,
+        825
+      ],
+      "observed_structure_groups": [
+        4378,
+        585,
+        550
+      ]
+    },
+    {
+      "rank": 101,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : single-N(sp2), unsaturated-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 5651,
+      "class_index": 100,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        3486,
+        441,
+        401
+      ],
+      "observed_structure_groups": [
+        2783,
+        364,
+        321
+      ]
+    },
+    {
+      "rank": 18,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), single-C(sp3), single-C(sp3)",
+      "occurrences": 263725,
+      "class_index": 17,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        150040,
+        18213,
+        18708
+      ],
+      "observed_structure_groups": [
+        62514,
+        7579,
+        7781
+      ]
+    },
+    {
+      "rank": 92,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), single-C(sp3), single-N(sp2)",
+      "occurrences": 7958,
+      "class_index": 91,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        4579,
+        604,
+        611
+      ],
+      "observed_structure_groups": [
+        2920,
+        368,
+        374
+      ]
+    },
+    {
+      "rank": 71,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), single-C(sp3), single-O(sp2)",
+      "occurrences": 17631,
+      "class_index": 70,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        9579,
+        1130,
+        1146
+      ],
+      "observed_structure_groups": [
+        6151,
+        761,
+        755
+      ]
+    },
+    {
+      "rank": 49,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), single-C(sp3), unsaturated-N(sp2)",
+      "occurrences": 50525,
+      "class_index": 48,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        29425,
+        3747,
+        3642
+      ],
+      "observed_structure_groups": [
+        21814,
+        2786,
+        2716
+      ]
+    },
+    {
+      "rank": 64,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), single-C(sp3), unsaturated-O(sp2)",
+      "occurrences": 26751,
+      "class_index": 63,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        16183,
+        1962,
+        2163
+      ],
+      "observed_structure_groups": [
+        11244,
+        1376,
+        1460
+      ]
+    },
+    {
+      "rank": 75,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), single-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 16141,
+      "class_index": 74,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        7248,
+        841,
+        843
+      ],
+      "observed_structure_groups": [
+        5881,
+        680,
+        691
+      ]
+    },
+    {
+      "rank": 9,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-C(sp2), single-C(sp3)",
+      "occurrences": 561233,
+      "class_index": 8,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        305527,
+        37420,
+        39409
+      ],
+      "observed_structure_groups": [
+        127348,
+        15674,
+        16170
+      ]
+    },
+    {
+      "rank": 34,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-C(sp2), single-N(sp2)",
+      "occurrences": 95652,
+      "class_index": 33,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        59569,
+        7405,
+        7559
+      ],
+      "observed_structure_groups": [
+        36710,
+        4519,
+        4593
+      ]
+    },
+    {
+      "rank": 6,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-C(sp2), single-O(sp2)",
+      "occurrences": 761599,
+      "class_index": 5,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        439324,
+        54984,
+        55831
+      ],
+      "observed_structure_groups": [
+        121900,
+        15100,
+        15490
+      ]
+    },
+    {
+      "rank": 22,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-C(sp2), unsaturated-C(sp2)",
+      "occurrences": 174809,
+      "class_index": 21,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        106710,
+        13206,
+        12953
+      ],
+      "observed_structure_groups": [
+        61824,
+        7554,
+        7646
+      ]
+    },
+    {
+      "rank": 38,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-C(sp2), unsaturated-N(sp2)",
+      "occurrences": 74279,
+      "class_index": 37,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        44884,
+        5509,
+        5543
+      ],
+      "observed_structure_groups": [
+        29822,
+        3622,
+        3667
+      ]
+    },
+    {
+      "rank": 33,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-C(sp2), unsaturated-O(sp2)",
+      "occurrences": 120671,
+      "class_index": 32,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        77506,
+        9556,
+        9419
+      ],
+      "observed_structure_groups": [
+        38475,
+        4642,
+        4761
+      ]
+    },
+    {
+      "rank": 100,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-N(sp2), single-O(sp2)",
+      "occurrences": 5992,
+      "class_index": 99,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        3619,
+        437,
+        442
+      ],
+      "observed_structure_groups": [
+        3038,
+        357,
+        375
+      ]
+    },
+    {
+      "rank": 87,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-N(sp2), unsaturated-N(sp2)",
+      "occurrences": 9152,
+      "class_index": 86,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        5267,
+        635,
+        671
+      ],
+      "observed_structure_groups": [
+        4195,
+        497,
+        534
+      ]
+    },
+    {
+      "rank": 68,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 22600,
+      "class_index": 67,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        14288,
+        1801,
+        1786
+      ],
+      "observed_structure_groups": [
+        11914,
+        1489,
+        1488
+      ]
+    },
+    {
+      "rank": 59,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-C(sp2), unsaturated-O(sp2), unsaturated-O(sp2)",
+      "occurrences": 31400,
+      "class_index": 58,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        20261,
+        2498,
+        2478
+      ],
+      "observed_structure_groups": [
+        16161,
+        1980,
+        1990
+      ]
+    },
+    {
+      "rank": 154,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-N(sp2), unsaturated-N(sp2), single-O(sp2)",
+      "occurrences": 1431,
+      "class_index": 153,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        785,
+        110,
+        99
+      ],
+      "observed_structure_groups": [
+        691,
+        96,
+        86
+      ]
+    },
+    {
+      "rank": 99,
+      "center_element": "C",
+      "center_hybridization": "sp2",
+      "local_environment": "C(sp2) : unsaturated-N(sp2), unsaturated-N(sp2), unsaturated-O(sp2)",
+      "occurrences": 6181,
+      "class_index": 98,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        3486,
+        444,
+        444
+      ],
+      "observed_structure_groups": [
+        2875,
+        365,
+        372
+      ]
+    },
+    {
+      "rank": 156,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp), single-C(sp3), single-C(sp3), single-O(sp3)",
+      "occurrences": 1404,
+      "class_index": 155,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        910,
+        79,
+        87
+      ],
+      "observed_structure_groups": [
+        301,
+        34,
+        30
+      ]
+    },
+    {
+      "rank": 131,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp2), single-C(sp2), single-C(sp3)",
+      "occurrences": 2452,
+      "class_index": 130,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1353,
+        190,
+        189
+      ],
+      "observed_structure_groups": [
+        935,
+        136,
+        123
+      ]
+    },
+    {
+      "rank": 62,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp2), single-C(sp3), single-C(sp3)",
+      "occurrences": 28365,
+      "class_index": 61,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        16102,
+        1955,
+        2106
+      ],
+      "observed_structure_groups": [
+        9390,
+        1166,
+        1156
+      ]
+    },
+    {
+      "rank": 150,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp2), single-C(sp3), single-N(sp2)",
+      "occurrences": 1572,
+      "class_index": 149,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        939,
+        92,
+        119
+      ],
+      "observed_structure_groups": [
+        859,
+        88,
+        111
+      ]
+    },
+    {
+      "rank": 124,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp2), single-C(sp3), single-N(sp3)",
+      "occurrences": 2877,
+      "class_index": 123,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1868,
+        226,
+        273
+      ],
+      "observed_structure_groups": [
+        1003,
+        132,
+        128
+      ]
+    },
+    {
+      "rank": 121,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp2), single-C(sp3), single-O(sp2)",
+      "occurrences": 3342,
+      "class_index": 120,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2198,
+        273,
+        266
+      ],
+      "observed_structure_groups": [
+        1599,
+        202,
+        206
+      ]
+    },
+    {
+      "rank": 94,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp2), single-C(sp3), single-O(sp3)",
+      "occurrences": 7538,
+      "class_index": 93,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        4625,
+        528,
+        616
+      ],
+      "observed_structure_groups": [
+        2791,
+        304,
+        349
+      ]
+    },
+    {
+      "rank": 28,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-C(sp3), single-C(sp3)",
+      "occurrences": 161068,
+      "class_index": 27,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        84621,
+        10284,
+        11006
+      ],
+      "observed_structure_groups": [
+        37626,
+        4591,
+        4764
+      ]
+    },
+    {
+      "rank": 96,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-C(sp3), single-N(sp2)",
+      "occurrences": 7075,
+      "class_index": 95,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2074,
+        252,
+        258
+      ],
+      "observed_structure_groups": [
+        1441,
+        179,
+        173
+      ]
+    },
+    {
+      "rank": 133,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-C(sp3), single-N(sp3)",
+      "occurrences": 2404,
+      "class_index": 132,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1284,
+        175,
+        162
+      ],
+      "observed_structure_groups": [
+        933,
+        127,
+        117
+      ]
+    },
+    {
+      "rank": 77,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-C(sp3), single-O(sp2)",
+      "occurrences": 14429,
+      "class_index": 76,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        8437,
+        1010,
+        1094
+      ],
+      "observed_structure_groups": [
+        5425,
+        642,
+        685
+      ]
+    },
+    {
+      "rank": 45,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-C(sp3), single-O(sp3)",
+      "occurrences": 56076,
+      "class_index": 44,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        33364,
+        4027,
+        4152
+      ],
+      "observed_structure_groups": [
+        16510,
+        2041,
+        2115
+      ]
+    },
+    {
+      "rank": 190,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-N(sp2), single-N(sp2)",
+      "occurrences": 755,
+      "class_index": 189,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        520,
+        51,
+        64
+      ],
+      "observed_structure_groups": [
+        293,
+        24,
+        35
+      ]
+    },
+    {
+      "rank": 162,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-N(sp2), single-O(sp3)",
+      "occurrences": 1267,
+      "class_index": 161,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        802,
+        90,
+        131
+      ],
+      "observed_structure_groups": [
+        517,
+        57,
+        76
+      ]
+    },
+    {
+      "rank": 125,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-O(sp2), single-O(sp3)",
+      "occurrences": 2820,
+      "class_index": 124,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1689,
+        156,
+        217
+      ],
+      "observed_structure_groups": [
+        1033,
+        108,
+        130
+      ]
+    },
+    {
+      "rank": 109,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp2), single-C(sp3), single-O(sp3), single-O(sp3)",
+      "occurrences": 4470,
+      "class_index": 108,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1747,
+        224,
+        220
+      ],
+      "observed_structure_groups": [
+        998,
+        131,
+        134
+      ]
+    },
+    {
+      "rank": 13,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-C(sp3), single-C(sp3)",
+      "occurrences": 341103,
+      "class_index": 12,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        179802,
+        22134,
+        23148
+      ],
+      "observed_structure_groups": [
+        54281,
+        6668,
+        6875
+      ]
+    },
+    {
+      "rank": 106,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-C(sp3), single-N(sp2)",
+      "occurrences": 4521,
+      "class_index": 105,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2440,
+        342,
+        338
+      ],
+      "observed_structure_groups": [
+        1882,
+        260,
+        255
+      ]
+    },
+    {
+      "rank": 105,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-C(sp3), single-N(sp3)",
+      "occurrences": 4796,
+      "class_index": 104,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        2398,
+        296,
+        298
+      ],
+      "observed_structure_groups": [
+        1789,
+        231,
+        218
+      ]
+    },
+    {
+      "rank": 67,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-C(sp3), single-O(sp2)",
+      "occurrences": 23548,
+      "class_index": 66,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        13982,
+        1731,
+        1792
+      ],
+      "observed_structure_groups": [
+        8956,
+        1135,
+        1125
+      ]
+    },
+    {
+      "rank": 31,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-C(sp3), single-O(sp3)",
+      "occurrences": 136063,
+      "class_index": 30,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        76538,
+        9117,
+        9616
+      ],
+      "observed_structure_groups": [
+        33854,
+        4106,
+        4271
+      ]
+    },
+    {
+      "rank": 182,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-N(sp2), single-N(sp3)",
+      "occurrences": 879,
+      "class_index": 181,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        552,
+        68,
+        71
+      ],
+      "observed_structure_groups": [
+        394,
+        51,
+        52
+      ]
+    },
+    {
+      "rank": 149,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-N(sp2), single-O(sp3)",
+      "occurrences": 1581,
+      "class_index": 148,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        987,
+        132,
+        116
+      ],
+      "observed_structure_groups": [
+        567,
+        66,
+        69
+      ]
+    },
+    {
+      "rank": 169,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-N(sp3), single-O(sp3)",
+      "occurrences": 1132,
+      "class_index": 168,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        674,
+        62,
+        74
+      ],
+      "observed_structure_groups": [
+        343,
+        34,
+        47
+      ]
+    },
+    {
+      "rank": 136,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-O(sp2), single-O(sp3)",
+      "occurrences": 2328,
+      "class_index": 135,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        1355,
+        176,
+        155
+      ],
+      "observed_structure_groups": [
+        918,
+        107,
+        104
+      ]
+    },
+    {
+      "rank": 66,
+      "center_element": "C",
+      "center_hybridization": "sp3",
+      "local_environment": "C(sp3) : single-C(sp3), single-C(sp3), single-O(sp3), single-O(sp3)",
+      "occurrences": 24099,
+      "class_index": 65,
+      "CHON_only": true,
+      "observed_atom_counts": [
+        11753,
+        1414,
+        1466
+      ],
+      "observed_structure_groups": [
+        5917,
+        722,
+        760
+      ]
+    }
+  ],
+  "definitions_sha256": "2b7a2f1972d7caf0cf5a653a830a6ba63a229cc79addebc0acc72c221531f21e",
+  "upstream_classes_sha256": "54f83b8516502693388ecdcbe0572fb8c3bef6a950908c61336fd17bb48e0cb8"
+}

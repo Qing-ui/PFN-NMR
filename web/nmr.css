@@ -1,0 +1,133 @@
+.nmr-intro { font-size: 14px; line-height: 1.8; color: #596575; margin: 0 0 16px; }
+.nmr-tools { flex-wrap: wrap; margin-bottom: 22px; }
+.nmr-tools-secondary { margin: 0 0 12px; gap: 4px; }
+.nmr-tools-secondary + .nmr-empty { margin-top: 10px; }
+.nmr-workspace { display: grid; grid-template-columns: 190px minmax(0,1fr); border: 1px solid #cbd3dd; background: #fff; margin: 22px 0; }
+.nmr-samples { min-width: 0; background: #f4f6f8; border-right: 1px solid #cbd3dd; }
+.nmr-samples > header { display: flex; align-items: center; justify-content: space-between; padding: 18px 15px; border-bottom: 1px solid #d9dfe7; }
+.nmr-samples h3 { font-size: 14px; }
+.nmr-samples > header > span { font-size: 12px; color: #697586; }
+.nmr-sample-list { max-height: 620px; overflow: auto; }
+.nmr-sample { display: block; width: 100%; border: 0; border-left: 3px solid transparent; border-bottom: 1px solid #dfe4eb; border-radius: 0; background: transparent; text-align: left; padding: 17px 13px; line-height: 1.7; }
+.nmr-sample.current { border-left-color: #34465e; background: #e7ecf3; }
+.nmr-sample b { display: block; font-size: 13px; overflow-wrap: anywhere; }
+.nmr-sample span { display: block; font-size: 11px; color: #697587; margin-top: 5px; }
+.nmr-samples > .text-button { margin: 12px 10px; font-size: 12px; }
+.nmr-observations { min-width: 0; }
+.nmr-sample-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; padding: 21px 20px 0; flex-wrap: wrap; }
+.nmr-sample-heading h3 { font-size: 16px; overflow-wrap: anywhere; }
+.nmr-sample-heading p { font-size: 11px; color: #6c7785; margin-top: 7px; }
+.nmr-sample-heading > div:last-child { display: flex; gap: 4px; flex-wrap: wrap; max-width: 100%; }
+.nmr-sample-heading .quiet { font-size: 12px; padding: 5px 7px; }
+.nmr-spectrum { display: block; width: 100%; min-height: 125px; margin: 12px 0 0; }
+.nmr-spectrum g { cursor: pointer; }
+.nmr-spectrum g:focus-visible { filter: drop-shadow(0 0 2px #365a8b); }
+.nmr-focus { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 12px 20px 17px; border-bottom: 1px solid #d5dce5; }
+.nmr-focus strong { font-size: 13px; color: #76521c; }
+.nmr-focus > span { font-size: 12px; color: #657182; overflow-wrap: anywhere; }
+.nmr-table-toolbar { display: flex; align-items: center; gap: 12px; padding: 12px 17px; border-bottom: 1px solid #d9dfe7; background: #f8f9fb; flex-wrap: wrap; }
+.nmr-table-toolbar input { flex: 1; min-width: 110px; border: 1px solid #c9d1dd; border-radius: 4px; padding: 7px 9px; font-size: 12px; background: #fff; }
+.nmr-table-toolbar > span { font-size: 11px; color: #697486; }
+.nmr-table-toolbar > button { font-size: 11px; }
+.nmr-peak-scroll { overflow: auto; max-height: 410px; }
+.nmr-peak-table { width: 100%; min-width: 480px; margin: 0; font-size: 13px; }
+.nmr-peak-table thead { position: sticky; top: 0; z-index: 1; }
+.nmr-peak-table th { padding: 12px 15px; background: #f1f4f7; white-space: nowrap; }
+.nmr-peak-table td { padding: 11px 15px; border-bottom: 1px solid #e0e5ec; font-variant-numeric: tabular-nums; }
+.nmr-peak-table tr.current { background: #f7f1e6; }
+.nmr-peak-table th:first-child, .nmr-peak-table td:first-child { width: 65px; text-align: center; }
+.nmr-row-button, .nmr-shift-button { padding: 0; border: 0; border-radius: 0; background: transparent; }
+.nmr-row-button { font-size: 12px; font-weight: 500; color: #6d7888; min-width: 28px; }
+.nmr-shift-button { font-size: 14px; font-weight: 650; }
+.nmr-table-caption { margin: 0; padding: 12px 17px; border-top: 1px solid #d5dce5; font-size: 11px; line-height: 1.8; color: #6b7685; }
+.nmr-pagination { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 17px; border-top: 1px solid #d9dfe7; font-size: 11px; }
+.nmr-pagination button { padding: 5px 10px; font-size: 11px; }
+.nmr-input-summary { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; flex-wrap: wrap; padding: 17px 0; margin: 20px 0; border-top: 1px solid #d4dce6; border-bottom: 1px solid #d4dce6; }
+.nmr-input-summary strong { font-size: 14px; }
+.nmr-input-summary > span { font-size: 12px; color: #667385; }
+.nmr-observation-note { padding: 14px 17px; border-left: 3px solid #b88638; background: #f8f5ef; margin: 16px 0; }
+.nmr-observation-note p { font-size: 12px; line-height: 1.85; color: #6e5c3d; }
+.nmr-observation-note > div { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 6px; }
+.nmr-observation-note button, .nmr-observation-note > div > span { font-size: 11px; }
+.nmr-empty { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #cdd5df; background: #f6f8fa; margin: 24px 0; }
+.nmr-empty > div { padding: 30px 26px; }
+.nmr-empty > div + div { border-left: 1px solid #cdd5df; }
+.nmr-empty h3 { font-size: 20px; margin: 0 0 13px; }
+.nmr-empty p { font-size: 13px; line-height: 1.9; color: #637082; margin: 0 0 18px; }
+.nmr-empty b { font-size: 13px; display: block; line-height: 1.8; margin-bottom: 12px; }
+.nmr-empty small { font-size: 11px; line-height: 1.8; }
+#nmr-sample-name { width: 100%; box-sizing: border-box; border: 1px solid #bac5d3; border-radius: 4px; padding: 11px 12px; font-size: 14px; }
+.nmr-editor-tools { display: flex; justify-content: space-between; gap: 15px; align-items: center; margin: 22px 0 12px; flex-wrap: wrap; }
+.nmr-editor-tools p { margin: 0; }
+.nmr-editor-tools button { font-size: 12px; }
+#nmr-table-text { height: 310px; min-height: 190px; font-size: 14px; line-height: 1.9; tab-size: 28; }
+#atomic-table-text { tab-size: 28; }
+.nmr-editor-format { font-size: 12px; line-height: 1.9; margin: 13px 0; color: #687586; }
+@media (max-width: 1200px) {
+ .nmr-workspace { grid-template-columns: 150px minmax(0,1fr); }
+ .nmr-sample-heading { padding: 17px 15px 0; }
+ .nmr-sample-heading h3 { font-size: 15px; }
+ .nmr-focus { padding: 10px 15px 14px; }
+ .nmr-sample { padding: 15px 10px; }
+ .nmr-empty > div { padding: 25px 20px; }
+}
+@media (max-width: 900px) and (min-width: 761px) {
+ .nmr-workspace { grid-template-columns: 125px minmax(0,1fr); }
+ .nmr-sample b { font-size: 12px; }
+ .nmr-sample span { font-size: 10px; }
+ .nmr-table-toolbar { gap: 8px; padding: 10px 12px; }
+}
+@media (max-width: 760px) {
+ .nmr-workspace { display: block; }
+ .nmr-samples { border-right: 0; border-bottom: 1px solid #cbd3dd; }
+ .nmr-sample-list { display: flex; overflow-x: auto; }
+ .nmr-sample { flex-shrink: 0; width: auto; min-width: 150px; max-width: 230px; border-bottom: 0; }
+ .nmr-samples > header { padding: 12px 15px; }
+ .nmr-samples > .text-button { margin: 6px 10px; }
+ .nmr-empty { grid-template-columns: 1fr; }
+ .nmr-empty > div + div { border-left: 0; border-top: 1px solid #cdd5df; }
+ .nmr-input-summary strong { font-size: 13px; }
+ .nmr-input-summary > span { font-size: 11px; }
+ .nmr-tools button { font-size: 12px; padding: 8px 9px; }
+ .nmr-intro { font-size: 13px; }
+ #nmr-table-text { font-size: 12px; }
+}
+
+.atomic-input-workspace{margin:14px 0}
+.atomic-tools,.atomic-extra-tools{margin:12px 0}
+.atomic-empty .input-tools{margin:12px 0 0}
+.atomic-empty .input-tools>button{margin-top:0}
+.atomic-input-workspace .atomic-spectrum{min-height:100px;margin:4px 0 0}
+.atomic-plot-hitbox{fill:transparent;stroke:transparent}
+.atomic-peak-hit:hover .atomic-plot-hitbox,.atomic-peak-hit:focus .atomic-plot-hitbox,.atomic-peak-hit[aria-expanded="true"] .atomic-plot-hitbox{fill:#e9f1f7;stroke:#6d8aa4;stroke-width:1.5}
+.atomic-cluster-count{fill:#264761;font-size:13px;font-weight:700;pointer-events:none}
+.atomic-peak-toolbar{padding-block:8px}
+.atomic-table-controls>span{font-size:12px;font-weight:650;color:#304960}
+.atomic-observation,.atomic-peak-group{padding:14px 18px;border-bottom:1px solid #d8e0e9}
+.atomic-observation{background:#f4f7fa}
+.atomic-observation>header,.atomic-observation>footer,.atomic-peak-group>header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.atomic-observation h4,.atomic-peak-group h4{margin:0;color:#253e58;font-size:14px}
+.atomic-observation>header>span,.atomic-observation>footer>small,.atomic-peak-group>p{color:#50657a;font-size:12px;line-height:1.6}
+.atomic-observed-link{display:flex;align-items:center;gap:14px;margin:12px 0;min-width:0;flex-wrap:wrap}
+.atomic-observed-carbon{display:flex;align-items:center;gap:8px;min-width:0;color:#2d455c;font-size:13px;overflow-wrap:anywhere}
+.atomic-observed-carbon>b{display:grid;place-items:center;min-width:40px;min-height:34px;padding:4px;border:1px solid #d1ab68;border-radius:5px;background:#f7ead0;color:#66471c;flex:none}
+.atomic-observed-hydrogens{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;min-width:0;padding-left:19px;position:relative;color:#345571}
+.atomic-observed-hydrogens::before{content:"";position:absolute;left:0;top:50%;width:13px;border-top:1px solid #7893ab}
+.atomic-observed-hydrogens small{color:#50657a;font-size:11px}
+.atomic-observed-hydrogens>div{display:flex;flex-wrap:wrap;gap:4px;font-size:12px;overflow-wrap:anywhere}
+.atomic-observed-hydrogens>div>span{padding:3px 6px;border:1px solid #c7d8e8;border-radius:4px;background:#fff}
+.atomic-peak-group{background:#f9fbfd}
+.atomic-peak-group>p{margin:6px 0 10px}
+.atomic-peak-group-list{list-style:none;margin:0;padding:0;max-height:252px;overflow:auto;border:1px solid #ccd9e5;background:#fff}
+.atomic-peak-group-list>li{display:grid;grid-template-columns:minmax(0,1fr) 40px;align-items:center;border-bottom:1px solid #dfe7ef}
+.atomic-peak-group-list>li:last-child{border-bottom:0}
+.atomic-peak-group-list>li.inspected,.atomic-peak-table tr.inspected:not(.selected){background:#edf4fa}
+.atomic-peak-group-list>li>input{width:16px;height:16px;margin:auto;accent-color:#364f69}
+.atomic-peak-group-list button{display:grid;gap:4px;padding:8px 12px;border:0;border-radius:0;background:transparent;text-align:left;color:#2d4961;overflow-wrap:anywhere}
+.atomic-peak-group-list button>span{font-size:12px;color:#52677a}
+.atomic-peak-table .atomic-inspect-button{padding:2px 3px;border:0;background:transparent;color:#284e72;text-align:left}
+.atomic-inspect-button:focus-visible{outline:2px solid #4376a2;outline-offset:-2px}
+@media(max-width:640px){
+ .atomic-task-choices button{flex-direction:column;align-items:center;gap:3px;padding-inline:4px}
+ .atomic-task-choices span{font-size:11px;text-align:center;overflow-wrap:anywhere}
+}

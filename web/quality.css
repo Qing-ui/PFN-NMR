@@ -1,0 +1,80 @@
+.wide-dialog.quality-import { width: min(1140px,94vw); max-height: 92vh; }
+.quality-import > form { position: sticky; top: -28px; z-index: 4; background: #fff; padding: 28px 0 13px; border-bottom: 1px solid #d5dee9; margin-top: -28px; margin-bottom: 15px; }
+.quality-import > form > header { margin: 0; }
+.quality-import > form h2 { overflow-wrap: anywhere; }
+.quality-import > footer { justify-content: space-between; align-items: center; gap: 20px; }
+#import-commit-summary { margin: 0; font-size: 12px; color: #687585; line-height: 1.8; }
+.quality-preview-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 20px 0 12px; border-top: 1px solid #d4dce6; }
+.quality-preview-heading > span { font-size: 11px; color: #707c8c; }
+.quality-empty-structures { border-top: 1px solid #d5dee9; padding: 20px 0; color: #6c798c; font-size: 13px; }
+.quality-import .import-molecules { margin: 0 0 18px; background: #f8f9fb; border: 1px solid #d3dce7; }
+.quality-import .import-molecules > div { border: 0; border-right: 1px solid #dce3eb; border-radius: 0; background: transparent; min-width: 0; }
+.quality-import .import-molecules > div:last-child { border-right: 0; }
+.quality-import .import-molecules img { height: 145px; }
+.quality-import .import-molecules small { overflow-wrap: anywhere; }
+.quality-role-counts { display: flex; align-items: baseline; gap: 25px; padding: 0 0 19px; border-bottom: 1px solid #d4dce6; font-size: 12px; color: #6c798b; }
+.quality-role-counts strong { margin-left: 7px; color: #28384c; }
+.quality-blockers { padding: 16px 18px; margin: 18px 0; background: #f9f0ec; border-left: 3px solid #aa654b; color: #754b39; }
+.quality-blockers strong { display: block; font-size: 14px; margin-bottom: 7px; }
+.quality-blockers p { margin: 0; font-size: 12px; line-height: 1.9; color: inherit; }
+.quality-note { font-size: 12px; line-height: 1.85; color: #6a7789; padding: 15px 0; }
+.quality-audit { margin-top: 20px; border: 1px solid #cfd8e3; }
+.quality-audit > header { display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; padding: 17px 18px 10px; margin: 0; }
+.quality-audit h3 { font-size: 15px; }
+.quality-audit header p { font-size: 11px; margin: 0; color: #748091; }
+.quality-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 0 18px 16px; flex-wrap: wrap; }
+.quality-toolbar > div { display: flex; gap: 6px; flex-wrap: wrap; }
+.quality-toolbar button { font-size: 11px; padding: 7px 10px; border-radius: 4px; }
+.quality-toolbar button.active { background: #e6ecf4; border-color: #7e90aa; color: #2c415d; }
+.quality-toolbar input { min-width: 170px; max-width: 100%; flex: 0 1 270px; font-size: 12px; padding: 8px 10px; border: 1px solid #c3cfde; border-radius: 4px; background: #fff; }
+.quality-table-scroll { max-height: 440px; overflow: auto; border-top: 1px solid #d7dfe9; }
+.quality-table { min-width: 800px; width: 100%; margin: 0; font-size: 12px; table-layout: fixed; }
+.quality-table thead { position: sticky; top: 0; z-index: 1; }
+.quality-table th { background: #f0f4f8; font-size: 11px; padding: 12px; white-space: nowrap; }
+.quality-table td { padding: 13px 12px; border-bottom: 1px solid #dfe5ed; vertical-align: top; white-space: normal; overflow-wrap: anywhere; }
+.quality-table th:first-child, .quality-table td:first-child { width: 72px; text-align: center; font-variant-numeric: tabular-nums; }
+.quality-table th:nth-child(2) { width: 180px; }
+.quality-table th:nth-child(3) { width: 100px; }
+.quality-table th:nth-child(4) { width: 75px; }
+.quality-table th:nth-child(5) { width: 110px; }
+.quality-table .quality-sample { font-weight: 600; overflow-wrap: anywhere; }
+.quality-table td p { font-size: 11px; line-height: 1.85; margin: 0; color: #5e6d80; }
+.quality-table td p > b { font-weight: 650; color: #394f6b; }
+.quality-status { display: inline-block; white-space: nowrap; color: #4f6759; font-size: 11px; font-weight: 600; }
+.quality-rejected .quality-status { color: #a25e40; }
+.quality-blocked .quality-status { color: #a04d3f; }
+.quality-table tr.quality-rejected { background: #fcf8f4; }
+.quality-table tr.quality-blocked { background: #fcf3ef; }
+.quality-table td .quality-warning { color: #8d6c35; }
+.quality-pass { color: #697b70; font-size: 11px; }
+.quality-pagination { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; background: #f8fafc; font-size: 11px; color: #6c7b8d; }
+.quality-pagination > div { display: flex; gap: 7px; }
+.quality-pagination button { padding: 5px 9px; font-size: 11px; }
+.quality-audit > div:last-child { scroll-margin-top: 85px; scroll-margin-bottom: 100px; }
+.quality-downloads { display: flex; gap: 20px; flex-wrap: wrap; margin: 16px 0; }
+.quality-downloads button { font-size: 12px; }
+.quality-partial-choice { padding: 16px 18px; border: 1px solid #d9c4a4; background: #faf6ee; line-height: 1.9; align-items: flex-start; }
+.quality-partial-choice input { flex-shrink: 0; margin-top: 5px; }
+.quality-legacy { border-top: 1px solid #d5deea; padding-top: 17px; margin-top: 12px; }
+.quality-legacy > p { font-size: 12px; line-height: 1.9; }
+.snapshot-actions { display: flex; align-items: flex-end; flex-direction: column; gap: 10px; }
+.quality-version-tag { margin-left: 8px; }
+@media (max-width: 700px) {
+ .quality-audit > header { padding: 14px 12px 10px; }
+ .quality-toolbar { padding: 0 12px 13px; }
+ .quality-toolbar input { flex: 1 1 100%; }
+ .quality-preview-heading { align-items: flex-start; flex-direction: column; gap: 6px; }
+ .quality-import .import-molecules img { height: 105px; }
+ .quality-import .import-counts { grid-template-columns: repeat(4,minmax(0,1fr)); }
+ .quality-import .import-counts > div { padding: 12px 6px; }
+ .quality-import .import-counts strong { font-size: 22px; }
+ .quality-import .import-counts span { font-size: 10px; }
+ .quality-role-counts { gap: 18px; font-size: 11px; flex-wrap: wrap; }
+ .quality-import > footer { align-items: stretch; flex-direction: column; gap: 12px; }
+ .quality-import > footer > button { width: 100%; }
+ .quality-partial-choice { font-size: 12px; }
+ .snapshot-actions { align-items: flex-start; margin-top: 15px; }
+}
+@media (max-width: 600px) {
+ .quality-import > form { top: -20px; margin-top: -20px; padding-top: 20px; }
+}

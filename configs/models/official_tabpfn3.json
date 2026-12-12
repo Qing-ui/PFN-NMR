@@ -1,0 +1,16 @@
+{
+  "model_id": "official_tabpfn3",
+  "status": "local_small_sample_validated",
+  "model_version": "V3",
+  "tabpfn_package": "8.0.8",
+  "torch_package": "2.8.0",
+  "checkpoint": {
+    "project_relative_path": "models/official_tabpfn3/tabpfn-v3-classifier-v3_default.ckpt",
+    "byte_size": 212804803,
+    "sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988"
+  },
+  "adapter": "pfn_nmr.model.TabPFN3Session",
+  "native_single_label_class_limit": 160,
+  "context_required": true,
+  "raw_query_encoder": "molecular_historical_2662"
+}

@@ -1,0 +1,2886 @@
+[
+  {
+    "graph_key": "[C][O]",
+    "nheavy": 2,
+    "train_support": 196277,
+    "full_support": 538921,
+    "id": "F001"
+  },
+  {
+    "graph_key": "[C][C]",
+    "nheavy": 2,
+    "train_support": 191540,
+    "full_support": 518736,
+    "id": "F002"
+  },
+  {
+    "graph_key": "[C]=[O]",
+    "nheavy": 2,
+    "train_support": 163732,
+    "full_support": 442511,
+    "id": "F003"
+  },
+  {
+    "graph_key": "[C][C][C]",
+    "nheavy": 3,
+    "train_support": 127165,
+    "full_support": 366159,
+    "id": "F004"
+  },
+  {
+    "graph_key": "[C][C]=[O]",
+    "nheavy": 3,
+    "train_support": 116449,
+    "full_support": 328630,
+    "id": "F005"
+  },
+  {
+    "graph_key": "[C][C][O]",
+    "nheavy": 3,
+    "train_support": 113941,
+    "full_support": 345007,
+    "id": "F006"
+  },
+  {
+    "graph_key": "[c]1[c][c][c][c][c]1",
+    "nheavy": 6,
+    "train_support": 112586,
+    "full_support": 254213,
+    "id": "F007"
+  },
+  {
+    "graph_key": "[O][C]=[O]",
+    "nheavy": 3,
+    "train_support": 98426,
+    "full_support": 305320,
+    "id": "F008"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c][c][c]1",
+    "nheavy": 7,
+    "train_support": 77459,
+    "full_support": 174459,
+    "id": "F009"
+  },
+  {
+    "graph_key": "[C][N]",
+    "nheavy": 2,
+    "train_support": 72903,
+    "full_support": 167051,
+    "id": "F010"
+  },
+  {
+    "graph_key": "[C][C][C][C]",
+    "nheavy": 4,
+    "train_support": 71817,
+    "full_support": 236830,
+    "id": "F011"
+  },
+  {
+    "graph_key": "[C][C]([O])=[O]",
+    "nheavy": 4,
+    "train_support": 69753,
+    "full_support": 228564,
+    "id": "F012"
+  },
+  {
+    "graph_key": "[O][c]1[c][c][c][c][c]1",
+    "nheavy": 7,
+    "train_support": 66596,
+    "full_support": 150257,
+    "id": "F013"
+  },
+  {
+    "graph_key": "[C][C][C][O]",
+    "nheavy": 4,
+    "train_support": 64680,
+    "full_support": 221505,
+    "id": "F014"
+  },
+  {
+    "graph_key": "[C][C][C]=[O]",
+    "nheavy": 4,
+    "train_support": 62835,
+    "full_support": 201459,
+    "id": "F015"
+  },
+  {
+    "graph_key": "[C]=[C]",
+    "nheavy": 2,
+    "train_support": 59437,
+    "full_support": 180543,
+    "id": "F016"
+  },
+  {
+    "graph_key": "[C][C]=[C]",
+    "nheavy": 3,
+    "train_support": 55202,
+    "full_support": 169900,
+    "id": "F017"
+  },
+  {
+    "graph_key": "[N][C]=[O]",
+    "nheavy": 3,
+    "train_support": 54571,
+    "full_support": 118990,
+    "id": "F018"
+  },
+  {
+    "graph_key": "[C][O][C]",
+    "nheavy": 3,
+    "train_support": 52408,
+    "full_support": 174143,
+    "id": "F019"
+  },
+  {
+    "graph_key": "[C][C][N]",
+    "nheavy": 3,
+    "train_support": 51884,
+    "full_support": 119986,
+    "id": "F020"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]",
+    "nheavy": 5,
+    "train_support": 48929,
+    "full_support": 175090,
+    "id": "F021"
+  },
+  {
+    "graph_key": "[C][O][C]=[O]",
+    "nheavy": 4,
+    "train_support": 44726,
+    "full_support": 154556,
+    "id": "F022"
+  },
+  {
+    "graph_key": "[C][N][C]",
+    "nheavy": 3,
+    "train_support": 44576,
+    "full_support": 100373,
+    "id": "F023"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 43672,
+    "full_support": 89169,
+    "id": "F024"
+  },
+  {
+    "graph_key": "[C][C][O][C]",
+    "nheavy": 4,
+    "train_support": 39958,
+    "full_support": 143455,
+    "id": "F025"
+  },
+  {
+    "graph_key": "[C][C][C][C][O]",
+    "nheavy": 5,
+    "train_support": 39512,
+    "full_support": 154546,
+    "id": "F026"
+  },
+  {
+    "graph_key": "[C][C][C]([O])=[O]",
+    "nheavy": 5,
+    "train_support": 38488,
+    "full_support": 145582,
+    "id": "F027"
+  },
+  {
+    "graph_key": "[C][C]([C])[C]",
+    "nheavy": 4,
+    "train_support": 38136,
+    "full_support": 124966,
+    "id": "F028"
+  },
+  {
+    "graph_key": "[C][C][C][C]=[O]",
+    "nheavy": 5,
+    "train_support": 36976,
+    "full_support": 140327,
+    "id": "F029"
+  },
+  {
+    "graph_key": "[C][C][N][C]",
+    "nheavy": 4,
+    "train_support": 36497,
+    "full_support": 82771,
+    "id": "F030"
+  },
+  {
+    "graph_key": "[C][C]([C])[O]",
+    "nheavy": 4,
+    "train_support": 34564,
+    "full_support": 143811,
+    "id": "F031"
+  },
+  {
+    "graph_key": "[C][N][C]=[O]",
+    "nheavy": 4,
+    "train_support": 34476,
+    "full_support": 74994,
+    "id": "F032"
+  },
+  {
+    "graph_key": "[C][C]=[C][C]",
+    "nheavy": 4,
+    "train_support": 33868,
+    "full_support": 114397,
+    "id": "F033"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]",
+    "nheavy": 6,
+    "train_support": 32755,
+    "full_support": 129941,
+    "id": "F034"
+  },
+  {
+    "graph_key": "[C][C]([N])=[O]",
+    "nheavy": 4,
+    "train_support": 32255,
+    "full_support": 72554,
+    "id": "F035"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c]([O])[c][c]1",
+    "nheavy": 8,
+    "train_support": 32052,
+    "full_support": 73044,
+    "id": "F036"
+  },
+  {
+    "graph_key": "[C][C][C]=[C]",
+    "nheavy": 4,
+    "train_support": 30287,
+    "full_support": 105981,
+    "id": "F037"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 29745,
+    "full_support": 66690,
+    "id": "F038"
+  },
+  {
+    "graph_key": "[C]1[C][C][O][C][C]1",
+    "nheavy": 6,
+    "train_support": 29592,
+    "full_support": 106678,
+    "id": "F039"
+  },
+  {
+    "graph_key": "[C][O][C]([C])=[O]",
+    "nheavy": 5,
+    "train_support": 28908,
+    "full_support": 116431,
+    "id": "F040"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[C]",
+    "nheavy": 5,
+    "train_support": 28065,
+    "full_support": 101287,
+    "id": "F041"
+  },
+  {
+    "graph_key": "[C][C][C][N]",
+    "nheavy": 4,
+    "train_support": 28013,
+    "full_support": 69375,
+    "id": "F042"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O]",
+    "nheavy": 6,
+    "train_support": 27191,
+    "full_support": 117023,
+    "id": "F043"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][C][O][C]1",
+    "nheavy": 7,
+    "train_support": 27037,
+    "full_support": 99420,
+    "id": "F044"
+  },
+  {
+    "graph_key": "[C][C]1[C][C][C][C][O]1",
+    "nheavy": 7,
+    "train_support": 26962,
+    "full_support": 99638,
+    "id": "F045"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C]",
+    "nheavy": 7,
+    "train_support": 26888,
+    "full_support": 114301,
+    "id": "F046"
+  },
+  {
+    "graph_key": "[C][C][N][C]=[O]",
+    "nheavy": 5,
+    "train_support": 26342,
+    "full_support": 59660,
+    "id": "F047"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][O][C][C]1",
+    "nheavy": 7,
+    "train_support": 26270,
+    "full_support": 97766,
+    "id": "F048"
+  },
+  {
+    "graph_key": "[O][c]1[c][c][c][c][c]1[O]",
+    "nheavy": 8,
+    "train_support": 25869,
+    "full_support": 60295,
+    "id": "F049"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][O][C][C]1[O]",
+    "nheavy": 8,
+    "train_support": 25817,
+    "full_support": 96197,
+    "id": "F050"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][C][C][O]1",
+    "nheavy": 7,
+    "train_support": 25541,
+    "full_support": 95370,
+    "id": "F051"
+  },
+  {
+    "graph_key": "[C][C]1[O][C][C][C][C]1[O]",
+    "nheavy": 8,
+    "train_support": 25142,
+    "full_support": 93668,
+    "id": "F052"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]=[O]",
+    "nheavy": 6,
+    "train_support": 24939,
+    "full_support": 110236,
+    "id": "F053"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][C]([O])[O][C]1",
+    "nheavy": 8,
+    "train_support": 24849,
+    "full_support": 93020,
+    "id": "F054"
+  },
+  {
+    "graph_key": "[C][C]1[C][C]([O])[C][C][O]1",
+    "nheavy": 8,
+    "train_support": 24690,
+    "full_support": 92796,
+    "id": "F055"
+  },
+  {
+    "graph_key": "[O][C]1[C][O][C][C]([O])[C]1",
+    "nheavy": 8,
+    "train_support": 24628,
+    "full_support": 91074,
+    "id": "F056"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][O][C]([O])[C]1",
+    "nheavy": 8,
+    "train_support": 24602,
+    "full_support": 92336,
+    "id": "F057"
+  },
+  {
+    "graph_key": "[C][C]([C])=[C]",
+    "nheavy": 4,
+    "train_support": 24519,
+    "full_support": 65924,
+    "id": "F058"
+  },
+  {
+    "graph_key": "[O][C]1[C][C]([O])[C]([O])[C][O]1",
+    "nheavy": 9,
+    "train_support": 24248,
+    "full_support": 91129,
+    "id": "F059"
+  },
+  {
+    "graph_key": "[O][C]1[C][O][C][C]([O])[C]1[O]",
+    "nheavy": 9,
+    "train_support": 24144,
+    "full_support": 89678,
+    "id": "F060"
+  },
+  {
+    "graph_key": "[C][C]1[O][C][C][C]([O])[C]1[O]",
+    "nheavy": 9,
+    "train_support": 24063,
+    "full_support": 90851,
+    "id": "F061"
+  },
+  {
+    "graph_key": "[O]=[C][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 24047,
+    "full_support": 50285,
+    "id": "F062"
+  },
+  {
+    "graph_key": "[C][C]1[C][C][C][C]([O])[O]1",
+    "nheavy": 8,
+    "train_support": 23852,
+    "full_support": 90209,
+    "id": "F063"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][C][O][C]1[O]",
+    "nheavy": 8,
+    "train_support": 23824,
+    "full_support": 88281,
+    "id": "F064"
+  },
+  {
+    "graph_key": "[C][C]1[C][C][C]([O])[C][O]1",
+    "nheavy": 8,
+    "train_support": 23786,
+    "full_support": 88114,
+    "id": "F065"
+  },
+  {
+    "graph_key": "[C][C][C]=[C][C]",
+    "nheavy": 5,
+    "train_support": 23694,
+    "full_support": 88753,
+    "id": "F066"
+  },
+  {
+    "graph_key": "[O][C]1[C][O][C]([O])[C]([O])[C]1",
+    "nheavy": 9,
+    "train_support": 23461,
+    "full_support": 87168,
+    "id": "F067"
+  },
+  {
+    "graph_key": "[C][C][C][C]([O])=[O]",
+    "nheavy": 6,
+    "train_support": 23379,
+    "full_support": 106426,
+    "id": "F068"
+  },
+  {
+    "graph_key": "[C][C]1[O][C]([O])[C][C][C]1[O]",
+    "nheavy": 9,
+    "train_support": 23218,
+    "full_support": 88112,
+    "id": "F069"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][O][C]([O])[C]1[O]",
+    "nheavy": 9,
+    "train_support": 23205,
+    "full_support": 86473,
+    "id": "F070"
+  },
+  {
+    "graph_key": "[C][C]1[O][C][C]([O])[C][C]1[O]",
+    "nheavy": 9,
+    "train_support": 23021,
+    "full_support": 86116,
+    "id": "F071"
+  },
+  {
+    "graph_key": "[O][C]1[C][O][C]([O])[C]([O])[C]1[O]",
+    "nheavy": 10,
+    "train_support": 23011,
+    "full_support": 85854,
+    "id": "F072"
+  },
+  {
+    "graph_key": "[C][C]1[C][C]([O])[C][C]([O])[O]1",
+    "nheavy": 9,
+    "train_support": 23005,
+    "full_support": 87510,
+    "id": "F073"
+  },
+  {
+    "graph_key": "[C]=[C][C][O]",
+    "nheavy": 4,
+    "train_support": 22873,
+    "full_support": 65797,
+    "id": "F074"
+  },
+  {
+    "graph_key": "[C][C]1[C][C]([O])[C]([O])[C][O]1",
+    "nheavy": 9,
+    "train_support": 22859,
+    "full_support": 85838,
+    "id": "F075"
+  },
+  {
+    "graph_key": "[C][C][C][C]=[C]",
+    "nheavy": 5,
+    "train_support": 22684,
+    "full_support": 85682,
+    "id": "F076"
+  },
+  {
+    "graph_key": "[C][C]1[O][C]([O])[C][C]([O])[C]1[O]",
+    "nheavy": 10,
+    "train_support": 22668,
+    "full_support": 86337,
+    "id": "F077"
+  },
+  {
+    "graph_key": "[C][C]1[O][C][C]([O])[C]([O])[C]1[O]",
+    "nheavy": 10,
+    "train_support": 22598,
+    "full_support": 84869,
+    "id": "F078"
+  },
+  {
+    "graph_key": "[C][C][C][O][C]",
+    "nheavy": 5,
+    "train_support": 22508,
+    "full_support": 101463,
+    "id": "F079"
+  },
+  {
+    "graph_key": "[C][C]1[C][C][C]([O])[C]([O])[O]1",
+    "nheavy": 9,
+    "train_support": 22167,
+    "full_support": 83219,
+    "id": "F080"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c][c]([O])[c]1",
+    "nheavy": 8,
+    "train_support": 21945,
+    "full_support": 48577,
+    "id": "F081"
+  },
+  {
+    "graph_key": "[C][C]1[O][C]([O])[C]([O])[C][C]1[O]",
+    "nheavy": 10,
+    "train_support": 21843,
+    "full_support": 82247,
+    "id": "F082"
+  },
+  {
+    "graph_key": "[C][C]1[C][C]([O])[C]([O])[C]([O])[O]1",
+    "nheavy": 10,
+    "train_support": 21621,
+    "full_support": 81649,
+    "id": "F083"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C][C][C][O]1",
+    "nheavy": 8,
+    "train_support": 21475,
+    "full_support": 79870,
+    "id": "F084"
+  },
+  {
+    "graph_key": "[O][C][C]1[O][C][C][C][C]1[O]",
+    "nheavy": 9,
+    "train_support": 21152,
+    "full_support": 78721,
+    "id": "F085"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C]([O])[C][C][O]1",
+    "nheavy": 9,
+    "train_support": 21132,
+    "full_support": 78861,
+    "id": "F086"
+  },
+  {
+    "graph_key": "[O][C][C]1[O][C][C][C]([O])[C]1[O]",
+    "nheavy": 10,
+    "train_support": 21011,
+    "full_support": 78414,
+    "id": "F087"
+  },
+  {
+    "graph_key": "[C][C][C][N][C]",
+    "nheavy": 5,
+    "train_support": 20899,
+    "full_support": 51571,
+    "id": "F088"
+  },
+  {
+    "graph_key": "[C][N][C]([C])=[O]",
+    "nheavy": 5,
+    "train_support": 20678,
+    "full_support": 48013,
+    "id": "F089"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C][C]([O])[C][O]1",
+    "nheavy": 9,
+    "train_support": 20611,
+    "full_support": 77237,
+    "id": "F090"
+  },
+  {
+    "graph_key": "[C]=[C][C]=[O]",
+    "nheavy": 4,
+    "train_support": 20508,
+    "full_support": 56633,
+    "id": "F091"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C]([O])[C]([O])[C][O]1",
+    "nheavy": 10,
+    "train_support": 20507,
+    "full_support": 76974,
+    "id": "F092"
+  },
+  {
+    "graph_key": "[O][C][C]1[O][C][C]([O])[C][C]1[O]",
+    "nheavy": 10,
+    "train_support": 20499,
+    "full_support": 76805,
+    "id": "F093"
+  },
+  {
+    "graph_key": "[C][C]=[C]([C])[C]",
+    "nheavy": 5,
+    "train_support": 20109,
+    "full_support": 54760,
+    "id": "F094"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C][C][C]([O])[O]1",
+    "nheavy": 9,
+    "train_support": 19948,
+    "full_support": 74891,
+    "id": "F095"
+  },
+  {
+    "graph_key": "[C][C][O][C]=[O]",
+    "nheavy": 5,
+    "train_support": 19885,
+    "full_support": 92939,
+    "id": "F096"
+  },
+  {
+    "graph_key": "[O][C][C]1[O][C]([O])[C][C][C]1[O]",
+    "nheavy": 10,
+    "train_support": 19860,
+    "full_support": 74594,
+    "id": "F097"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C]([O])[C][C]([O])[O]1",
+    "nheavy": 10,
+    "train_support": 19831,
+    "full_support": 74628,
+    "id": "F098"
+  },
+  {
+    "graph_key": "[O][C][C]1[C][C][C]([O])[C]([O])[O]1",
+    "nheavy": 10,
+    "train_support": 19442,
+    "full_support": 73294,
+    "id": "F099"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C]",
+    "nheavy": 8,
+    "train_support": 19395,
+    "full_support": 93016,
+    "id": "F100"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][O]",
+    "nheavy": 7,
+    "train_support": 19145,
+    "full_support": 94628,
+    "id": "F101"
+  },
+  {
+    "graph_key": "[C][C][C][C]=[C][C]",
+    "nheavy": 6,
+    "train_support": 19030,
+    "full_support": 75767,
+    "id": "F102"
+  },
+  {
+    "graph_key": "[N][C][C][O]",
+    "nheavy": 4,
+    "train_support": 18998,
+    "full_support": 49520,
+    "id": "F103"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c][c]1[O]",
+    "nheavy": 9,
+    "train_support": 18985,
+    "full_support": 40956,
+    "id": "F104"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[O]",
+    "nheavy": 5,
+    "train_support": 18657,
+    "full_support": 57531,
+    "id": "F105"
+  },
+  {
+    "graph_key": "[C][C][N][C][C]",
+    "nheavy": 5,
+    "train_support": 18567,
+    "full_support": 44350,
+    "id": "F106"
+  },
+  {
+    "graph_key": "[c]1[c][c][c]2[o][c][c][c][c]2[c]1",
+    "nheavy": 10,
+    "train_support": 18322,
+    "full_support": 38196,
+    "id": "F107"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]=[C]",
+    "nheavy": 6,
+    "train_support": 18145,
+    "full_support": 70992,
+    "id": "F108"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][C]",
+    "nheavy": 9,
+    "train_support": 16795,
+    "full_support": 86148,
+    "id": "F109"
+  },
+  {
+    "graph_key": "[O][C][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 16793,
+    "full_support": 39449,
+    "id": "F110"
+  },
+  {
+    "graph_key": "[C][C][C]([N])=[O]",
+    "nheavy": 5,
+    "train_support": 16781,
+    "full_support": 41309,
+    "id": "F111"
+  },
+  {
+    "graph_key": "[O][C][C][O]",
+    "nheavy": 4,
+    "train_support": 16706,
+    "full_support": 91817,
+    "id": "F112"
+  },
+  {
+    "graph_key": "[C][C][N][C]([C])=[O]",
+    "nheavy": 6,
+    "train_support": 16299,
+    "full_support": 39605,
+    "id": "F113"
+  },
+  {
+    "graph_key": "[C][C]([C])[N]",
+    "nheavy": 4,
+    "train_support": 16282,
+    "full_support": 42533,
+    "id": "F114"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]=[O]",
+    "nheavy": 7,
+    "train_support": 16170,
+    "full_support": 86351,
+    "id": "F115"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]([O])=[O]",
+    "nheavy": 7,
+    "train_support": 16149,
+    "full_support": 86545,
+    "id": "F116"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c]([C])[c][c]1",
+    "nheavy": 9,
+    "train_support": 15912,
+    "full_support": 31111,
+    "id": "F117"
+  },
+  {
+    "graph_key": "[C][C][O][C][C]",
+    "nheavy": 5,
+    "train_support": 15709,
+    "full_support": 83820,
+    "id": "F118"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[O][C]",
+    "nheavy": 6,
+    "train_support": 15618,
+    "full_support": 82831,
+    "id": "F119"
+  },
+  {
+    "graph_key": "[C][C][C][C]([C])[C]",
+    "nheavy": 6,
+    "train_support": 15588,
+    "full_support": 67021,
+    "id": "F120"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]=[C][C]",
+    "nheavy": 7,
+    "train_support": 15443,
+    "full_support": 64059,
+    "id": "F121"
+  },
+  {
+    "graph_key": "[C][C][C][C][N]",
+    "nheavy": 5,
+    "train_support": 15180,
+    "full_support": 40181,
+    "id": "F122"
+  },
+  {
+    "graph_key": "[N][C][C]=[O]",
+    "nheavy": 4,
+    "train_support": 15145,
+    "full_support": 38757,
+    "id": "F123"
+  },
+  {
+    "graph_key": "[O][c]1[c][c][c][c]([O])[c]1",
+    "nheavy": 8,
+    "train_support": 15060,
+    "full_support": 32801,
+    "id": "F124"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c]([O])[c]([O])[c]1",
+    "nheavy": 9,
+    "train_support": 14888,
+    "full_support": 33696,
+    "id": "F125"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][O]",
+    "nheavy": 8,
+    "train_support": 14666,
+    "full_support": 82618,
+    "id": "F126"
+  },
+  {
+    "graph_key": "[C][C][O][C]([C])=[O]",
+    "nheavy": 6,
+    "train_support": 14575,
+    "full_support": 80801,
+    "id": "F127"
+  },
+  {
+    "graph_key": "[C][N][C][C][O]",
+    "nheavy": 5,
+    "train_support": 14393,
+    "full_support": 36832,
+    "id": "F128"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C]",
+    "nheavy": 6,
+    "train_support": 14385,
+    "full_support": 81266,
+    "id": "F129"
+  },
+  {
+    "graph_key": "[O][C][C][C][O]",
+    "nheavy": 5,
+    "train_support": 14349,
+    "full_support": 85579,
+    "id": "F130"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][C][C]",
+    "nheavy": 10,
+    "train_support": 14139,
+    "full_support": 77127,
+    "id": "F131"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c]([C])[c]1",
+    "nheavy": 9,
+    "train_support": 14099,
+    "full_support": 28684,
+    "id": "F132"
+  },
+  {
+    "graph_key": "[N][c]1[c][c][c][c][c]1",
+    "nheavy": 7,
+    "train_support": 13867,
+    "full_support": 29276,
+    "id": "F133"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c]([O])[c][c]1",
+    "nheavy": 9,
+    "train_support": 13813,
+    "full_support": 29306,
+    "id": "F134"
+  },
+  {
+    "graph_key": "[C][C][C][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 13793,
+    "full_support": 32346,
+    "id": "F135"
+  },
+  {
+    "graph_key": "[C][C][C][N][C][C]",
+    "nheavy": 6,
+    "train_support": 13526,
+    "full_support": 34507,
+    "id": "F136"
+  },
+  {
+    "graph_key": "[C][C]([O])[C][O]",
+    "nheavy": 5,
+    "train_support": 13497,
+    "full_support": 84154,
+    "id": "F137"
+  },
+  {
+    "graph_key": "[C][N][C]([C])[C]",
+    "nheavy": 5,
+    "train_support": 13370,
+    "full_support": 34955,
+    "id": "F138"
+  },
+  {
+    "graph_key": "[C][C]=[C][C][O]",
+    "nheavy": 5,
+    "train_support": 13322,
+    "full_support": 38801,
+    "id": "F139"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C]=[O]",
+    "nheavy": 8,
+    "train_support": 13137,
+    "full_support": 78429,
+    "id": "F140"
+  },
+  {
+    "graph_key": "[C][C][C][O][C][C]",
+    "nheavy": 6,
+    "train_support": 12882,
+    "full_support": 77226,
+    "id": "F141"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c][c][c]1[O]",
+    "nheavy": 8,
+    "train_support": 12849,
+    "full_support": 26011,
+    "id": "F142"
+  },
+  {
+    "graph_key": "[C]=[C][C]([O])=[O]",
+    "nheavy": 5,
+    "train_support": 12805,
+    "full_support": 38087,
+    "id": "F143"
+  },
+  {
+    "graph_key": "[C][N][C][C]=[O]",
+    "nheavy": 5,
+    "train_support": 12617,
+    "full_support": 32015,
+    "id": "F144"
+  },
+  {
+    "graph_key": "[C][C]([N])[C]=[O]",
+    "nheavy": 5,
+    "train_support": 12596,
+    "full_support": 33017,
+    "id": "F145"
+  },
+  {
+    "graph_key": "[C][C][C][N][C]=[O]",
+    "nheavy": 6,
+    "train_support": 12382,
+    "full_support": 32266,
+    "id": "F146"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][O]",
+    "nheavy": 9,
+    "train_support": 12327,
+    "full_support": 75857,
+    "id": "F147"
+  },
+  {
+    "graph_key": "[C][C]([C])[N][C]=[O]",
+    "nheavy": 6,
+    "train_support": 12311,
+    "full_support": 32265,
+    "id": "F148"
+  },
+  {
+    "graph_key": "[O][C][C]=[O]",
+    "nheavy": 4,
+    "train_support": 12150,
+    "full_support": 30777,
+    "id": "F149"
+  },
+  {
+    "graph_key": "[C][C][C][C]([C])[O]",
+    "nheavy": 6,
+    "train_support": 12071,
+    "full_support": 36035,
+    "id": "F150"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[N][C]",
+    "nheavy": 6,
+    "train_support": 11651,
+    "full_support": 29990,
+    "id": "F151"
+  },
+  {
+    "graph_key": "[O]=[C][C][N][C]=[O]",
+    "nheavy": 6,
+    "train_support": 11569,
+    "full_support": 29504,
+    "id": "F152"
+  },
+  {
+    "graph_key": "[C][C][C][C][N][C]",
+    "nheavy": 6,
+    "train_support": 11558,
+    "full_support": 31261,
+    "id": "F153"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C]=[O]",
+    "nheavy": 9,
+    "train_support": 11541,
+    "full_support": 73426,
+    "id": "F154"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]=[C]",
+    "nheavy": 7,
+    "train_support": 11456,
+    "full_support": 51895,
+    "id": "F155"
+  },
+  {
+    "graph_key": "[C][C][C]=[C][C][C]",
+    "nheavy": 6,
+    "train_support": 11359,
+    "full_support": 53315,
+    "id": "F156"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]([C])[C]",
+    "nheavy": 7,
+    "train_support": 11222,
+    "full_support": 53009,
+    "id": "F157"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]([O])=[O]",
+    "nheavy": 8,
+    "train_support": 11174,
+    "full_support": 72180,
+    "id": "F158"
+  },
+  {
+    "graph_key": "[C][N][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 11098,
+    "full_support": 23430,
+    "id": "F159"
+  },
+  {
+    "graph_key": "[N][C][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 11098,
+    "full_support": 21730,
+    "id": "F160"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O][C]",
+    "nheavy": 7,
+    "train_support": 11090,
+    "full_support": 71976,
+    "id": "F161"
+  },
+  {
+    "graph_key": "[C][C][C][O][C]=[O]",
+    "nheavy": 6,
+    "train_support": 11005,
+    "full_support": 71642,
+    "id": "F162"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][C][O]",
+    "nheavy": 10,
+    "train_support": 10946,
+    "full_support": 71950,
+    "id": "F163"
+  },
+  {
+    "graph_key": "[C][C][C][C]=[C][C][C]",
+    "nheavy": 7,
+    "train_support": 10932,
+    "full_support": 52112,
+    "id": "F164"
+  },
+  {
+    "graph_key": "[C][O][C]([C])[C]",
+    "nheavy": 5,
+    "train_support": 10826,
+    "full_support": 72464,
+    "id": "F165"
+  },
+  {
+    "graph_key": "[O][C][C][N][C]=[O]",
+    "nheavy": 6,
+    "train_support": 10756,
+    "full_support": 28209,
+    "id": "F166"
+  },
+  {
+    "graph_key": "[C]=[C][c]1[c][c][c][c][c]1",
+    "nheavy": 8,
+    "train_support": 10700,
+    "full_support": 27938,
+    "id": "F167"
+  },
+  {
+    "graph_key": "[C][C]=[C][C]=[O]",
+    "nheavy": 5,
+    "train_support": 10638,
+    "full_support": 30037,
+    "id": "F168"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c]([C])[c][c][c]1[O]",
+    "nheavy": 10,
+    "train_support": 10581,
+    "full_support": 22172,
+    "id": "F169"
+  },
+  {
+    "graph_key": "[O][C](=[O])[c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 10518,
+    "full_support": 24797,
+    "id": "F170"
+  },
+  {
+    "graph_key": "[C][N][C]([C])[C]=[O]",
+    "nheavy": 6,
+    "train_support": 10481,
+    "full_support": 27398,
+    "id": "F171"
+  },
+  {
+    "graph_key": "[C][C]([C])[C][O]",
+    "nheavy": 5,
+    "train_support": 10471,
+    "full_support": 31654,
+    "id": "F172"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[O][C]",
+    "nheavy": 7,
+    "train_support": 10363,
+    "full_support": 70888,
+    "id": "F173"
+  },
+  {
+    "graph_key": "[C][C]([N])[C][O]",
+    "nheavy": 5,
+    "train_support": 10268,
+    "full_support": 28810,
+    "id": "F174"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][C]=[O]",
+    "nheavy": 10,
+    "train_support": 10183,
+    "full_support": 69633,
+    "id": "F175"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[N]",
+    "nheavy": 5,
+    "train_support": 10117,
+    "full_support": 28754,
+    "id": "F176"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c]([O])[c]1",
+    "nheavy": 9,
+    "train_support": 10017,
+    "full_support": 19871,
+    "id": "F177"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]([C])[C]",
+    "nheavy": 8,
+    "train_support": 9975,
+    "full_support": 49474,
+    "id": "F178"
+  },
+  {
+    "graph_key": "[C][C]([C]=[O])[N][C]=[O]",
+    "nheavy": 7,
+    "train_support": 9928,
+    "full_support": 25876,
+    "id": "F179"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C][C]",
+    "nheavy": 7,
+    "train_support": 9885,
+    "full_support": 69317,
+    "id": "F180"
+  },
+  {
+    "graph_key": "[C][O][C][C][O]",
+    "nheavy": 5,
+    "train_support": 9878,
+    "full_support": 69511,
+    "id": "F181"
+  },
+  {
+    "graph_key": "[C][C][C][O][C]([C])=[O]",
+    "nheavy": 7,
+    "train_support": 9853,
+    "full_support": 68955,
+    "id": "F182"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c][c]1[O][C]",
+    "nheavy": 10,
+    "train_support": 9723,
+    "full_support": 19016,
+    "id": "F183"
+  },
+  {
+    "graph_key": "[C][C][N][C](=[O])[C][C]",
+    "nheavy": 7,
+    "train_support": 9629,
+    "full_support": 25905,
+    "id": "F184"
+  },
+  {
+    "graph_key": "[N][C][C]([O])=[O]",
+    "nheavy": 5,
+    "train_support": 9595,
+    "full_support": 24417,
+    "id": "F185"
+  },
+  {
+    "graph_key": "[c]1[c][c][n][c][c]1",
+    "nheavy": 6,
+    "train_support": 9583,
+    "full_support": 18714,
+    "id": "F186"
+  },
+  {
+    "graph_key": "[C][C][C]([C])=[C]",
+    "nheavy": 5,
+    "train_support": 9559,
+    "full_support": 25917,
+    "id": "F187"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]=[C][C]",
+    "nheavy": 8,
+    "train_support": 9557,
+    "full_support": 47002,
+    "id": "F188"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C]([O])=[O]",
+    "nheavy": 9,
+    "train_support": 9523,
+    "full_support": 67975,
+    "id": "F189"
+  },
+  {
+    "graph_key": "[C][C][N][C][C][O]",
+    "nheavy": 6,
+    "train_support": 9369,
+    "full_support": 24770,
+    "id": "F190"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[C][C]",
+    "nheavy": 6,
+    "train_support": 9239,
+    "full_support": 37392,
+    "id": "F191"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]([C])[O]",
+    "nheavy": 7,
+    "train_support": 9219,
+    "full_support": 26259,
+    "id": "F192"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c][c]([O])[c]1",
+    "nheavy": 9,
+    "train_support": 9196,
+    "full_support": 18843,
+    "id": "F193"
+  },
+  {
+    "graph_key": "[C][C]([C])[O][C]=[O]",
+    "nheavy": 6,
+    "train_support": 9144,
+    "full_support": 66702,
+    "id": "F194"
+  },
+  {
+    "graph_key": "[C][C][C][C]([N])=[O]",
+    "nheavy": 6,
+    "train_support": 9102,
+    "full_support": 25467,
+    "id": "F195"
+  },
+  {
+    "graph_key": "[C][C][C]([O])[C][C]",
+    "nheavy": 6,
+    "train_support": 9081,
+    "full_support": 27811,
+    "id": "F196"
+  },
+  {
+    "graph_key": "[C][C]=[C][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 8977,
+    "full_support": 23722,
+    "id": "F197"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][O][C]",
+    "nheavy": 8,
+    "train_support": 8903,
+    "full_support": 66077,
+    "id": "F198"
+  },
+  {
+    "graph_key": "[C][O][C][C][C][O]",
+    "nheavy": 6,
+    "train_support": 8869,
+    "full_support": 67833,
+    "id": "F199"
+  },
+  {
+    "graph_key": "[O][c]1[c][c][c]([C]=[O])[c][c]1",
+    "nheavy": 9,
+    "train_support": 8837,
+    "full_support": 19112,
+    "id": "F200"
+  },
+  {
+    "graph_key": "[C][C][O][C](=[O])[C][C]",
+    "nheavy": 7,
+    "train_support": 8824,
+    "full_support": 67193,
+    "id": "F201"
+  },
+  {
+    "graph_key": "[O]=[C][N][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 8756,
+    "full_support": 18417,
+    "id": "F202"
+  },
+  {
+    "graph_key": "[C][N][C]([C])[C][O]",
+    "nheavy": 6,
+    "train_support": 8752,
+    "full_support": 24023,
+    "id": "F203"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]=[C][C][C]",
+    "nheavy": 8,
+    "train_support": 8571,
+    "full_support": 44666,
+    "id": "F204"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][N]",
+    "nheavy": 6,
+    "train_support": 8559,
+    "full_support": 23885,
+    "id": "F205"
+  },
+  {
+    "graph_key": "[C]1[C][C][O][C]1",
+    "nheavy": 5,
+    "train_support": 8481,
+    "full_support": 25113,
+    "id": "F206"
+  },
+  {
+    "graph_key": "[C][C][C]=[C]([C])[C]",
+    "nheavy": 6,
+    "train_support": 8398,
+    "full_support": 24701,
+    "id": "F207"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C]([O])=[O]",
+    "nheavy": 10,
+    "train_support": 8396,
+    "full_support": 64497,
+    "id": "F208"
+  },
+  {
+    "graph_key": "[C][N][C][C]([O])=[O]",
+    "nheavy": 6,
+    "train_support": 8337,
+    "full_support": 20206,
+    "id": "F209"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C]=[C]",
+    "nheavy": 8,
+    "train_support": 8313,
+    "full_support": 42168,
+    "id": "F210"
+  },
+  {
+    "graph_key": "[C][C]([N])[C]([O])=[O]",
+    "nheavy": 6,
+    "train_support": 8299,
+    "full_support": 21261,
+    "id": "F211"
+  },
+  {
+    "graph_key": "[C][C][C][N][C]([C])=[O]",
+    "nheavy": 7,
+    "train_support": 8271,
+    "full_support": 23290,
+    "id": "F212"
+  },
+  {
+    "graph_key": "[C][C](=[C])[C][O]",
+    "nheavy": 5,
+    "train_support": 8268,
+    "full_support": 23603,
+    "id": "F213"
+  },
+  {
+    "graph_key": "[C][C][C][C][C](=[O])[O][C]",
+    "nheavy": 8,
+    "train_support": 8267,
+    "full_support": 65184,
+    "id": "F214"
+  },
+  {
+    "graph_key": "[c]1[c][c][c]2[n][c][c][c]2[c]1",
+    "nheavy": 9,
+    "train_support": 8261,
+    "full_support": 15273,
+    "id": "F215"
+  },
+  {
+    "graph_key": "[C][C][C][C][N][C][C]",
+    "nheavy": 7,
+    "train_support": 8252,
+    "full_support": 23318,
+    "id": "F216"
+  },
+  {
+    "graph_key": "[C][C]([C][O])[N][C]=[O]",
+    "nheavy": 7,
+    "train_support": 8249,
+    "full_support": 22606,
+    "id": "F217"
+  },
+  {
+    "graph_key": "[C]1[C][C][C][C][C]1",
+    "nheavy": 6,
+    "train_support": 8235,
+    "full_support": 24631,
+    "id": "F218"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O][C][C]",
+    "nheavy": 8,
+    "train_support": 8232,
+    "full_support": 64633,
+    "id": "F219"
+  },
+  {
+    "graph_key": "[C][C][C]([N])[C]=[O]",
+    "nheavy": 6,
+    "train_support": 8148,
+    "full_support": 22538,
+    "id": "F220"
+  },
+  {
+    "graph_key": "[C][C][N][C]([C])[C]",
+    "nheavy": 6,
+    "train_support": 8098,
+    "full_support": 23167,
+    "id": "F221"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][O][C]",
+    "nheavy": 9,
+    "train_support": 8010,
+    "full_support": 63812,
+    "id": "F222"
+  },
+  {
+    "graph_key": "[C][C][O][C]([C])[C]",
+    "nheavy": 6,
+    "train_support": 7963,
+    "full_support": 64655,
+    "id": "F223"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[N][C]",
+    "nheavy": 6,
+    "train_support": 7931,
+    "full_support": 23329,
+    "id": "F224"
+  },
+  {
+    "graph_key": "[C][C][O][C][C][O]",
+    "nheavy": 6,
+    "train_support": 7902,
+    "full_support": 64466,
+    "id": "F225"
+  },
+  {
+    "graph_key": "[O][C](=[O])[C][N][C]=[O]",
+    "nheavy": 7,
+    "train_support": 7897,
+    "full_support": 19049,
+    "id": "F226"
+  },
+  {
+    "graph_key": "[O]=[S]",
+    "nheavy": 2,
+    "train_support": 7882,
+    "full_support": 16612,
+    "id": "F227"
+  },
+  {
+    "graph_key": "[O]=[S]=[O]",
+    "nheavy": 3,
+    "train_support": 7854,
+    "full_support": 16498,
+    "id": "F228"
+  },
+  {
+    "graph_key": "[O][C][C]([O])[C][O]",
+    "nheavy": 6,
+    "train_support": 7799,
+    "full_support": 65916,
+    "id": "F229"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C][C][C][O]1",
+    "nheavy": 8,
+    "train_support": 7698,
+    "full_support": 32742,
+    "id": "F230"
+  },
+  {
+    "graph_key": "[N][C][C][N]",
+    "nheavy": 4,
+    "train_support": 7676,
+    "full_support": 19972,
+    "id": "F231"
+  },
+  {
+    "graph_key": "[O][C][C][C]=[O]",
+    "nheavy": 5,
+    "train_support": 7665,
+    "full_support": 23944,
+    "id": "F232"
+  },
+  {
+    "graph_key": "[C][C]([C])[N][C]([C])=[O]",
+    "nheavy": 7,
+    "train_support": 7649,
+    "full_support": 22181,
+    "id": "F233"
+  },
+  {
+    "graph_key": "[C][C]([C])=[O]",
+    "nheavy": 4,
+    "train_support": 7596,
+    "full_support": 19451,
+    "id": "F234"
+  },
+  {
+    "graph_key": "[C][C]([C])[O][C]([C])=[O]",
+    "nheavy": 7,
+    "train_support": 7577,
+    "full_support": 63063,
+    "id": "F235"
+  },
+  {
+    "graph_key": "[Cl][c]1[c][c][c][c][c]1",
+    "nheavy": 7,
+    "train_support": 7569,
+    "full_support": 15542,
+    "id": "F236"
+  },
+  {
+    "graph_key": "[C][C][N][C][C]=[O]",
+    "nheavy": 6,
+    "train_support": 7543,
+    "full_support": 20552,
+    "id": "F237"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C][C]([O])[C][O]1",
+    "nheavy": 9,
+    "train_support": 7530,
+    "full_support": 32236,
+    "id": "F238"
+  },
+  {
+    "graph_key": "[C][O][C][C]([C])[O]",
+    "nheavy": 6,
+    "train_support": 7501,
+    "full_support": 64350,
+    "id": "F239"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][O][C]",
+    "nheavy": 10,
+    "train_support": 7495,
+    "full_support": 62097,
+    "id": "F240"
+  },
+  {
+    "graph_key": "[C][C]([C])[C][C]=[O]",
+    "nheavy": 6,
+    "train_support": 7448,
+    "full_support": 19933,
+    "id": "F241"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C]([O])[C][C][O]1",
+    "nheavy": 9,
+    "train_support": 7391,
+    "full_support": 32068,
+    "id": "F242"
+  },
+  {
+    "graph_key": "[C][C]([C])[C]=[O]",
+    "nheavy": 5,
+    "train_support": 7380,
+    "full_support": 20343,
+    "id": "F243"
+  },
+  {
+    "graph_key": "[C][S]",
+    "nheavy": 2,
+    "train_support": 7375,
+    "full_support": 16830,
+    "id": "F244"
+  },
+  {
+    "graph_key": "[C][O][C]1[O][C][C][C][C]1[O]",
+    "nheavy": 9,
+    "train_support": 7356,
+    "full_support": 31448,
+    "id": "F245"
+  },
+  {
+    "graph_key": "[C][C](=[O])[N][C][C][O]",
+    "nheavy": 7,
+    "train_support": 7333,
+    "full_support": 20081,
+    "id": "F246"
+  },
+  {
+    "graph_key": "[O]=[C][C][C][c]1[c][c][c][c][c]1",
+    "nheavy": 10,
+    "train_support": 7330,
+    "full_support": 16258,
+    "id": "F247"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[N][C]=[O]",
+    "nheavy": 7,
+    "train_support": 7324,
+    "full_support": 21719,
+    "id": "F248"
+  },
+  {
+    "graph_key": "[C][O][C]1[O][C][C]([O])[C][C]1[O]",
+    "nheavy": 10,
+    "train_support": 7310,
+    "full_support": 31337,
+    "id": "F249"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C]([O])[C]([O])[C][O]1",
+    "nheavy": 10,
+    "train_support": 7300,
+    "full_support": 31761,
+    "id": "F250"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[O][C][C]",
+    "nheavy": 8,
+    "train_support": 7268,
+    "full_support": 63190,
+    "id": "F251"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][O][C][C]",
+    "nheavy": 9,
+    "train_support": 7227,
+    "full_support": 62007,
+    "id": "F252"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C]=[C][C]",
+    "nheavy": 9,
+    "train_support": 7204,
+    "full_support": 39263,
+    "id": "F253"
+  },
+  {
+    "graph_key": "[C][N][C][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 7198,
+    "full_support": 14745,
+    "id": "F254"
+  },
+  {
+    "graph_key": "[O][C][C][O][C]=[O]",
+    "nheavy": 6,
+    "train_support": 7184,
+    "full_support": 62557,
+    "id": "F255"
+  },
+  {
+    "graph_key": "[C][C][O][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 7179,
+    "full_support": 15152,
+    "id": "F256"
+  },
+  {
+    "graph_key": "[C][C][C][C]([O])[C][C]",
+    "nheavy": 7,
+    "train_support": 7167,
+    "full_support": 21427,
+    "id": "F257"
+  },
+  {
+    "graph_key": "[C][N][C][C][N]",
+    "nheavy": 5,
+    "train_support": 7161,
+    "full_support": 18903,
+    "id": "F258"
+  },
+  {
+    "graph_key": "[C][O][C]1[O][C][C][C]([O])[C]1[O]",
+    "nheavy": 10,
+    "train_support": 7155,
+    "full_support": 31099,
+    "id": "F259"
+  },
+  {
+    "graph_key": "[C][C](=[O])[N][C][C]=[O]",
+    "nheavy": 7,
+    "train_support": 7103,
+    "full_support": 19658,
+    "id": "F260"
+  },
+  {
+    "graph_key": "[O]=[C][C]=[C][c]1[c][c][c][c][c]1",
+    "nheavy": 10,
+    "train_support": 7078,
+    "full_support": 19439,
+    "id": "F261"
+  },
+  {
+    "graph_key": "[C][N][C]([C])[C]([O])=[O]",
+    "nheavy": 7,
+    "train_support": 7071,
+    "full_support": 17340,
+    "id": "F262"
+  },
+  {
+    "graph_key": "[C][C][C][c]1[c][c][c]([O])[c][c]1",
+    "nheavy": 10,
+    "train_support": 7066,
+    "full_support": 14976,
+    "id": "F263"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C]=[C]",
+    "nheavy": 9,
+    "train_support": 7038,
+    "full_support": 37503,
+    "id": "F264"
+  },
+  {
+    "graph_key": "[C][C][O][C][C][C][O]",
+    "nheavy": 7,
+    "train_support": 7023,
+    "full_support": 62323,
+    "id": "F265"
+  },
+  {
+    "graph_key": "[N][C][C][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 6947,
+    "full_support": 15456,
+    "id": "F266"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C](=[O])[O][C]",
+    "nheavy": 9,
+    "train_support": 6936,
+    "full_support": 61259,
+    "id": "F267"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C][C][C]([C])[O]1",
+    "nheavy": 9,
+    "train_support": 6928,
+    "full_support": 29833,
+    "id": "F268"
+  },
+  {
+    "graph_key": "[C][C]=[C][C]([O])=[O]",
+    "nheavy": 6,
+    "train_support": 6921,
+    "full_support": 20215,
+    "id": "F269"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]=[C][C][C]",
+    "nheavy": 9,
+    "train_support": 6914,
+    "full_support": 39964,
+    "id": "F270"
+  },
+  {
+    "graph_key": "[N][C][C]([N])=[O]",
+    "nheavy": 5,
+    "train_support": 6835,
+    "full_support": 18246,
+    "id": "F271"
+  },
+  {
+    "graph_key": "[C]1[C][C][N][C][C]1",
+    "nheavy": 6,
+    "train_support": 6814,
+    "full_support": 13778,
+    "id": "F272"
+  },
+  {
+    "graph_key": "[c]1[c][c][o][c]1",
+    "nheavy": 5,
+    "train_support": 6801,
+    "full_support": 15792,
+    "id": "F273"
+  },
+  {
+    "graph_key": "[C][C][C][O][C][C][C]",
+    "nheavy": 7,
+    "train_support": 6795,
+    "full_support": 61811,
+    "id": "F274"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C][C]([O])[C]([C])[O]1",
+    "nheavy": 10,
+    "train_support": 6781,
+    "full_support": 29381,
+    "id": "F275"
+  },
+  {
+    "graph_key": "[C][C](=[O])[O][C][C][O]",
+    "nheavy": 7,
+    "train_support": 6745,
+    "full_support": 61559,
+    "id": "F276"
+  },
+  {
+    "graph_key": "[C][C][C][C]=[C]([C])[C]",
+    "nheavy": 7,
+    "train_support": 6732,
+    "full_support": 20047,
+    "id": "F277"
+  },
+  {
+    "graph_key": "[C][C][C][C]([C])=[C]",
+    "nheavy": 6,
+    "train_support": 6724,
+    "full_support": 18266,
+    "id": "F278"
+  },
+  {
+    "graph_key": "[C][C]([N][C]=[O])[C]([O])=[O]",
+    "nheavy": 8,
+    "train_support": 6699,
+    "full_support": 16323,
+    "id": "F279"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][O][C][C]",
+    "nheavy": 10,
+    "train_support": 6686,
+    "full_support": 60536,
+    "id": "F280"
+  },
+  {
+    "graph_key": "[C][C][C]([C])=[C][C]",
+    "nheavy": 6,
+    "train_support": 6662,
+    "full_support": 18262,
+    "id": "F281"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c]([C])[c][c]1[O]",
+    "nheavy": 10,
+    "train_support": 6640,
+    "full_support": 13219,
+    "id": "F282"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c]([O][C])[c]1",
+    "nheavy": 10,
+    "train_support": 6638,
+    "full_support": 13263,
+    "id": "F283"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C]([O])[C][C]([C])[O]1",
+    "nheavy": 10,
+    "train_support": 6631,
+    "full_support": 29193,
+    "id": "F284"
+  },
+  {
+    "graph_key": "[C][O][C]1[O][C]([C])[C][C][C]1[O]",
+    "nheavy": 10,
+    "train_support": 6601,
+    "full_support": 28580,
+    "id": "F285"
+  },
+  {
+    "graph_key": "[O][C][C][C][O][C]=[O]",
+    "nheavy": 7,
+    "train_support": 6585,
+    "full_support": 61043,
+    "id": "F286"
+  },
+  {
+    "graph_key": "[C][C]([C])([C])[O]",
+    "nheavy": 5,
+    "train_support": 6550,
+    "full_support": 17977,
+    "id": "F287"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C](=[O])[O][C]",
+    "nheavy": 10,
+    "train_support": 6540,
+    "full_support": 60090,
+    "id": "F288"
+  },
+  {
+    "graph_key": "[O][c]1[c][c][c][c]([O])[c]1[O]",
+    "nheavy": 9,
+    "train_support": 6540,
+    "full_support": 15859,
+    "id": "F289"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c]([O])[c]([O])[c]1",
+    "nheavy": 10,
+    "train_support": 6509,
+    "full_support": 13194,
+    "id": "F290"
+  },
+  {
+    "graph_key": "[N][C][N]",
+    "nheavy": 3,
+    "train_support": 6498,
+    "full_support": 16591,
+    "id": "F291"
+  },
+  {
+    "graph_key": "[C][C][C]([C]=[O])[N][C]",
+    "nheavy": 7,
+    "train_support": 6491,
+    "full_support": 18495,
+    "id": "F292"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[N][C]",
+    "nheavy": 7,
+    "train_support": 6482,
+    "full_support": 19339,
+    "id": "F293"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C][C][C]",
+    "nheavy": 8,
+    "train_support": 6462,
+    "full_support": 60920,
+    "id": "F294"
+  },
+  {
+    "graph_key": "[C][C][C][O][C](=[O])[C][C]",
+    "nheavy": 8,
+    "train_support": 6454,
+    "full_support": 60848,
+    "id": "F295"
+  },
+  {
+    "graph_key": "[C]=[C][c]1[c][c][c]([O])[c][c]1",
+    "nheavy": 9,
+    "train_support": 6437,
+    "full_support": 17688,
+    "id": "F296"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C]([C])[O]",
+    "nheavy": 8,
+    "train_support": 6425,
+    "full_support": 18792,
+    "id": "F297"
+  },
+  {
+    "graph_key": "[C][C]1[C][C][C][O]1",
+    "nheavy": 6,
+    "train_support": 6421,
+    "full_support": 18509,
+    "id": "F298"
+  },
+  {
+    "graph_key": "[C][C][C][C]([C])[N]",
+    "nheavy": 6,
+    "train_support": 6377,
+    "full_support": 18545,
+    "id": "F299"
+  },
+  {
+    "graph_key": "[C][C][O][C][C]([C])[O]",
+    "nheavy": 7,
+    "train_support": 6375,
+    "full_support": 61036,
+    "id": "F300"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C]=[C][C]",
+    "nheavy": 10,
+    "train_support": 6369,
+    "full_support": 35819,
+    "id": "F301"
+  },
+  {
+    "graph_key": "[C][C](=[O])[O][C][C][C][O]",
+    "nheavy": 8,
+    "train_support": 6368,
+    "full_support": 60553,
+    "id": "F302"
+  },
+  {
+    "graph_key": "[C][C][C][C][N][C]=[O]",
+    "nheavy": 7,
+    "train_support": 6345,
+    "full_support": 17829,
+    "id": "F303"
+  },
+  {
+    "graph_key": "[C][C][C][C][C](=[O])[O][C][C]",
+    "nheavy": 9,
+    "train_support": 6338,
+    "full_support": 60314,
+    "id": "F304"
+  },
+  {
+    "graph_key": "[C][C]([C])[C]=[C]",
+    "nheavy": 5,
+    "train_support": 6325,
+    "full_support": 19144,
+    "id": "F305"
+  },
+  {
+    "graph_key": "[C][C][N][C]([C])[C]=[O]",
+    "nheavy": 7,
+    "train_support": 6268,
+    "full_support": 17789,
+    "id": "F306"
+  },
+  {
+    "graph_key": "[C][C](=[C])[C]=[O]",
+    "nheavy": 5,
+    "train_support": 6229,
+    "full_support": 17967,
+    "id": "F307"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][N][C]",
+    "nheavy": 7,
+    "train_support": 6212,
+    "full_support": 17931,
+    "id": "F308"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c]([O][C])[c][c]1",
+    "nheavy": 10,
+    "train_support": 6201,
+    "full_support": 11644,
+    "id": "F309"
+  },
+  {
+    "graph_key": "[C][O][C][C]([O])[C][O]",
+    "nheavy": 7,
+    "train_support": 6181,
+    "full_support": 60529,
+    "id": "F310"
+  },
+  {
+    "graph_key": "[C][C][C]([C])=[O]",
+    "nheavy": 5,
+    "train_support": 6149,
+    "full_support": 15604,
+    "id": "F311"
+  },
+  {
+    "graph_key": "[C]1[C][C][N][C]1",
+    "nheavy": 5,
+    "train_support": 6147,
+    "full_support": 13985,
+    "id": "F312"
+  },
+  {
+    "graph_key": "[C]=[C][C]=[C]",
+    "nheavy": 4,
+    "train_support": 6137,
+    "full_support": 19192,
+    "id": "F313"
+  },
+  {
+    "graph_key": "[C][C]=[C]([C])[C][O]",
+    "nheavy": 6,
+    "train_support": 6129,
+    "full_support": 18282,
+    "id": "F314"
+  },
+  {
+    "graph_key": "[C][C]([C]=[O])[N][C]([C])=[O]",
+    "nheavy": 8,
+    "train_support": 6120,
+    "full_support": 17417,
+    "id": "F315"
+  },
+  {
+    "graph_key": "[C][C][C]([C]=[O])[N][C]=[O]",
+    "nheavy": 8,
+    "train_support": 6120,
+    "full_support": 17467,
+    "id": "F316"
+  },
+  {
+    "graph_key": "[C][O][c]1[c][c][c][c][c]1[C]",
+    "nheavy": 9,
+    "train_support": 6103,
+    "full_support": 11208,
+    "id": "F317"
+  },
+  {
+    "graph_key": "[C][N]([C])[C]",
+    "nheavy": 4,
+    "train_support": 6090,
+    "full_support": 13255,
+    "id": "F318"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[C][O]",
+    "nheavy": 6,
+    "train_support": 6067,
+    "full_support": 18994,
+    "id": "F319"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]=[C]([C])[C]",
+    "nheavy": 8,
+    "train_support": 6061,
+    "full_support": 17437,
+    "id": "F320"
+  },
+  {
+    "graph_key": "[C][C]([O])[C][O][C]=[O]",
+    "nheavy": 7,
+    "train_support": 6042,
+    "full_support": 59768,
+    "id": "F321"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C][C][C]=[C]",
+    "nheavy": 10,
+    "train_support": 6032,
+    "full_support": 33771,
+    "id": "F322"
+  },
+  {
+    "graph_key": "[C][C]([O])[C]=[C]",
+    "nheavy": 5,
+    "train_support": 6031,
+    "full_support": 18649,
+    "id": "F323"
+  },
+  {
+    "graph_key": "[C][O][C][C]=[C]",
+    "nheavy": 5,
+    "train_support": 6028,
+    "full_support": 16731,
+    "id": "F324"
+  },
+  {
+    "graph_key": "[C]=[N]",
+    "nheavy": 2,
+    "train_support": 6026,
+    "full_support": 16656,
+    "id": "F325"
+  },
+  {
+    "graph_key": "[C][O][C]([C])[C][O]",
+    "nheavy": 6,
+    "train_support": 5992,
+    "full_support": 60045,
+    "id": "F326"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O][C][C][C]",
+    "nheavy": 9,
+    "train_support": 5975,
+    "full_support": 59320,
+    "id": "F327"
+  },
+  {
+    "graph_key": "[C][C][C][N][C][C][C]",
+    "nheavy": 7,
+    "train_support": 5975,
+    "full_support": 18058,
+    "id": "F328"
+  },
+  {
+    "graph_key": "[C][C][C][N][C][C][O]",
+    "nheavy": 7,
+    "train_support": 5962,
+    "full_support": 17457,
+    "id": "F329"
+  },
+  {
+    "graph_key": "[C][C]([O])[C][C][O]",
+    "nheavy": 6,
+    "train_support": 5958,
+    "full_support": 18847,
+    "id": "F330"
+  },
+  {
+    "graph_key": "[C][C][C][O][C][C][O]",
+    "nheavy": 7,
+    "train_support": 5944,
+    "full_support": 59613,
+    "id": "F331"
+  },
+  {
+    "graph_key": "[C][C]([C])[C][C][O]",
+    "nheavy": 6,
+    "train_support": 5930,
+    "full_support": 16195,
+    "id": "F332"
+  },
+  {
+    "graph_key": "[C][C][C][C]([C])[C][C]",
+    "nheavy": 7,
+    "train_support": 5919,
+    "full_support": 27410,
+    "id": "F333"
+  },
+  {
+    "graph_key": "[C][C][C][O][C](=[O])[C][C][C]",
+    "nheavy": 9,
+    "train_support": 5899,
+    "full_support": 59403,
+    "id": "F334"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C](=[O])[O][C][C]",
+    "nheavy": 10,
+    "train_support": 5860,
+    "full_support": 58708,
+    "id": "F335"
+  },
+  {
+    "graph_key": "[C][C][C]([N])[C][O]",
+    "nheavy": 6,
+    "train_support": 5859,
+    "full_support": 16800,
+    "id": "F336"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c][c]([O][C])[c]1",
+    "nheavy": 10,
+    "train_support": 5856,
+    "full_support": 11340,
+    "id": "F337"
+  },
+  {
+    "graph_key": "[C][C]([O])[C][O][C]([C])=[O]",
+    "nheavy": 8,
+    "train_support": 5846,
+    "full_support": 59265,
+    "id": "F338"
+  },
+  {
+    "graph_key": "[C][C][N][C]([C])[C][O]",
+    "nheavy": 7,
+    "train_support": 5814,
+    "full_support": 16703,
+    "id": "F339"
+  },
+  {
+    "graph_key": "[C][C][C][C]=[C][C][C][C]",
+    "nheavy": 8,
+    "train_support": 5802,
+    "full_support": 28672,
+    "id": "F340"
+  },
+  {
+    "graph_key": "[C][c]1[c][n][c]2[c][c][c][c][c]12",
+    "nheavy": 10,
+    "train_support": 5800,
+    "full_support": 11048,
+    "id": "F341"
+  },
+  {
+    "graph_key": "[C][c]1[c][c]([O])[c][c]([O])[c]1",
+    "nheavy": 9,
+    "train_support": 5796,
+    "full_support": 12969,
+    "id": "F342"
+  },
+  {
+    "graph_key": "[C][N][C][C][c]1[c][c][c][c][c]1",
+    "nheavy": 10,
+    "train_support": 5785,
+    "full_support": 12844,
+    "id": "F343"
+  },
+  {
+    "graph_key": "[N][C](=[O])[c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 5775,
+    "full_support": 10295,
+    "id": "F344"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]([O])[C][C]",
+    "nheavy": 8,
+    "train_support": 5770,
+    "full_support": 17145,
+    "id": "F345"
+  },
+  {
+    "graph_key": "[C][C][C]=[C][C][O]",
+    "nheavy": 6,
+    "train_support": 5753,
+    "full_support": 17110,
+    "id": "F346"
+  },
+  {
+    "graph_key": "[C][C][c]1[c][c][c][c][c]1[O]",
+    "nheavy": 9,
+    "train_support": 5730,
+    "full_support": 11288,
+    "id": "F347"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C][C][O]",
+    "nheavy": 8,
+    "train_support": 5705,
+    "full_support": 58931,
+    "id": "F348"
+  },
+  {
+    "graph_key": "[C][C]=[C][C]=[C]",
+    "nheavy": 5,
+    "train_support": 5687,
+    "full_support": 18112,
+    "id": "F349"
+  },
+  {
+    "graph_key": "[C][C]=[C][c]1[c][c][c]([O])[c][c]1",
+    "nheavy": 10,
+    "train_support": 5669,
+    "full_support": 15698,
+    "id": "F350"
+  },
+  {
+    "graph_key": "[C][C][C][O][C][C][C][O]",
+    "nheavy": 8,
+    "train_support": 5649,
+    "full_support": 58986,
+    "id": "F351"
+  },
+  {
+    "graph_key": "[C][O][C][c]1[c][c][c][c][c]1",
+    "nheavy": 9,
+    "train_support": 5624,
+    "full_support": 12309,
+    "id": "F352"
+  },
+  {
+    "graph_key": "[C][C][O][C][C]([O])[C][O]",
+    "nheavy": 8,
+    "train_support": 5623,
+    "full_support": 58814,
+    "id": "F353"
+  },
+  {
+    "graph_key": "[C][C]([C][O])[N][C]([C])=[O]",
+    "nheavy": 8,
+    "train_support": 5615,
+    "full_support": 16246,
+    "id": "F354"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[O][C][C][O]",
+    "nheavy": 8,
+    "train_support": 5611,
+    "full_support": 58656,
+    "id": "F355"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[N][C][C]",
+    "nheavy": 8,
+    "train_support": 5611,
+    "full_support": 17415,
+    "id": "F356"
+  },
+  {
+    "graph_key": "[C][C]([N])[C][N]",
+    "nheavy": 5,
+    "train_support": 5606,
+    "full_support": 15686,
+    "id": "F357"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]([N])=[O]",
+    "nheavy": 7,
+    "train_support": 5595,
+    "full_support": 17072,
+    "id": "F358"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][C]=[C][C][C]",
+    "nheavy": 10,
+    "train_support": 5576,
+    "full_support": 34953,
+    "id": "F359"
+  },
+  {
+    "graph_key": "[C][C][C][C][C]=[C][C][C][C]",
+    "nheavy": 9,
+    "train_support": 5575,
+    "full_support": 28085,
+    "id": "F360"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][O][C][C][C]",
+    "nheavy": 10,
+    "train_support": 5550,
+    "full_support": 57485,
+    "id": "F361"
+  },
+  {
+    "graph_key": "[N][C][C][N][C]=[O]",
+    "nheavy": 6,
+    "train_support": 5510,
+    "full_support": 15342,
+    "id": "F362"
+  },
+  {
+    "graph_key": "[O][C][C]([O])[C][O][C]=[O]",
+    "nheavy": 8,
+    "train_support": 5507,
+    "full_support": 58333,
+    "id": "F363"
+  },
+  {
+    "graph_key": "[C][O][C]1[C][C][C][C]([C][O])[O]1",
+    "nheavy": 10,
+    "train_support": 5498,
+    "full_support": 23986,
+    "id": "F364"
+  },
+  {
+    "graph_key": "[C][C][C][C][C](=[O])[O][C][C][C]",
+    "nheavy": 10,
+    "train_support": 5492,
+    "full_support": 57908,
+    "id": "F365"
+  },
+  {
+    "graph_key": "[C][C]([N])[C]([N])=[O]",
+    "nheavy": 6,
+    "train_support": 5489,
+    "full_support": 15382,
+    "id": "F366"
+  },
+  {
+    "graph_key": "[C][N][C][C]([N])=[O]",
+    "nheavy": 6,
+    "train_support": 5489,
+    "full_support": 15573,
+    "id": "F367"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O][C][C][O]",
+    "nheavy": 9,
+    "train_support": 5476,
+    "full_support": 58290,
+    "id": "F368"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[O][C][C][O]",
+    "nheavy": 9,
+    "train_support": 5451,
+    "full_support": 58231,
+    "id": "F369"
+  },
+  {
+    "graph_key": "[C][C][C][O][C][C]([C])[O]",
+    "nheavy": 8,
+    "train_support": 5426,
+    "full_support": 58344,
+    "id": "F370"
+  },
+  {
+    "graph_key": "[C][C](=[O])[O][C][C]([O])[C][O]",
+    "nheavy": 9,
+    "train_support": 5367,
+    "full_support": 58001,
+    "id": "F371"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C][C][C][O]",
+    "nheavy": 9,
+    "train_support": 5367,
+    "full_support": 58221,
+    "id": "F372"
+  },
+  {
+    "graph_key": "[C][C][C][N][C](=[O])[C][C]",
+    "nheavy": 8,
+    "train_support": 5355,
+    "full_support": 16797,
+    "id": "F373"
+  },
+  {
+    "graph_key": "[C][O][C][C][O][C]",
+    "nheavy": 6,
+    "train_support": 5353,
+    "full_support": 58045,
+    "id": "F374"
+  },
+  {
+    "graph_key": "[C][C][O][C]([C])[C][O]",
+    "nheavy": 7,
+    "train_support": 5332,
+    "full_support": 58135,
+    "id": "F375"
+  },
+  {
+    "graph_key": "[C][C][C][N][C]([C])[C]",
+    "nheavy": 7,
+    "train_support": 5328,
+    "full_support": 16869,
+    "id": "F376"
+  },
+  {
+    "graph_key": "[O][c]1[c][c][c][c][c]1[C]=[O]",
+    "nheavy": 9,
+    "train_support": 5324,
+    "full_support": 11034,
+    "id": "F377"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[O][C][C][C][O]",
+    "nheavy": 9,
+    "train_support": 5323,
+    "full_support": 58091,
+    "id": "F378"
+  },
+  {
+    "graph_key": "[C][C]([C][O])[O][C]=[O]",
+    "nheavy": 7,
+    "train_support": 5315,
+    "full_support": 57506,
+    "id": "F379"
+  },
+  {
+    "graph_key": "[C][C][C][O][C]([C])[C]",
+    "nheavy": 7,
+    "train_support": 5311,
+    "full_support": 58288,
+    "id": "F380"
+  },
+  {
+    "graph_key": "[C][C][C][C][C](=[O])[O][C][C][O]",
+    "nheavy": 10,
+    "train_support": 5309,
+    "full_support": 57791,
+    "id": "F381"
+  },
+  {
+    "graph_key": "[C][C][C][C][c]1[c][c][c][c][c]1",
+    "nheavy": 10,
+    "train_support": 5300,
+    "full_support": 12488,
+    "id": "F382"
+  },
+  {
+    "graph_key": "[C][C][N][C][C][N]",
+    "nheavy": 6,
+    "train_support": 5284,
+    "full_support": 14772,
+    "id": "F383"
+  },
+  {
+    "graph_key": "[O][C]1[C][C][O][C]1",
+    "nheavy": 6,
+    "train_support": 5282,
+    "full_support": 14937,
+    "id": "F384"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][C][O][C][C][O]",
+    "nheavy": 10,
+    "train_support": 5281,
+    "full_support": 57571,
+    "id": "F385"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c][c]([C])[c]1",
+    "nheavy": 8,
+    "train_support": 5281,
+    "full_support": 11256,
+    "id": "F386"
+  },
+  {
+    "graph_key": "[C][C][N][C]([C])[C][C]",
+    "nheavy": 7,
+    "train_support": 5254,
+    "full_support": 16660,
+    "id": "F387"
+  },
+  {
+    "graph_key": "[C][C][N][C][C]([O])=[O]",
+    "nheavy": 7,
+    "train_support": 5254,
+    "full_support": 12772,
+    "id": "F388"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C][C]([C])[O]",
+    "nheavy": 9,
+    "train_support": 5253,
+    "full_support": 57867,
+    "id": "F389"
+  },
+  {
+    "graph_key": "[C][C][C][O][C][C]([O])[C][O]",
+    "nheavy": 9,
+    "train_support": 5212,
+    "full_support": 57669,
+    "id": "F390"
+  },
+  {
+    "graph_key": "[N][C](=[O])[C][O]",
+    "nheavy": 5,
+    "train_support": 5199,
+    "full_support": 12683,
+    "id": "F391"
+  },
+  {
+    "graph_key": "[O][C][c]1[c][c][c]([O])[c][c]1",
+    "nheavy": 9,
+    "train_support": 5193,
+    "full_support": 13314,
+    "id": "F392"
+  },
+  {
+    "graph_key": "[C][C]([C][O])[O][C]([C])=[O]",
+    "nheavy": 8,
+    "train_support": 5187,
+    "full_support": 57160,
+    "id": "F393"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O][C][C][C][O]",
+    "nheavy": 10,
+    "train_support": 5156,
+    "full_support": 57304,
+    "id": "F394"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[O][C][C]([C])[O]",
+    "nheavy": 9,
+    "train_support": 5150,
+    "full_support": 57435,
+    "id": "F395"
+  },
+  {
+    "graph_key": "[C][C][C][C]([N])[C]=[O]",
+    "nheavy": 7,
+    "train_support": 5138,
+    "full_support": 14663,
+    "id": "F396"
+  },
+  {
+    "graph_key": "[C][C][C][C][O][C][C]([O])[C][O]",
+    "nheavy": 10,
+    "train_support": 5107,
+    "full_support": 57402,
+    "id": "F397"
+  },
+  {
+    "graph_key": "[C][c]1[c][c][c]([O])[c][c]1[O]",
+    "nheavy": 9,
+    "train_support": 5103,
+    "full_support": 10618,
+    "id": "F398"
+  },
+  {
+    "graph_key": "[C][C]([C])[C][N]",
+    "nheavy": 5,
+    "train_support": 5090,
+    "full_support": 13724,
+    "id": "F399"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[O][C][C][C][O]",
+    "nheavy": 10,
+    "train_support": 5081,
+    "full_support": 57429,
+    "id": "F400"
+  },
+  {
+    "graph_key": "[C][C](=[O])[N][C][C]([O])=[O]",
+    "nheavy": 8,
+    "train_support": 5080,
+    "full_support": 12321,
+    "id": "F401"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[N][C]([C])[C]",
+    "nheavy": 8,
+    "train_support": 5075,
+    "full_support": 16324,
+    "id": "F402"
+  },
+  {
+    "graph_key": "[C][O][C][C][O][C]=[O]",
+    "nheavy": 7,
+    "train_support": 5073,
+    "full_support": 57317,
+    "id": "F403"
+  },
+  {
+    "graph_key": "[C][C][C][C][C][O][C][C]([C])[O]",
+    "nheavy": 10,
+    "train_support": 5071,
+    "full_support": 57036,
+    "id": "F404"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[O][C]([C])[C]",
+    "nheavy": 8,
+    "train_support": 5062,
+    "full_support": 57137,
+    "id": "F405"
+  },
+  {
+    "graph_key": "[C][C][O][C][C][O][C]",
+    "nheavy": 7,
+    "train_support": 5059,
+    "full_support": 57374,
+    "id": "F406"
+  },
+  {
+    "graph_key": "[C][C]=[C]([C])[C]=[O]",
+    "nheavy": 6,
+    "train_support": 5033,
+    "full_support": 15005,
+    "id": "F407"
+  },
+  {
+    "graph_key": "[C][C][C]([C])[N][C]([C])=[O]",
+    "nheavy": 8,
+    "train_support": 5029,
+    "full_support": 16194,
+    "id": "F408"
+  },
+  {
+    "graph_key": "[C][C][C][C](=[O])[O][C][C]([C])[O]",
+    "nheavy": 10,
+    "train_support": 5019,
+    "full_support": 57104,
+    "id": "F409"
+  },
+  {
+    "graph_key": "[C][C][C](=[O])[O][C][C]([O])[C][O]",
+    "nheavy": 10,
+    "train_support": 5011,
+    "full_support": 57056,
+    "id": "F410"
+  },
+  {
+    "graph_key": "[C][C](=[C])[C]([O])=[O]",
+    "nheavy": 6,
+    "train_support": 5007,
+    "full_support": 14987,
+    "id": "F411"
+  },
+  {
+    "graph_key": "[C][C][C]([C][O])[N][C]",
+    "nheavy": 7,
+    "train_support": 5002,
+    "full_support": 14101,
+    "id": "F412"
+  }
+]

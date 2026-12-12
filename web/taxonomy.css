@@ -1,0 +1,35 @@
+.taxonomy-notice{padding:0 0 18px;border-bottom:1px solid #d5dce5;margin-bottom:22px;line-height:1.8;font-size:13px}.taxonomy-notice p{font-size:12px;color:#68778b;margin:5px 0 0}.taxonomy-workspace{display:grid;grid-template-columns:175px minmax(0,1fr);border-top:1px solid #cbd4df;border-bottom:1px solid #cbd4df;margin-top:18px}.taxonomy-branches{background:#f5f7fa;border-right:1px solid #cbd4df;padding:0}.taxonomy-branches>header{padding:17px 14px;font-size:12px;border-bottom:1px solid #d5dce5}.taxonomy-branches small{display:block;color:#6c7a8d;font-size:11px;line-height:1.7;margin-top:4px}.taxonomy-branches>button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #dce2ea;border-radius:0;padding:12px 14px;background:transparent;color:#36465b;white-space:normal;overflow-wrap:anywhere;font-size:12px}.taxonomy-branches>button.current{background:#e4ecf5;box-shadow:inset 3px 0 #3b4c62}.taxonomy-classes{min-width:0;padding:20px 0 20px 20px}.taxonomy-classes>header{margin-bottom:18px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start;justify-content:space-between}.taxonomy-classes h3{font-size:16px;margin:0}.taxonomy-classes header p,.taxonomy-scope-note{font-size:12px;line-height:1.8;color:#68778b}.taxonomy-branch-actions{display:flex;gap:6px;flex-wrap:wrap}.taxonomy-branch-actions button{font-size:11px;padding:6px 8px}.taxonomy-refine{display:block;text-align:left;border:0;border-radius:0;background:transparent;font-size:12px;color:#456b98;padding:9px 0 0;margin:7px 14px 14px;border-top:1px solid #dce2ea}.taxonomy-no-children{display:block;color:#798597;font-size:11px;margin:10px 14px 14px}.taxonomy-classes .class-label b{overflow-wrap:anywhere}.taxonomy-scope-note{margin:18px 0 0}
+@media(max-width:1250px){.taxonomy-workspace{grid-template-columns:minmax(0,1fr)}.taxonomy-branches{display:flex;flex-wrap:wrap;border-right:0;border-bottom:1px solid #cbd4df}.taxonomy-branches>header{width:100%;padding:10px 12px}.taxonomy-branches>header small{display:inline;margin-left:12px}.taxonomy-branches>button{width:auto;flex:1 0 140px;padding:9px 12px}.taxonomy-branches>button.current{box-shadow:inset 0 -3px #3b4c62}.taxonomy-classes{padding:18px 0}}
+
+.fixed-task-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid #b9c5d3;background:#f4f7fa;margin-bottom:10px}.fixed-task-nav>button{border:0;border-right:1px solid #cbd4df;border-radius:0;background:transparent;text-align:left;padding:13px 12px;color:#344358;min-width:0;white-space:normal}.fixed-task-nav>button:last-child{border-right:0}.fixed-task-nav>button.active{background:#e1e9f3;box-shadow:inset 0 -3px #405974;color:#172e48}.fixed-task-nav b{display:block;font-size:14px}.fixed-task-nav small{display:block;font-size:11px;line-height:1.65;margin-top:5px;color:#67778b}.fixed-task-secondary{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 17px;font-size:12px}.fixed-task-secondary details>summary{cursor:pointer;color:#64758a}.fixed-task-secondary .source-select{margin:12px 0 0}.fixed-task-secondary .source-select button{font-size:12px}.fixed-task-definition{border-top:1px solid #cbd4df;padding:12px 0}.fixed-task-definition h3{font-size:15px;margin:0 0 10px}.fixed-task-definition>div{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 110px;gap:12px;font-size:13px;line-height:1.8;padding:4px 0}.fixed-task-definition small{color:#67778b}#fixed-task-content>p{font-size:13px;line-height:1.9;color:#5b6d82}
+@media(max-width:1100px){.fixed-task-nav>button{padding:10px 8px}.fixed-task-nav b{font-size:12px}.fixed-task-nav small{font-size:10px}}
+
+/* Keep definitions compact so actual chemical choices remain in the first view. */
+.taxonomy-notice{padding:4px 0 12px;margin-bottom:6px;border-bottom:0;line-height:1.65}.taxonomy-notice p{margin:3px 0 0}.taxonomy-workspace{margin-top:8px}.taxonomy-classes{padding-top:16px}.taxonomy-classes>header{margin-bottom:12px}.taxonomy-classes header p{margin:5px 0 0}.fixed-task-secondary{margin-bottom:9px}
+/* A continuous definition strip; chemical structures remain the main workspace. */
+.task-scope-summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:17px 0;border-bottom:1px solid var(--line,#dce1e8)}
+.task-scope-summary p{margin:5px 0;color:var(--muted,#626c7a)}
+.task-scope-summary small{display:block;color:var(--muted,#626c7a)}
+.task-scope-summary>div:last-child{display:flex;gap:8px;flex-wrap:wrap}
+.task-scope-summary button{white-space:nowrap}
+.task-scope-dialog{width:min(1000px,calc(100vw - 48px));max-height:calc(100vh - 64px);padding:0}
+.task-scope-dialog>form header{padding:22px 26px;margin:0;border-bottom:1px solid var(--line,#dce1e8)}
+#task-scope-content{padding:0 26px 20px;overflow:auto;max-height:calc(100vh - 160px)}
+.scope-field{display:flex;align-items:center;gap:16px;margin:14px 0;font-weight:600}
+.scope-field input,.scope-field select{flex:1;min-width:0;font-weight:400}
+.scope-columns{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line,#dce1e8);margin:20px 0;background:#fff}
+.scope-columns>section+section{border-left:1px solid var(--line,#dce1e8)}
+.scope-columns h3{font-size:14px;margin:0;padding:14px 16px;background:#f5f7f9;border-bottom:1px solid var(--line,#dce1e8)}
+.scope-class-list{max-height:310px;overflow:auto}
+.scope-class-list>div{padding:11px 16px;border-bottom:1px solid #edf0f3;overflow-wrap:anywhere}
+.scope-class-list span,.scope-class-list small{display:block}
+.scope-class-list small{color:var(--muted,#626c7a);font-size:12px;margin-top:3px}
+.task-scope-dialog footer{position:sticky;bottom:-20px;display:flex;justify-content:flex-end;gap:12px;background:#fff;padding:18px 0 0;border-top:1px solid var(--line,#dce1e8)}
+.scope-reference-note{padding:28px 0}
+@media(max-width:1100px){.task-scope-summary{gap:12px;align-items:flex-start}.task-scope-summary button{white-space:normal}.scope-columns{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.annotation-comparison{padding:16px 0;border-bottom:1px solid var(--line,#dce1e8)}
+.annotation-comparison label{display:flex;align-items:center;gap:20px;font-weight:600}
+.annotation-comparison select{min-width:280px;max-width:100%;font-weight:400}
+.annotation-comparison p{margin:8px 0;color:var(--muted,#626c7a)}
+.annotation-comparison details{margin:10px 0}
+.selection-tools>div[hidden]{display:none}

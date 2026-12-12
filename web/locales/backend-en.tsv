@@ -1,0 +1,412 @@
+1|584-class support is registered. Local CPU runs require explicit Context limits; automatic scaffold labels for new structures are not integrated.
+2|<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300"><text x="240" y="140" text-anchor="middle" fill="#343b45" font-size="20">Historical scaffold failed chemical validation</text><text x="240" y="176" text-anchor="middle" fill="#656b75" font-size="17">Inspect known reference compounds for this class</text></svg>
+3|<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300"><text x="240" y="140" text-anchor="middle" fill="#343b45" font-size="26" font-weight="600">OTHER</text><text x="240" y="176" text-anchor="middle" fill="#656b75" font-size="17">Other scaffolds · No single structure</text></svg>
+4|<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300"><text x="240" y="150" text-anchor="middle" fill="#656b75" font-size="17">Original reference structure is not installed</text></svg>
+5|<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300"><text x="240" y="150" text-anchor="middle" fill="#657181" font-size="18">No Context reference structure</text></svg>
+6|<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300"><text x="240" y="150" text-anchor="middle" fill="#7a8492" font-size="17">No eligible Context reference structure</text></svg>
+7|A CH₃ target requires 3 observed associated protons. Equivalent protons may share a shift; one HSQC cross-peak is not a complete hydrogen count: 
+8|COCONUT / Mnova, source sample snapshot 2026-10-31
+9|COCONUT / Mnova; local read-only export snapshot 2026-10-31
+10|Calibration overlaps Context structure groups; fitting is forbidden
+11|Calibration overlaps Context structure groups; threshold fitting is forbidden
+12|Calibration must cover the fixed output vocabulary
+13|Insufficient independent Calibration structure groups
+14|Invalid Context limit
+15|Native-logit temperature calibration is not integrated for ManyClass aggregation; raw probabilities are used
+16|Mnova predicted spectra · Original validation example for workflow checks, not independent evaluation
+17|Mnova predicted spectra · Small workflow example, without a carbon-level accuracy claim
+18|Mnova predicted spectra · Held-out example
+19|The NMR input endpoint accepts records only
+20|NMR input requires 1–128 samples; split the batch
+21|OTHER index mismatch
+22|Invalid SDF content
+23|[δH, associated carbon ID]
+24|[resonance ID, δC, carbon type]
+25|blocks must be a dictionary
+26|category_paths must register paths under existing label fields
+27|checkpoint must be an object
+28|labels must map label fields to explicit class IDs; omit missing labels
+29|Invalid model_id
+30|Duplicate model_id
+31|A provided split requires context/calibration/evaluation for every record
+32|visible must be a boolean
+33|· Isolated evaluation example
+34|Import between 1 and 500 target definitions at a time
+35|The previous local service stopped unexpectedly. Inspect it before creating a new run.
+36| 
+37| numerical values
+38| classes have fewer independent Calibration structure groups than 
+39| structure groups; retain 0.5
+40|Binary scoring requires known 0/1 labels and matching probabilities
+41|Local access only
+42|Representative candidates must come from Context, never Calibration, Evaluation or Query
+43|Representative count must be between 1 and 24
+44|These targets lack positive or negative Context support and cannot run: 
+45|Saving an interpretation requires its name, complete thresholds, source version and request identifier
+46|Configurations cannot include peak tables, owner overrides or additional fields
+47|Invalid saved-configuration reference
+48|Saving a configuration requires a valid request identifier
+49|Invalid process-retention setting
+50|Other scaffolds · OTHER
+51|Taxonomy class IDs must occur in the corresponding label field
+52|Taxonomy paths must contain at most 8 levels, each with a 1–100-character name
+53|The split seed must be an integer from 0 to 2147483647
+54|Interpretation name
+55|Interpretation artifact failed validation; the original record will not be rewritten
+56|Interpretation version does not exist
+57|Invalid padding bits in interpretation matrix
+58|Invalid interpretation matrix length
+59|Interpretation row/column count mismatch
+60|Match index out of range
+61|A sample supports at most 1000 carbon peaks
+62|This historical snapshot retains its original report, without automatic revalidation or replacement by newer per-record checks.
+63|Historical vocabularies are not installed; user-defined tasks remain available
+64|Historical vocabulary validation failed: 
+65|Original decisions do not match saved probabilities and thresholds
+66|Invalid original decision matrix
+67|Original thresholds do not match the targets
+68|Original structure/spectrum records failed validation
+69|Original sample identifiers are duplicated, empty or exceed 5000 entries
+70|Invalid row/column identifiers in original probabilities
+71|Invalid original probability matrix shape or values
+72|Original probability matrix exceeds the interpretation budget
+73|Original run artifacts exceed the interpretation budget
+74|Invalid original run artifact path
+75|Original run identifier mismatch
+76|Original sample count and probability matrix disagree
+77|Invalid original run purpose
+78|Invalid original input sample identifiers
+79|Duplicate original input samples
+80|Original target order mismatch
+81|Original prediction artifacts changed; this run's interpretation versions can no longer be used
+82|Original prediction artifacts are corrupted; no interpretation version can be created
+83|Original prediction artifacts exceed the interpretation budget
+84|Original prediction source version mismatch; reopen interpretation settings
+85|Invalid reference task ID
+86|The reference task is outside the authorized scope
+87|The reference task version changed. Review it before saving a new version
+88|Invalid reference-list pagination
+89|Reference JSON must contain 2–5000 records
+90|Reference snapshot SHA mismatch
+91|Reference snapshot does not exist or access is denied
+92|The reference snapshot belongs to a different workspace
+93|Reference data is not registered
+94|The reference source directory must be relative to the project
+95|The reference source directory is outside the project
+96|Registered reference does not match the frozen task
+97|Registered reference does not match frozen database classes or tasks
+98|Reference catalog registration failed validation
+99|The reference index changed during preparation
+100|The reference index changed while being read
+101|The reference structure conflicts with its frozen positive label. Check its source and rule version
+102|The reference structure cannot be parsed
+103|The structure/spectrum record index is missing; raw records will not be scanned during use
+104|Reference rows do not match the frozen index
+105|A reference record's role differs from the frozen member
+106|A reference record's identity differs from the frozen member
+107|Reference record validation failed
+108|Incompatible reference-record index protocol
+109|Prepare or repair the reference index offline; on-demand database scans are forbidden
+110|Reference records lack a directly queryable ID index
+111|Reference role and frozen member disagree
+112|References require SMILES. Import unknown Query spectra through the analysis workbench
+113|Invalid reference spectrum source type
+114|Accepts sample_id, carbon_rows and proton_rows only; no structure, label or atom-target fields
+115|Only 
+116|Only an explicitly selected official threshold strategy can be fitted
+117|Only registered tasks can be prepared
+118|Only successfully completed runs can be interpreted
+119|Optional complete known-reference JSON for this block, read during offline building only
+120|A connectivity group crosses data roles. Correct every affected record; this check cannot be skipped
+121|This save request has different content. Use a new save request
+122|This save request contains a different configuration. Save it again
+123|The same binding produced different calibration states. Check determinism
+124|The request identifier refers to different settings. Recheck the input
+125|A reference with this case ID has different content. Use a new case ID for the version
+126|Artifacts disagree for the same snapshot name
+127|Names must be nonempty, unique and no longer than 200 characters
+128|Resolve these issues before startup: 
+129|The hit index is missing or invalid. Build it explicitly first; runtime never scans the reference collection
+130|Pinned official extension 0.4.2 and dependency source checks passed
+131|A fixed threshold must be a finite number from 0 to 1
+132|Maximizes minimum structural distance from selected representatives within the remaining modality-priority group
+133|Highest mean structural similarity to fixed representative anchors within the modality-priority group
+134|Highest mean within-class structural similarity within the modality-priority group
+135|Run python -m pip install -e ".[desktop]" in the project environment and ensure the complete source tree is present.
+136|Natural product major classes
+137|Some shifts lie outside the fixed grids: δC [0,230), δH [0,14) ppm. They are excluded from histogram bins but retained in historical summary statistics.
+138|Prepare labels and row indices for registered tasks during installation/update
+139|Official TabPFN 3.0
+140|The official V3 manifest differs from the validated adapter contract
+141|Official raw logits have an invalid shape or values
+142|Official probability conversion returned invalid output
+143|Official temperature-calibration source differs from the verified version; revalidation is required
+144|Official temperature calibration requires pinned tabpfn 8.0.8
+145|Experimental spectra
+146|Import preview expired
+147|Import preview expired. Validate the file again
+148|Import preview version expired. Validate the original file again
+149|Invalid import-preview row
+150|The carbon-level example is not installed. Import your own observable peak table
+151|The peak table contains no carbon peaks
+152|The peak-table endpoint accepts sample name and observable peak table only
+153|Invalid saved temperature parameter
+154|Invalid saved structural threshold
+155|Use provided when roles are already supplied; original splits cannot be overwritten implicitly
+156|A labelled reference row is missing from the index
+157|Registered reference index SHA mismatch
+158|must be 1–100 characters on one line
+159|must be a row array, each row 
+160|must be a row array with format 
+161|Cardenolides
+162|Invalid archive status
+163|Invalid archive filter
+164|Invalid archive request fields
+165|The ManyClass extension has not passed dependency verification
+166|An open task supports 1–16 distinct structural targets, executed sequentially
+167|This task supports CH₃ only; selected peaks require observed carbon type 3: 
+168|A reference snapshot supports at most 32 supervision label fields
+169|Reference features have not passed compatibility validation for this model
+170|Only raw probabilities from independent structural targets can currently be reinterpreted
+171|The only eligible structure group
+172|Jobs are queued or running. Finish or cancel them before changing settings
+173|Jobs are queued or running. Releasing idle memory will not cancel them
+174|A model is running. Finish or cancel it before changing runtime settings
+175|Local batches support at most 128 samples; split the batch
+176|This local run does not belong to the current user
+177|Local CPU execution supports at most 4096 Context rows. Explicitly limit each class; the full reference pool is preserved.
+178|Calibration currently supports native TabPFN classifiers with fixed Context only
+179|The model does not support this class set, or references are missing a class
+180|No original validation example exists for these classes. Import your own unknown NMR
+181|Current settings differ from the referenced configuration version. Save a new configuration or remove the old reference
+182|A carbon-level batch supports at most 128 target resonances; split the batch
+183|Practice references are not installed. Import your own data or install the documented source examples.
+184|Provide thresholds for every current target, without omitting or adding targets
+185|Selected reference records are missing from the index. Check them offline
+186|The selected model lacks a validated adapter and cannot be silently replaced by the official model
+187|The selected model is not adapted and cannot be saved as a default-official-model configuration
+188|The selected model is not adapted and cannot be silently replaced by the official model
+189|Selected targets contain multiple versions of the same matching rule. Retain one version
+190|These classes have no independent evaluation examples. Import your own unknown NMR
+191|These classes have no independent evaluation records
+192|These classes lack eligible Context support
+193|Manual interpretation reuses original probabilities without fitting models/calibrators or recomputing independent test scores.
+194|The execution model binding is incompatible with the current adapter
+195|Files or manifest changed. Recheck project assets
+196|The configuration is outside the authorized scope
+197|Invalid configuration-list range
+198|Configurations save settings only, not peak tables or extra fields
+199|Configurations save settings only, without unknown peak tables or additional fields
+200|Configuration names must contain 1–100 characters
+201|Another location updated this configuration. Reload it or save a separate configuration
+202|The configuration is archived. Restore it before editing
+203|The configuration was updated. Reload it before proceeding
+204|Configuration search text is too long
+205|Invalid probability method in the configuration; raw probabilities use the default configuration
+206|Configuration version does not exist
+207|Configuration version validation failed
+208|The configuration's reference task is not registered
+209|Configuration bindings must not contain unknown input spectra
+210|Invalid configuration input mode
+211|Incomplete configuration
+212|Configurations must store normalized explicit threshold settings
+213|Access to this interpretation version is denied
+214|Access to this run is denied
+215|The old import report cannot be migrated: 
+216|Explicit thresholds currently support independent structural events only
+217|Explicit thresholds support independent structural events only; single-label classification still uses maximum probability
+218|Not installed
+219|No associated protons were recorded. Hydrogen counts will not be inferred from carbon types. Check the observations required by the selected features.
+220|Content not found
+221|Interpretation operation not found
+222|Operation not found
+223|Configuration operation not found
+224|Checkpoint not found: 
+225|Unknown
+226|Local operation failed. Check run history.
+227|The local service could not read data. Check project data.
+228|Local checkpoint and dependency contracts passed validation
+229|Each local CPU model supports at most 4096 Context rows. Adjust references or the sampling limit
+230|The local worker is unavailable or busy
+231|The local worker response is incomplete
+232|The local calibration budget is 
+233|The local model process exited
+234|Local runtime dependencies are ready.
+235|Local runtime settings could not be read. Using an isolated process for now; save settings again to restore retention.
+236|Checkpoint SHA256 mismatch. Replace it with the file specified by the manifest
+237|Checkpoint size differs from the manifest. Check the file
+238|Invalid checkpoint size
+239|Checkpoint paths must be project-relative paths within models/
+240|Checkpoint path is outside the project's models directory
+241| valid records; importing requires at least 2.
+242| records have structure groups crossing Context/Calibration/Evaluation. Correct their original roles.
+243| records); every record sharing a duplicate ID is excluded. Correct the original file
+244|Source manifest SHA mismatch
+245|A reserved label ID was used
+246|Calibration state is outside the authorized scope
+247|Calibration state failed validation; silent refitting or reuse is forbidden
+248|Authorized weights could not be read during verification. Check again
+249|Weights changed during verification. Check again
+250|Sample
+251|Duplicate sample ID at record 
+252|Sample ID must be nonempty and at most 200 characters
+253|Disconnected fragments detected. Explicitly require every fragment, or add them as separate targets
+254|Invalid probability method. Choose raw probabilities or validated official temperature calibration
+255|Probability or threshold method bindings changed. Review and save a new version
+256|Probability matrix shape or values are invalid
+257|Invalid probability-matrix sample identifiers or row count
+258|Probability-matrix target order differs from the results
+259|Model manifest must be an object
+260|Model manifest exceeds 1 MB
+261|A model is running; releasing idle memory cannot cancel the current job
+262|Model version changed. Review and save a new version
+263|Model execution failed
+264|Verifying checkpoint SHA256 locally, without loading the model or using the network
+265|This version is not bound to a verified model. Save a new version when the model is ready
+266|Every target threshold must be a finite number from 0 to 1
+267|This reference structure is unavailable
+268|Parent/child path mapping mismatch
+269|Feature or inference implementation changed. Review and save a new version
+270|Invalid feature or model parameters
+271|Feature files are missing or changed. Verify and rebuild the index offline; features are never rebuilt during runtime
+272|Separate Calibration exceeds the local 
+273|Separate Calibration needs at least 
+274|Independent multilabel temperature/threshold adaptation is unverified; raw probabilities are used
+275|Independent structural events do not support this Context-limiting strategy
+276|Alkaloids
+277|'s 
+278|'s Calibration exceeds the 512-row budget
+279| has proton associations referencing a missing carbon peak
+280| requires integer association IDs with absolute value at most 16777215 to avoid ambiguity in the fixed float32 protocol
+281| has duplicate carbon resonance IDs; distinct resonances at the same shift require distinct IDs
+282| requires carbon type -1 (unknown), 0, 1, 2 or 3
+283|Target does not exist or access is denied
+284|The target does not belong to this task
+285|Invalid target definition or stereochemical matching settings
+286|The target cannot be parsed or exceeds the local 64-atom rule limit
+287|Target format must be smarts, smiles or mol
+288|The target carbon peak is absent from this sample: 
+289|Target carbon peaks must use distinct integer resonance IDs
+290|The rule uses a different RDKit version. Create a new rule version and recompile
+291|The same binding produced different threshold states. Check determinism
+292|Carbon shift
+293|Carbon shift / ppm
+294|Invalid example targets
+295|Verify a registered block offline and build its task-hit/feature-row index
+296|Row 
+297|The class does not belong to this field
+298|Invalid class-handling settings
+299|A class subset requires an existing label field
+300|Invalid class-extension settings
+301|The class catalog differs from its frozen snapshot. Explicitly prepare the index again
+302|The class example disagrees with the frozen Context label
+303|Practice reference collection · Predicted spectra
+304|Incomplete subclass-parent catalog
+305|Structural decisions disagree with raw probabilities and thresholds
+306|Structural decisions support fixed thresholds or official F1/accuracy/balanced_accuracy optimization only
+307|Structural decision matrix shape or values are invalid
+308|Structural thresholds do not match the targets
+309|Structural decision settings must be an object
+310|The structure cannot be parsed or exceeds the local 1000-atom limit
+311|Invalid structure index
+312|Structural thresholds require independent events with the fixed absent/present class order
+313|Results disagree with the original run's status or target order
+314|Result rows differ from original input samples
+315|Result row count differs from the original run
+316|Without references or weights, you can still import data and define tasks. Prediction requires separate weight and compatibility checks.
+317|Missing 
+318|Missing source resource: 
+319|Hydroxyl
+320|Carbonyl
+321|Cholestane steroids
+322|Fatty acids
+323|Custom prediction task
+324|Benzene ring
+325|Terpenoids
+326|Terpenoid subclasses
+327|: δC is not numeric
+328|: δC must be finite
+329|: δH must be finite
+330|: invalid δH format; separate shifts with semicolons, or use 1.20×3 for equivalent protons
+331|: too many associated protons; check column delimiters
+332|: carbon type must be C, CH, CH2, CH3 or unknown
+333|: provide 3 columns: δC, carbon type, associated δH, separated by tabs or commas
+334| row budget; explicitly adjust the split
+335| rows; define a separate calibration split
+336| rows; currently 
+337|Observations produced nonfinite features. Check units and unusual shifts
+338|Observed values exceed the finite range of the fixed feature protocol. Check units and unusual shifts
+339|A record must be an object
+340|Scoring labels disagree with the fixed class space
+341|Vocabulary recovered. Executable support depends on registered references and model readiness; historical scaffold labels for new structures are not integrated
+342|Vocabulary count, order or checksum mismatch
+343|This reference collection has no independent evaluation examples. Import your own unknown NMR
+344|This import belongs to a different workspace
+345|This configuration has no independent evaluation records
+346|This label field has no prepared index. Upgrade during database preparation; class selection never scans references on demand
+347|This model's loader and task/feature compatibility are unverified
+348|This class occurs only in excluded records; its labels and paths were not retained
+349|This record is outside the current target's authorized Context pool
+350|This run has not completed successfully
+351|Select 1–16 distinct structural targets from the current task
+352|Select valid distinct targets; single-label tasks need at least two classes
+353|Correct the errors, or explicitly select valid-record-only import. Cross-role structure groups cannot be skipped.
+354|Enter a peak table first
+355|Register a verified official V3 manifest in configs/models; weights are never downloaded automatically
+356|Enter a reference collection name of at most 100 characters
+357|Explicitly declare spectra as experimental or predicted
+358|The request must be an object
+359|Invalid request origin. Refresh the local workbench
+360|Request identifier
+361|Select at least one target CH₃ carbon peak
+362|Enter a sample name of 1–120 characters
+363|Enter a valid SMARTS, SMILES or MOL structure
+364|Choose 2–584 distinct existing classes. Out-of-scope records are excluded and missing labels are not negative
+365|Preserve a provided split or create a new group_hash split
+366|Choose an existing label field or structural targets, not both
+367|Choose distinct targets from the current task
+368|Select classes to predict
+369|Select an existing label field from this snapshot
+370|The quality report disagrees with retained/excluded records. Validate again
+371|The quality report is missing or unreadable. The snapshot was not rewritten; inspect workspace artifacts
+372|Quality report validation failed. Original files are preserved; inspect workspace artifacts
+373|More than 160 classes require explicitly selecting official ManyClass. Classes are never truncated
+374|More than 160 classes require explicitly selecting official ManyClass
+375|Input size exceeds the local limit
+376|Invalid input mode
+377|Run metadata fields are incomplete
+378|The model manifest changed after run registration. Create a new run
+379|A run record was not loaded: 
+380|Runtime settings fields are incomplete
+381|Runtime setting is out of range: 
+382|Invalid run request identifier
+383|A local service is already running for this project. Use its existing workbench.
+384|Carbon-level Query accepts sample_id, carbon_rows, proton_rows and target_resonance_ids only, without structures or labels
+385|Carbon-level Query accepts observable spectra and selected peaks only, without structures or labels
+386|The carbon-level protocol does not match the registered task
+387|Carbon environments · CH₃
+388|Carbon-level results differ from original input samples
+389|Duplicate carbon-level row identities
+390|Carbon-level input requires 1–128 samples
+391|Stereochemistry inside recursive SMARTS is unverified. Use explicit atom/bond stereochemical expressions
+392|Ester bond
+393|Ether bond
+394|Releasing idle memory accepts no additional parameters
+395|Threshold calibration structure-group support differs from prepared statistics
+396|Threshold calibration vocabulary order mismatch
+397|Threshold state is outside the authorized scope
+398|Threshold state failed validation; silent refitting is forbidden
+399|Androstane steroids
+400|must be a finite value representable by the fixed float32 protocol; booleans or strings cannot replace shifts
+401|Requires 
+402|At least one observed carbon peak is required
+403|Non-amide amine
+404|Predicted spectra
+405|The preview uses a different feature protocol. Validate again
+406|Import content changed after preview. Validate again; this version was not saved
+407|Preview features and record shapes disagree. Validate again
+408|Preview features changed or contain nonfinite values. Validate again
+409|Scaffold classification · Full 584 classes
+410|Scaffold class subset
+411|(total: 
+412|; currently 

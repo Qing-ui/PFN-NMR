@@ -1,0 +1,1397 @@
+1|; reusing the saved decision threshold
+2|; it enters the current input only after validation and saving.
+3|; the feature mask is fitted on Context only.
+4|. Saves the current reference and verified model versions, without the current NMR input.
+5|. Results and original inputs will be saved separately on this computer.
+6|. Paste tab-separated or comma-separated columns directly from a spreadsheet.
+7|. Adjust the configuration or choose raw probabilities.
+8|. Check the local service and registered reference data.
+9|. These references were used to select parameters and are not independent test results.
+10|· Reference ¹³C spectrum
+11|· Exploratory interpretation of test spectra
+12|· Current validation does not establish generalization to experimental spectra
+13|· Declared by the importer
+14|· Copy
+15|· Associated δH
+16|· Eligible for prediction
+17|· Source declared by the importer
+18|· Historical version
+19|· Local compatibility has not been verified; disabled for this run
+20|· Features: 
+21|· Archived
+22|· Submitted
+23|· Submitted run
+24|· Selected target peak
+25|· Selected
+26|· Hidden
+27|· Elapsed 
+28|· Known reference
+29|· Quality report
+30|· After the last job
+31|· CPU · Native limit: 
+32|(worse)
+33|(better)
+34|/ Local environment
+35|← Change candidate environments
+36|← Change targets
+37|＋ Import references
+38|＋ Add sample
+39|＋ Add target
+40|◇ Known reference
+41|● Your sample
+42|✓ Format, observable NMR and structure-group roles passed validation. No model has been trained or feature state fitted.
+43|0–1; higher is better
+44|01 · Import references
+45|02 · Define a task
+46|03 · Input and prediction
+47|Observed ¹³C positions, δC decreasing from 230 to 0 ppm. Select a peak to locate its table row.
+48|4 local reference blocks
+49|The 584-class extension prepared its coding rows again for this run.
+50|The 584-class vocabulary has been recovered and verified.
+51|584-class scaffolds · Official ManyClass
+52|Amino acids and peptides
+53|Candidate classes are ranked by model probability, highest first.
+54|Selected using separate calibration references
+55|Parent structure groups are kept separate. Calibration references prepare postprocessing; independent test spectra measure performance, not the accuracy of the current unknown sample.
+56|Counts use the fixed class IDs
+57|Create an 80/10/10 split by structure group
+58|Bound to the model, Context, feature state, reference snapshot, ordered labels, method, code and installed dependency versions.
+59|Fragment detection at the decision threshold
+60|Shows actual integration status. No hidden model substitution, threshold optimization or paper-based enhancement.
+61|Manual threshold suggests the presence of: 
+62|Preserves source class IDs, central-atom hybridization and neighbor definitions.
+63|Registered by processing stage. Fit only on separate calibration data or grouped out-of-fold predictions.
+64|Save a reusable analysis
+65|Version
+66|Version binding and provenance
+67|Include submitted inputs
+68|Save a reusable configuration, then supply new NMR directly next time.
+69|Save a new version of the current configuration
+70|Save current configuration
+71|Save to My Targets
+72|The saved interpretation does not belong to this prediction source.
+73|The saved interpretation and current prediction source do not match.
+74|Saves the validated version selected at that moment. Closing the dialog does not overwrite another draft.
+75|The saved input peak tables are incomplete.
+76|Saved sample identifiers are invalid or duplicated.
+77|Save configuration
+78|Save configuration →
+79|Save as
+80|Save analysis configuration
+81|Save peak table →
+82|Save the targets, reference version, features and model settings. Supply new NMR when reopening it.
+83|Export becomes available after saving the interpretation
+84|Save as a new version of this configuration
+85|Save as a new version
+86|Save new version
+87|Save run results
+88|Save runtime settings
+89|Stored in this browser, outside project backups. Export important inputs to a file.
+90|Retain 
+91|Keep the 0.5 baseline
+92|Your unknown-NMR draft is preserved. Switch back to continue editing it.
+93|Retained memory budget
+94|Keep unfinished spectra and settings, then continue after reviewing past results. Drafts never start a model automatically.
+95|Preserve the file's role assignments
+96|Use raw probabilities for this run; do not fit a temperature.
+97|Candidate local environments
+98|Change in this evaluation
+99|No threshold adjustment for this run.
+100|Current analysis
+101|Computation is complete. Reloading checks this run's saved inputs and result files again.
+102|This analysis checks the 
+103|Interprets only this run's saved probabilities. Manual thresholds do not become a calibrated execution configuration.
+104|Basis for this decision
+105|Prediction scope
+106|This run requires 
+107|Current run
+108|Run name
+109|How model probabilities were processed
+110|This run reports each target's probability without a presence/absence threshold. Targets are evaluated independently; their probabilities are not summed.
+111|This analysis compares only the 
+112|The reference Context was prepared again for this run.
+113|Run status
+114|Local analysis is complete and the results are saved.
+115|Local analysis
+116|The local service returned incomplete data. Try again shortly.
+117|The local service request failed
+118|Local service disconnected
+119|Local service connected
+120|Local workspace
+121|The local workspace is not ready
+122|The local connection was interrupted. The same run will be loaded after reconnection.
+123|Local model assets
+124|Local files and versions
+125|Local execution
+126|Local CPU · 2 threads
+127|Computed locally
+128|Local execution: 
+129|Local runtime settings
+130|This independent evaluation: 
+131|Compares a fixed 50% threshold with the selected per-target thresholds. F1 balances false positives and false negatives on a 0–1 scale; higher is better. It is not accuracy.
+132|Edit NMR input
+133|Edit the current sample's peak table
+134|Edit peak table
+135|The editor is not ready yet
+136|Edit sample peak table
+137|Coding rows
+138|Worse
+139|Structure format
+140|Do not retain
+141|Not scorable
+142|Without HSQC
+143|Without carbon types
+144|No automatic threshold
+145|Some configuration versions failed validation and have been preserved. Other configurations remain available.
+146|Using the selected thresholds
+147|Reference
+148|Reference ¹³C spectrum
+149|Reference NMR
+150|The reference version is unavailable. Restore it to view the matching structure.
+151|Reference saving did not complete: 
+152|Reference sampling (Context)
+153|Reference check did not complete
+154|Reference structure
+155|Reference structures support inspection; they do not identify the complete structure of the unknown sample.
+156|Reference structure preview
+157|Reference collection name
+158|Reference collection quality report
+159|Reference collection JSON
+160|Reference JSON must be an object containing records.
+161|Reference snapshot
+162|Reference source needs recovery
+163|Reference source and data split
+164|Reference catalog and data
+165|Reference task is not ready
+166|Reference task unavailable
+167|The reference view could not be restored: 
+168|Reference data
+169|Reference data: 
+170|Reference database
+171|Reference data snapshot
+172|References and model are ready
+173|Reference and feature checks have not completed
+174|References and features are ready
+175|Parameter adaptation
+176|Actions
+177|Drafts contain observable spectra, selected targets and settings, without unknown structures or predictions.
+178|Draft saving was interrupted
+179|The draft exceeds browser session capacity. Save the peak table or original file before closing.
+180|The draft storage version changed. Export current inputs before refreshing.
+181|Another page is blocking the draft storage upgrade. Close the older page and refresh.
+182|The draft's source configuration reference is invalid.
+183|Draft not yet saved
+184|The draft could not be saved. Inputs remain on this page; export them to a file.
+185|The draft file exceeds 8 MB. Split it into smaller files.
+186|Draft write failed
+187|Draft removed. You can undo this; submitted runs are preserved.
+188|The draft changed or was removed while being read. Open it again.
+189|The draft contains invalid analysis settings. Current content was preserved.
+190|Test references
+191|Test score
+192|View
+193|View version
+194|View references
+195|View references →
+196|View reference data →
+197|View reference database →
+198|Representative selection and reproducibility
+199|Review this sample's predictions alongside known reference structures and NMR.
+200|View observation 
+201|False positives and false negatives by target
+202|View the pinned official implementation ↗
+203|View results
+204|View model status
+205|View all 
+206|View all model and method statuses →
+207|View model scores for all candidates
+208|View project assets and resolution steps →
+209|Select sample
+210|View saved interpretation
+211|View submitted run →
+212|Show hidden targets
+213|View the original decision basis
+214|View run
+215|View run history
+216|Review this observation's chemical shift, carbon type and recorded associated protons.
+217|View quality report
+218|Inspect Context structure examples and select the classes to distinguish
+219|Query structure
+220|Find a configuration
+221|Find an observed peak
+222|Find a class
+223|Search chemical shift or carbon type
+224|Undo
+225|Undo removal
+226|Undo sample removal
+227|matches
+228|This version is not bound to a model
+229|This historical report predates per-record decisions. Original findings are preserved without automatic revalidation.
+230|This entry supports CH₃ only
+231|The reference task or target version for this run is unavailable. Restore its assets and try again.
+232|Configuration version linked to this run
+233|Copy three columns from a spreadsheet, or open a CSV or TSV peak table.
+234|Explicitly choose how probabilities become detection calls. The default reports probabilities only.
+235|Create a task and submit NMR in the workbench. Its run record will appear here.
+236|Hide from the library
+237|Reads installed source snapshots. Structures, NMR, labels and feature matrices retain separate provenance.
+238|Select a reference from sample results to compare it with your input spectrum.
+239|Structure groups overlap across roles, or too few valid records remain. Correct the data before importing.
+240|Error
+241|At or above 
+242|Targets meeting their decision thresholds
+243|Meets the manual threshold
+244|Open CSV / TSV file
+245|Open import dialog →
+246|Open configuration
+247|Open target library →
+248|Open task →
+249|Inspect the known reference structure and peak table to check this prediction.
+250|Representative
+251|Representative records
+252|Representative selection
+253|Not registered
+254|Not integrated
+255|Adapter pending
+256|Single-label threshold optimization
+257|Import between 1 and 32 drafts at a time.
+258|Record checks passed
+259|Monoisotopic mass / Da
+260|Cholestane steroids
+261|Current
+262|This version cannot be imported
+263|At most 160 classes are selected, so prediction uses the native class pathway.
+264|Reference imports are limited to 8 MB. Split the file into batches.
+265|Current window: your spectrum displays 
+266|Highest-scoring target: 
+267|Current methods
+268|Analysis settings changed. Open the save dialog again.
+269|No matches in this branch. Selections in other branches are preserved.
+270|Highlighted atom and bond indices
+271|The reference task for this configuration is missing. Restore its assets first.
+272|The current official pathway has been validated up to 584 classes. Select fewer candidates.
+273|No reference task has been built yet
+274|Local draft storage is unavailable in this browser. Export your inputs.
+275|No target meets the selected threshold
+276|No matching records.
+277|A batch can contain at most 128 target carbon peaks. Split the analysis into batches.
+278|A batch can contain at most 128 samples. Split the input into batches.
+279|A batch can contain at most 128 samples.
+280|Current decision thresholds
+281|Uses the saved 5324-column carbon-level matrix. Switch to unknown NMR to enter your own peak table.
+282|These are known test spectra. Manual threshold changes are exploratory and do not constitute new independent test results.
+283|Basis for the manual interpretation
+284|Current input
+285|Inputs or settings changed. The peak-table draft is preserved; open the editor again.
+286|Inputs or settings changed. Open the peak-table editor again.
+287|Current carbon peak
+288|No records match these filters. Filtering does not change retention or exclusion decisions.
+289|Small snapshots with real source provenance
+290|Displaying 
+291|Displayed probabilities differ from the original prediction source. Open the run again.
+292|Showing original numerical values.
+293|A practice reference collection is installed. Load it from the import dialog.
+294|Current sample
+295|The sample comparison is no longer valid. Open the reference again from the results.
+296|A classification task supports at most 584 selected classes. Reduce the scope; your selection is preserved.
+297|This preview has not been saved.
+298|The threshold is invalid or the calibration budget is exceeded. Adjust it before continuing.
+299|Status reflects project files, checksums and installed dependencies. Prediction submission requires successful verification.
+300|This field has no declared taxonomy paths. Select classes directly, or declare parent branches when importing.
+301|Export draft JSON ↓
+302|Export this reference JSON ↓
+303|Export current inputs
+304|Export peak table
+305|Export complete CSV ↓
+306|Export unsaved inputs
+307|Import
+308|Import JSON
+309|Import local snapshot →
+310|Import reference collection
+311|Import references and draw targets first; check the model before prediction.
+312|Import drafts
+313|Import or load practice references
+314|Import structures and NMR references
+315|Import structures and NMR references →
+316|Import target library
+317|Import content changed. Validate the current file again.
+318|Import your own reference data
+319|'s 
+320|'s query structure
+321|'s carbon shift preview; chemical shift decreases from left to right
+322|'s known reference structure
+323|'s known reference structure and actual rule matches
+324|'s known reference and highlighted fragment
+325|'s Context reference structure
+326|Waiting for the current local run to finish. Model jobs run sequentially to limit memory contention.
+327|Input check required
+328|No. 
+329|The target checked when you clicked Save is now in the library. Later draft edits are preserved.
+330|Select a peak or table row to inspect an observation · Peak heights are illustrative
+331|The task selected at submission was saved. The draft changed afterward; build it again to continue.
+332|Select a carbon peak or correlation point
+333|Threshold search did not improve calibration performance; using the 50% baseline
+334|Calibration support (structure groups)
+335|Edit
+336|Edit this input
+337|Edit these carbon peaks
+338|Adjust and analyze again
+339|Recheck inputs after changing settings. Only the integrated official model is used. See Models & Features for other models and paper-based methods.
+340|Edit model and methods
+341|Edit targets and methods
+342|Adjust thresholds and save a separate interpretation
+343|Define targets
+344|Define a new task →
+345|Define a prediction task →
+346|Dynamic binning and user plugins
+347|Independent test performance
+348|Calibration and thresholds for independent multilabel outputs are not integrated
+349|Independent structural events · Fixed thresholds in [0,1], or optimization by F1, accuracy or balanced accuracy. Official search uses Calibration only; insufficient support keeps the 0.5 baseline.
+350|Independent target classifier
+351|Independent evaluation
+352|Evaluate this configuration
+353|Evaluate current configuration
+354|Separate calibration complete
+355|Separate Calibration selects the temperature only; raw probabilities are also retained.
+356|Loading exceeded 30 seconds. Check the local service and try again.
+357|The returned run identifier does not match the selected record.
+358|Import content changed while loading. The current draft is preserved.
+359|The peak table was edited while the file was loading. Current content is preserved; select the file again.
+360|Content was edited while the file was loading. Current content is preserved; select the file again.
+361|Read prelabelled references and cached features
+362|Reading the prepared task index.
+363|Loading interpretations for this prediction
+364|The corresponding reference task is unavailable
+365|The reference task or target is unavailable. Export the draft and restore its assets before continuing.
+366|Compare reference structure and NMR →
+367|Multiclass decision postprocessing
+368|Back to task
+369|Back to input
+370|Back to sample results
+371|Back to original run results
+372|Configuration
+373|Configuration version
+374|The configuration version differs from the original run reference
+375|Configuration loading timed out, but the results were loaded completely.
+376|Configuration name
+377|Configuration archived. Historical versions and runs are preserved.
+378|Configuration restored.
+379|The configuration is being saved. It will appear in the configuration library when complete.
+380|Methods and evaluation
+381|Zoom around the selected peak
+382|Set the minimum presence score for each structural target. Preview changes the interpretation of these samples while preserving raw probabilities and the original run.
+383|Class catalog
+384|Fraction classified correctly (Accuracy)
+385| analysis
+386|Analysis steps
+387|Analysis configurations
+388|Configuration and provenance
+389|Analysis workbench
+390|Analysis records
+391|Keep the model briefly after analysis
+392|Analysis settings
+393|Analysis settings need attention
+394|Analyze new samples →
+395|Molecule-level
+396|Molecule-level · Single label
+397|Molecule-level · Independent structural events
+398|Molecular formula
+399|Three-column molecular NMR peak table
+400|Group-split seed
+401| drafts
+402| input drafts; no computation started.
+403| peaks
+404|Peak tables, selected carbon peaks and complete probabilities are saved locally.
+405|The peak table contains invalid values. Check missing or infinite entries.
+406|The peak table is unchanged; existing inputs and validation are preserved.
+407|Peak-table files are limited to 8 MB. Split the file.
+408|Peak table saved. Validate the current inputs before analysis.
+409|Peak table saved. Select the CH₃ carbon peaks to predict.
+410|Peak heights are illustrative; proton shifts come from the recorded carbon–proton associations.
+411|Peak selections and original peak tables are saved together in the current draft.
+412|The service supplied no workspace identifier. Drafts will not be saved across pages.
+413|Reused fixed state
+414|Reused 
+415|Reuse targets, references and methods. Each NMR input and run is saved separately.
+416|Reused existing process
+417|Reuse original probabilities without running the model again
+418|Reuse original model scores
+419|This version needs attention
+420|This record belongs to the target's eligible Context pool, but is outside the first six representatives.
+421|This interpretation does not belong to the current prediction source.
+422|No known labels are available for scoring in this batch. Prediction probabilities are saved without scores.
+423|This input has already been submitted. Continuing creates a new working copy.
+424|This feature recipe requires an observed carbon peak table.
+425|The run did not finish normally. Check its inputs and try again.
+426|Better
+427|Switch to unknown NMR →
+428|Probability
+429|Save probabilities, inputs, versions and execution fingerprint together
+430|Probability processing
+431|Scores at or above this threshold are called detected. No calibration data is fitted and raw probabilities remain unchanged.
+432|Probability postprocessing
+433|Probability error (Log loss)
+434|Probability calibration
+435|Probabilities and decisions are separate
+436|Probabilities and thresholds
+437|Advanced JSON
+438|Highlights the target fragment in the reference structure. Peaks below are not automatically assigned to structural atoms.
+439|Format, observation and role checks passed
+440| 
+441| percentage points
+442| coding rows, each fitted again.
+443| distinct structure groups · 
+444| distinct structure groups.
+445| meet the decision threshold
+446| imported snapshots · 
+447| independent target models · Total: 
+448| classifiers × 
+449| resonances · 
+450| resonances · Fixed display: 0–230 ppm
+451| fixed anchors estimate typicality.
+452| structural targets
+453| structural targets. Results appear below; inspect known reference structures and NMR to verify them.
+454| structure groups
+455| structure groups · 
+456| have the required observations
+457| browsable tasks
+458| classes
+459| classes have fewer than 2 independent calibration structure groups
+460| model views
+461| targets
+462| targets · 
+463| targets · v
+464| targets have insufficient calibration support; the 50% baseline will be retained.
+465| target fragments meet the current decision threshold
+466| target carbon peaks
+467| target carbon peaks →
+468| target carbon peaks passed validation. Local analysis can start.
+469| targets have insufficient support; they will explicitly retain 0.5.
+470| targets, 
+471| sampled classes · 
+472| prepared task Contexts; this input was still predicted again.
+473| views
+474| views.
+475| outputs
+476| output targets · Configuration contains no NMR input
+477| selected peaks
+478| carbon peaks
+479| carbon peaks · 
+480| carbon peaks · Selected: 
+481| carbon peaks. References use prepared annotation indices; computation runs locally.
+482| carbon observations
+483| samples · 
+484| samples; see the sample list
+485| samples have shifts outside the fixed grid (δC 0–230, δH 0–14 ppm; upper bound excluded). Out-of-grid observations are excluded from bin counts but retained in statistical features. Check units and original peak tables.
+486| samples have no recorded associated protons. Hydrogen counts are not inferred from carbon types; check the observations required by the feature recipe.
+487| samples
+488| samples · 
+489| samples; restore the draft to inspect all inputs.
+490| samples: result overview
+491|Mean class recognition score (Macro F1)
+492|Sum of squared class-probability errors (Brier)
+493|Each target reports an independent probability. No detection threshold is applied by default.
+494|Mean per-target squared probability error (Brier)
+495|Per-target values are shown above
+496|Equal-weight target average (Macro F1)
+497|Positive and negative calibration structure groups meet the execution minimum for every target.
+498|Total: 
+499|432 rows have per-record structure-group evidence. The F001 fragment package lacks per-record group IDs and is not registered as a reusable reference collection. Complete private-data import remains pending.
+500|Resonance
+501|Resonance ID
+502|Resonance IDs must be integers. Check carbon IDs and proton parent IDs.
+503|Select structures to check reference and feature readiness.
+504|Build task and continue →
+505|Fixed 2662-column molecular protocol and 5324-column carbon-level matrix. Feature masks are fitted on Context only.
+506|Pinned versions and independent evaluation
+507|Define target rules, then check reference support
+508|Fixed protocol
+509|Fixed threshold
+510|The user sets the threshold; no calibration references are fitted.
+511|Fixed thresholds and official per-target optimization
+512|Close
+513|Close import
+514|Close configuration save dialog
+515|Close molecular peak-table editor
+516|Close peak-table editor
+517|Close target editor
+518|Dismiss
+519|Close quality report
+520|Associated δH / ppm
+521|Official ManyClass · 
+522|Official TabPFN 3.0
+523|Official TabPFN 3.0 · 
+524|The official model is not registered.
+525|Official general-purpose model
+526|Official temperature calibration
+527|Official temperature calibration · Raw probabilities retained
+528|Official temperature calibration · tabpfn 8.0.8
+529|Official per-target thresholds
+530|Official per-target thresholds · 
+531|Archive
+532|No local runs yet
+533|Present
+534|Too few presence or absence reference groups; using the 50% baseline
+535|Pooled across all targets (Micro F1)
+536|Eligible references
+537|Valid records / structure groups
+538|Inspect reference structures and NMR
+539|Check sources, row mapping and class support
+540|Server-side parsing passed
+541|Validated target structure
+542|Candidate
+543|Candidate classes
+544|Rank candidate classes
+545|Amber: selected carbon peak · Peak height is illustrative
+546|Amber highlights the selected atom and bond mapping. Peak assignments are recorded separately.
+547|Amber indicates selected target peaks.
+548|Compounds and reference NMR
+549|Chemical analysis results
+550|Data split
+551|Split conflict
+552|Split needs correction
+553|Environment diagram
+554|Restore to library
+555|Restore configuration
+556|Reset spectrum view
+557|Original configuration version checked on restore
+558|The drawn structure has not synchronized. Load it again.
+559|Draw structure
+560|Essentially unchanged
+561|Level
+562|Ensemble views
+563|Computation finished; results have not loaded
+564|Record number
+565|Continue editing input →
+566|Add current results
+567|Add all classes in this branch
+568|Add all classes
+569|Load practice references
+570|Load held-out example
+571|Load a real-source example
+572|Supervision label field
+573|Remove all
+574|Decrease
+575|Check
+576|Check NMR input
+577|Validate and save peak table →
+578|Validate and apply
+579|Validate and preview
+580|Check peak tables, associations and candidate environments before analysis.
+581|Check structures, peak tables, labels and data roles
+582|Checking structures and spectra…
+583|Inspect source configuration
+584|Check input
+585|Check inputs and data
+586|Check incomplete
+587|Validate unknown NMR, then inspect complete probabilities after analysis
+588|Validation details
+589|Validation passed. Confirm to start; results are saved separately on this computer.
+590|Detection threshold (0–1)
+591|Separate Calibration will be used by the selected method; raw probabilities are also retained.
+592|Will retain 
+593|Will use 
+594|Separate Calibration will be used; raw probabilities are also retained
+595|Role
+596|The structure editor is not ready.
+597|Structural targets
+598|Structural targets · Known reference fragments highlighted
+599|The original thresholds are incomplete for these structural targets.
+600|Structural decisions
+601|Structural decision results are incomplete.
+602|The structural threshold is invalid or the calibration budget is exceeded. Adjust the decision settings.
+603|Structural fragment prediction
+604|Structural events · May coexist
+605|Structural event decisions
+606|This is a known Context example, not the class's unique structure. Records without labels: 
+607|Diagrams show candidate local environments; amber marks the central carbon. This run compares only the selected 
+608|Structure diagram fingerprint
+609|Structure details and provenance →
+610|Structure illustrates the class
+611|Structure and properties
+612|Structure groups
+613|Result sample identifiers are invalid or duplicated.
+614|Execution metadata is incomplete. These results were not displayed.
+615|Probability target order, shape or values are invalid.
+616|Result rows do not match original input samples. These results were not displayed.
+617|Result provenance, target order or sample count does not match the run. These results were not displayed.
+618|Results apply only to this data domain and split, without a claim of experimental-spectrum or complete-task performance.
+619|¹³C shifts only
+620|Fit state on Context only; load verified local weights
+621|HSQC only
+622|Import only
+623|Probabilities only
+624|Independent probabilities only
+625|Optimize each target using separate Calibration without changing probabilities. Identical configurations reuse saved state.
+626|Compares selected classes only; out-of-scope records are not automatically merged into OTHER.
+627|Open analysis workbench
+628|Open analysis workbench →
+629|Open workbench →
+630|Precision
+631|Local environment
+632|Local environment diagram
+633|Polyketides
+634|Development 0.26
+635|Start local analysis →
+636|Can retain 
+637|Paste three columns from a spreadsheet. Enter observed proton associations; explicitly recorded equivalent protons may use 1.20×3.
+638|Ready to call
+639|Observable inputs, isolated execution and Context-state reuse are not yet implemented
+640|You can switch back to the carbon-spectrum comparison.
+641|Optionally load SMILES, then continue drawing
+642|Official temperature calibration is available explicitly; raw probabilities remain the default.
+643|Ready to start local analysis
+644|You may leave this page and return through run history.
+645|Ready for NMR input
+646|You can maintain targets first. Import structures and NMR before running, or use practice references to try the workflow.
+647|Available
+648|Eligible reference pool
+649|Eligible for prediction
+650|Preview the interpretation or save a new version.
+651|Ready-to-use structural targets
+652|Release after idle
+653|Idle model memory released.
+654|Extension verified
+655|Source
+656|Source configuration version mismatch
+657|Source configuration has not been restored
+658|Provenance and selection basis
+659|From records that passed individual checks
+660| classes
+661| classes · 
+662|Classes
+663|Class ID
+664|Class ID or name
+665|Class identifier
+666|Class handling
+667|Class branches
+668|Class environment diagram
+669|The class catalog is not ready
+670|Class recognition performance
+671|Class prediction
+672| environment classes; the complete unknown structure has not been identified.
+673|Class matches
+674|Type not recorded
+675| classes. Structures below are known examples from those classes, for comparison with your spectrum.
+676|The historical vocabulary file is not installed.
+677|Frozen historical training and original validation
+678|Historical check records
+679|Historical joint 412-label task
+680|Release idle model now
+681|Keep the process for consecutive analyses and reuse prepared states for identical tasks and references. Different Contexts remain separate; fitted 584-class coding states are not cached.
+682|Consecutive analyses and memory
+683|Temporary configuration
+684|Temporary configuration; recheck before running
+685|Save as a separate draft
+686|Save as a new configuration
+687|Also 
+688|Browsing references does not replace the current unknown-NMR input.
+689|Browser draft storage is unavailable. Inputs remain on this page; export them to a file.
+690|The browser session draft could not be saved. Export the current inputs.
+691|Browse all eligible references →
+692|Held-out example
+693|References reserved for independent testing
+694|Enter / paste an NMR peak table
+695|Enter / paste peak table
+696|Enter / paste peak table →
+697|Enter or paste observable NMR. No unknown structure is required.
+698|Enter observed carbon shifts, carbon types and associated protons. Prediction uses the complete NMR input, without requiring the unknown molecule's structure.
+699|Paths come from the reference collection. Browsing a branch does not change selected classes.
+700|Shikimates and phenylpropanoids
+701|No associated protons recorded
+702|No matching configurations.
+703|No matching observations. Search does not change the peak table.
+704|No archived configurations.
+705|Each input and configuration is saved separately. Failed or cancelled runs do not publish predictions.
+706|Each structural target uses references with known presence or absence only. Unknown labels are not negatives. Targets are computed independently, without normalization into mutually exclusive classes.
+707|Each target derives presence/absence labels from known reference structures. Independent binary classifiers may return high probabilities simultaneously; these outputs are not mutually exclusive classes.
+708|Enter a number from 0 to 100 for every target threshold.
+709|Each sample contains sample_id, carbon_rows and proton_rows. Carbon rows: [resonance ID, δC, type]; proton rows: [δH, parent carbon ID].
+710|Each sample contains sample_id, carbon_rows and proton_rows. Carbon rows: [resonance ID, δC, type]; proton rows: [δH, parent carbon ID].
+711|Each sample needs a nonempty, unique sample_id.
+712|At most 
+713|At most 16 structure groups per class
+714|At most 2 structure groups per class
+715|At most 4 structure groups per class
+716|At most 8 structure groups per class
+717|At least 2 calibration structure groups per class and at most 512 rows overall. These are execution limits, not a guarantee of statistical reliability. ManyClass and multilabel calibration are not available.
+718|Each reference contains a known structure, observable NMR and optional class labels. Enter unknown NMR in the analysis workbench.
+719|Each reference contains a known structure and NMR. Unknown samples are entered after defining the task.
+720|One carbon resonance per row. Type: C, CH, CH2, CH3 or unknown. Separate multiple proton shifts with semicolons.
+721| s
+722| s; prediction 
+723| s.
+724|Model
+725|Model: 
+726|Model score
+727|A score meeting the threshold suggests fragment presence. A lower score does not establish its absence.
+728|Difference between model probabilities and known answers
+729|Model process is idle and available for reuse
+730|Model memory released
+731|Model checkpoint SHA
+732|Model suggests presence
+733|Model suggests the presence of: 
+734|Model and methods
+735|Models & Features
+736|Model and project assets →
+737|Model and execution details
+738|Model support
+739|The model reads Context labels only. Evaluation labels are used solely for scoring results.
+740|Model preparation 
+741|Model preparation / prediction
+742|Model preparation has no measurable completion percentage. Actual stages are shown. You may leave the page or refresh to inspect the same run.
+743|Most-supported class: 
+744|Default 584-class scaffold task
+745|Matches drawn elements and bonds without fixing implicit hydrogens or external substitution. Use SMARTS for explicit hydrogen constraints such as OH or COOH.
+746|Default deployment target: 584 scaffold classes, including OTHER
+747|Shows the stable ID by default
+748|Targets
+749|Target definitions are separate from NMR reference data
+750|Target rule matches
+751|Target structure
+752|Target structure expression
+753|The target library file exceeds 8 MB. Split it into smaller files.
+754|Target library imported
+755|Target library updated. Saved tasks retain their original rule versions.
+756|Target carbon peaks
+757|Target saved and added to the current task selection.
+758|The target changed. Preview the current rule again.
+759|Target semantics
+760|Target support report
+761|Target ID / rule version
+762|Content opened, but the browser session could not be saved. After refreshing, reopen it from run history or the configuration library.
+763|Built-in rule diagrams. Import, draw, add or remove targets without naming every fragment.
+764|Built-in new-definition library
+765|Your sample
+766|Your sample has no recorded carbon–proton associations to plot.
+767|Your sample and the known reference share the same carbon-shift axis
+768|Exclude
+769|Excluded records
+770|Queued
+771|Decision
+772|Decisions preserve raw probabilities. Independent evaluation compares 0.5 with the selected strategy; exports retain probabilities, thresholds and binary calls.
+773|Threshold (%)
+774|Threshold needs correction
+775|Threshold versions and provenance
+776|How thresholds were obtained
+777|Thresholds use separately reserved references only. At least 2 presence and 2 absence structure groups are required per target; meeting this minimum does not establish reliability.
+778|Decision basis, independent tests and execution record
+779|Interpretation
+780|Interpretation JSON ↓
+781|Interpretation version
+782|Interpretation version saved; original model scores are preserved.
+783|Minimum presence score
+784|Minimum model score for a presence call
+785|Fraction of presence calls that are correct
+786|Apply in bulk
+787|Matching records
+788|Match stereochemical constraints
+789|Fragment presence
+790|Fragment highlight
+791|Squared probability error (Brier)
+792|Balanced accuracy
+793|Evaluation
+794|Evaluation support preview
+795|Metric
+796|Peak-table row
+797|Table row numbers support browsing; internal associations are managed automatically.
+798|Spectrum source type
+799|Spectrum display
+800|Observable fields are sample_id, carbon_rows and proton_rows. Optional target_resonance_ids retain selected peaks. You can import peak tables first and select peaks in the interface.
+801|Other
+802|Cardenolides
+803|A proton references a missing parent carbon ID. Check carbon–proton associations.
+804|Clear
+805|Clear input
+806|Clear selected peaks
+807|Clear selection
+808|Correct the specific issues shown in the input area, then validate again.
+809|Resolve reference and feature issues before continuing.
+810|Check structural decisions and the calibration budget
+811|Review the input area or model status for details.
+812|Inspect the original configuration, or explicitly choose a temporary configuration.
+813|Specify the source
+814|Enter a name for the new interpretation version.
+815|Add at least one NMR sample first.
+816|Resolve blocking issues, or explicitly choose to import valid records only.
+817|Resolve blocking import issues first.
+818|Select an imported reference collection
+819|Select an input-draft JSON exported by PFN-NMR.
+820|Cancel this run
+821|Cancel opening
+822|Deselect
+823|All
+824|All references
+825|All eligible references
+826|All eligible Context
+827|All classes
+828|Use the same value for every target
+829|Select all
+830|Select all in this branch
+831|Select all current results
+832|Missing annotations
+833|Missing assets have clear resolution links
+834|Checkpoint missing
+835|No Context support; this class cannot be predicted
+836|A target needs both positive and negative Context examples. Deselect unsupported targets, or add references and rebuild.
+837|Task / input
+838|Process released after the job.
+839|Task name
+840|Task not ready
+841|Task saved, but some targets lack Context support. Adjust targets or add references.
+842|Task built. Enter unknown NMR, then validate and run.
+843|Tasks & Targets
+844|Not yet integrated. Current independent structural events do not reproduce the historical joint 412-label model.
+845|For disconnected fragments, require every fragment to occur
+846|Three columns: 
+847|The structure is a target-positive Context example. Amber marks actual matching atoms and bonds. Without positive references, only the rule diagram is shown.
+848|The structure is a known Context example from this class. A class has no unique molecular structure; choose other references to inspect different examples.
+849|The diagram is the scaffold associated with this historical class. OTHER has no single structure. Open references to browse known compounds and NMR.
+850|Previous match
+851|Previous page
+852|Practice references are not installed. Download the format template and import your own reference data.
+853|Unsaved manual preview
+854|No saved configurations yet. Choose targets and methods in the workbench, then save.
+855|No imported reference collections
+856|No peak tables yet; targets and method settings are saved.
+857|No run submitted.
+858|No label field selected
+859|No targets selected
+860|Responsibilities, input protocols and adapters have not been registered. Integration is required before selection.
+861|Device
+862|Settings, timings and executed versions
+863|Settings are locked; progress and results belong to this run.
+864|Settings changed. Preview or save to apply them to the results.
+865|Generating labels and checking support…
+866|Alkaloids
+867|Failed
+868|Recognition score (F1)
+869|Fraction of actual positives identified
+870|Experimental spectra
+871|Experimental spectra · Declared by importer
+872|Experimental spectra (importer declaration)
+873|Use 
+874|Using calibrated probabilities
+875|Use this version →
+876|Use separate Calibration with 
+877|Opening a configuration neither reads another run's unknown peak tables nor starts a model. Save modifications as a new version; old runs keep their original references.
+878|Continue with selected classes →
+879|Uses explicit class labels from the selected field. Records without this field are excluded, not treated as negatives or OTHER.
+880|Typicality uses the complete prioritized group.
+881|Using raw probabilities
+882|Format example only. Replace it with at least 2 real references. In provided mode, specify a role for every record; group_hash mode must omit roles.
+883|Collapse
+884|Manual interpretation preview · Unsaved
+885|Outputs raw probabilities within the selected environment set, without probability calibration.
+886|Inputs must contain exactly sample_id, carbon_rows and proton_rows. Remove structure or label fields.
+887|Input drafts
+888|The input draft is incomplete. Current content was not replaced.
+889|Input draft saved in this browser
+890|Input draft restored. Validate before running.
+891|Inputs or settings changed. Import inputs again for the current task.
+892|Inputs or settings changed. Reload the example for the current task.
+893|Inputs or settings changed. Validate again.
+894|Input records
+895|Input validation
+896|Input validation has not passed
+897|Input validation passed · 
+898|Enter carbon shifts, carbon types and observed carbon–proton associations. This entry predicts CH₃ local environments.
+899|Inputs passed; model not ready
+900|Enter unknown NMR
+901|The input protocol changed. Export the draft and validate it under the current format.
+902|Input samples
+903|Inputs were checked, but the model is not ready. Inspect model status below.
+904|Input purpose
+905|Input status
+906|Inputs are saved as drafts; submission creates a separate run record.
+907|Properties are calculated from known reference structures; mass is not a measured mass-spectrometry value.
+908|Data role
+909|Data-role split
+910|Data and inference stay local
+911|Refresh
+912|Refresh runs
+913|Refresh list
+914|Refresh preview
+915|Search
+916|Search alias, stable ID or SMARTS
+917|Search reference record IDs
+918|Search chemical targets
+919|Search record ID
+920|Search validation results
+921|Search name, sample or task
+922|Search name, ID or taxonomy path
+923|Search input drafts
+924|Search sample, record number, field or issue
+925|Search existing classes
+926|Selected 
+927|Selected references exceed the local 4096-row limit. Set a per-class reference limit.
+928|More than 160 classes are selected. Explicitly choose the ManyClass extension.
+929|Classification among selected classes · Out-of-scope records excluded
+930|Selected targets
+931|Targets are evaluated independently and may be predicted present together.
+932|All eligible references for selected targets
+933|Reference spectra used
+934|These measure probabilities directly; no classification threshold was selected for this run.
+935|These measure probabilities directly. Adjusting decision thresholds does not change either score.
+936|Carbon peaks / associated protons
+937|Carbon peak plot; horizontal axis: δC in ppm
+938|Carbon NMR plot; horizontal axis: chemical shift from 230 to 0 ppm
+939|Carbon type
+940|Use C, CH, CH2, CH3 or unknown. Separate proton shifts with semicolons. Explicit equivalent protons may use 1.20×3; hydrogen counts are not inferred from carbon types. Exact shifts and duplicate observations are preserved.
+941|Use C, CH, CH2, CH3 or unknown. Separate proton shifts with semicolons. Three explicitly equivalent protons may use 1.20×3. Reselect target carbon peaks after editing the sample.
+942|Carbon types must be -1, 0, 1, 2 or 3.
+943|Carbon-spectrum comparison
+944|Carbon–proton associations (HSQC)
+945|Carbohydrates
+946|Carbon shifts only; peak height is not intensity. Duplicate observations remain in the original table.
+947|Features: 
+948|Feature recipe
+949|Feature columns
+950|Feature protocol
+951|Submitted
+952|Notice
+953|Suggests presence
+954|Natural product classification
+955|Natural product research
+956|Add NMR peak table →
+957|Add sample
+958|Add an NMR peak table
+959|Apply to every target
+960| records
+961| records · 
+962| records · Absent: 
+963| records /
+964| Context rows
+965| Context rows · 
+966| records; this configuration uses 
+967| records; excluded: 
+968| records; 
+969| records; you can continue defining the task.
+970| records; existing reference versions are not overwritten.
+971| records. Limits select fixed distinct structure groups without deleting other references. Local CPU limit: 4096 rows.
+972| observations (total: 
+973|); reference displays 
+974|). Peak heights are illustrative.
+975|). Identical positions may overlap visually.
+976| references
+977| references; excluded: 
+978| invalid records remain only in the original import and report
+979| independent test spectra
+980| independent test inputs; their answers will not adjust the methods.
+981| taxonomy paths belong only to excluded records and were omitted from the selectable catalog.
+982| associated proton observations
+983| rules.
+984| valid records · 
+985| valid records →
+986| valid records; 
+987| eligible Context rows · 
+988| eligible Context rows, 
+989| records. Validate to preview structures, spectral associations and data roles.
+990| records are excluded from classification using this field.
+991| results · Page 
+992| model inputs (reference pool: 
+993| proton-association observations
+994| failed: 
+995| carbon observations · 
+996| carbon observations, 
+997| carbon observations (total: 
+998| carbon–proton associations (total: 
+999| shifts are outside the fixed grid; original values remain in the peak table.
+1000| identical observations)
+1001| labelled Context rows · 
+1002| labelled Context rows · 
+1003| known test spectra · Batch statistics
+1004| Context references
+1005| Context references.
+1006|Terpenoids
+1007|Compares raw and calibrated probabilities on the same known test spectra. Calibration may improve one metric while worsening another.
+1008|One task configuration across input, computation and results.
+1009|The sample contains duplicate carbon/resonance IDs. Merge or correct the IDs first.
+1010|The shared threshold must be a number from 0 to 100.
+1011|Fixed 50% threshold
+1012|Recommended representatives
+1013|Recommended representative
+1014|Initial fit completed
+1015|The full 584-class references are registered. Explicitly choose Context limits and coding rows. Original validation is used only for calibration or workflow examples; automatic scaffold labelling of new structures is not integrated.
+1016|The complete 584-class vocabulary, references and scaffold diagrams are available. See the sidebar for ManyClass and Context limits. Automatic scaffold labelling of new references is pending.
+1017|Complete references, OTHER rules and the class extension are not yet integrated.
+1018|Complete multimodal features
+1019|Complete probabilities, timings and reproducibility
+1020|Complete target set and stable IDs
+1021| feature columns prepared
+1022|Below decision threshold
+1023|Not registered
+1024|No classification threshold was adjusted. Raw probabilities are retained in the complete results.
+1025|No catalog migration or manifest-reading errors found. Task-specific checks still assess data quality and prediction compatibility.
+1026|Ungrouped
+1027|Not recorded
+1028|Untitled analysis
+1029|Could not open; current content preserved
+1030|Not used (user choice)
+1031|Sample ID is empty
+1032|Unknown
+1033|Unknown NMR
+1034|Unknown supervision is not negative. Predictions may still be returned, but only known labels are scored.
+1035|Unknown-spectrum prediction
+1036|Similar shifts do not establish atom assignments.
+1037|Displays three decimals; entry, editing and export preserve original values.
+1038|Temperature calibration unavailable: 
+1039|Temperature is selected only from separate calibration references to adjust the probability distribution.
+1040|File mismatch
+1041|The file exceeds 8 MB. Split the input.
+1042|Issues
+1043|My reference collections
+1044|My reference snapshots
+1045|My targets
+1046|My built tasks
+1047|Cannot connect to the local service. Keep its startup window running
+1048|Lower error is better
+1049|Next · Enter NMR →
+1050|Next match
+1051|Next page
+1052|Download comparison data ↓
+1053|Download current interpretation CSV ↓
+1054|Download format template ↓
+1055|Download complete results ↓
+1056|Download complete quality report JSON ↓
+1057|Download records needing correction CSV ↓
+1058|Download original prediction CSV ↓
+1059|Prioritizes observed-modality coverage, then structural typicality and diversity. Uses this target's Context references only.
+1060|Import reference data, then select classes, scaffolds or structural targets.
+1061|Adjust analysis settings first →
+1062|Check spectra and references first. Validation does not run a model or fit a calibrator.
+1063|Validate the file, then confirm which records to retain.
+1064|Enter or paste spectra first, then validate and run.
+1065|Generate labels and a support report first. Each target needs positive and negative Context examples.
+1066|Add sample peak tables first
+1067|Complete import and task definition first. Original records remain local.
+1068|Manage targets first
+1069|Select a reference snapshot with explicit class labels.
+1070|Select candidate classes first
+1071|Select structural targets first
+1072|Select target carbon peaks first
+1073|Select at least one eligible carbon peak.
+1074|Display alias (optional)
+1075|Show three decimals
+1076|Show complete values
+1077|Identical Context and versions reuse temperature. Evaluation is used only for scoring, with raw/calibrated log loss, Brier and classification metrics reported together.
+1078| items
+1079| items · Selected: 
+1080| targets
+1081|Project readiness
+1082| existing labels
+1083|Checksum mismatch
+1084|Calibration
+1085|Calibration-reference log loss: 
+1086|Calibration search did not improve on the raw baseline; the default temperature is retained.
+1087|Calibration parameter (temperature T)
+1088|Calibration versions and provenance
+1089|Calibrated probabilities
+1090|Test performance before and after calibration
+1091|Calibration objective
+1092|Calibration and inference enhancements
+1093|New version name
+1094|New analysis configuration
+1095|New prediction task
+1096|New process
+1097|New task summary
+1098|Add a chemical target
+1099| rows
+1100| rows · 
+1101| rows · δC 
+1102| rows)
+1103| rows exceed the local calibration budget of 512 rows
+1104| independent evaluation inputs passed validation.
+1105| rows for fitting. Identical configurations reuse saved temperature; raw probabilities are also retained.
+1106| input rows · 
+1107| input rows validated · 
+1108|Androstane steroids
+1109|Changing targets, Context, features or the model requires a new configuration and reevaluation.
+1110|Needs attention
+1111|Requires 3 explicitly recorded associated protons
+1112|Split needs correction
+1113|Asset records needing attention
+1114|Reverification required
+1115|Record numbers follow the records array, starting at 1; they are not text-file line numbers.
+1116|Select
+1117|Select JSON file
+1118|Select this sample's eligible carbon peaks
+1119|Select a reference file, or load practice data and validate it.
+1120|Select supervision label field
+1121|Choose classes, scaffolds or fragments and define prediction tasks using known references.
+1122|Select carbon peaks to predict
+1123|Choose the classes, scaffolds or local environments to predict.
+1124|Select target carbon peaks
+1125|Select a draft to continue
+1126|Select a reference record
+1127|Select a saved task
+1128|Select existing classes, or add/remove structural targets
+1129|Select prediction classes
+1130|Select prediction targets
+1131|Select a configuration on the left
+1132|Positive / negative
+1133|Positive / negative / unknown
+1134|Sample
+1135|Sample-
+1136|Sample name
+1137|This sample name already exists. Use a different name.
+1138|Sample
+1139|You can also drop JSON here. Inputs and model computation remain local.
+1140| pages
+1141| pages · Selection persists across pages
+1142|One row per carbon resonance. CH₃ prediction requires all three associated protons; a single HSQC cross-peak is not automatically treated as three protons.
+1143|Dependency mismatch
+1144|Remove
+1145|Remove current results
+1146|Remove sample
+1147|Remove this draft
+1148|Installed source sample snapshot
+1149|Saved
+1150|Local runtime settings saved.
+1151|Saved observable NMR
+1152|Saved run inputs
+1153|Configuration saved · Reference and model versions bound
+1154|The reference version selected at submission is saved. Current workspace and drafts are preserved.
+1155|Saved as interpretation version
+1156|Retained
+1157|Imported
+1158|Imported snapshots
+1159|Registered
+1160|Loaded
+1161|Built tasks
+1162|Archived
+1163|The saved report SHA was verified. Reading it does not rescan references or run a model.
+1164|Restored input
+1165|Unsaved peak-table draft restored.
+1166|Recorded associations: 
+1167|Real-source example loaded and validated. Original input fields contain no structures or labels.
+1168|Checked
+1169|Integrated
+1170|Parsed reference structures
+1171|Ready
+1172|Cancelled
+1173|Sampled
+1174|Completed
+1175|Completed · 
+1176|Current row complete
+1177|Selected 
+1178|Existing labels · Mutually exclusive classes
+1179|Existing annotations
+1180|Existing reference tasks
+1181|Existing class labels
+1182|Recorded carbon–proton associations; horizontal axis: proton shift, vertical axis: carbon shift
+1183|A sample with this name already exists and cannot be restored twice.
+1184|Loaded 
+1185|Known reference
+1186|Known reference · Current input unchanged
+1187|Known reference structure
+1188|Known reference structure · The inspected fragment is highlighted
+1189|Known reference structure · For comparison
+1190|Known reference structure, 
+1191|Known reference structure with target fragment highlighted
+1192|Known reference spectrum · 
+1193|Known reference and target fragment
+1194|Predictions for known test spectra
+1195|Independent evaluation on known held-out spectra
+1196|Known Context references
+1197|Interrupted
+1198|The independent test scores below belong to the original run and original thresholds. They do not evaluate this manual interpretation.
+1199|These are the currently displayed manual thresholds. They change presence suggestions only; model scores remain unchanged.
+1200|Create a task with this data →
+1201|User-edited peak table
+1202|User-imported reference snapshot
+1203|User-fixed threshold
+1204|User-entered peak table
+1205|References used for calibration
+1206|Reference spectra used for calibration
+1207|Specified by the user
+1208|There are 
+1209|A job is queued or running
+1210|Unsaved changes · This run will use a temporary configuration
+1211|Bound to the model, feature state, Context, vocabulary, reference snapshot and implementation. Changed configurations cannot reuse this state.
+1212|Compare with your spectrum
+1213|Predict
+1214|Predict observation 
+1215|Prediction ensemble
+1216|Predicted spectra
+1217|Precomputed matrix pathway
+1218|Preview interpretation
+1219|Preview matching rule
+1220|Preview sample
+1221|Memory is checked after each job; the process is released if over budget. Active computation may use more memory. Saving settings releases the idle process without changing methods or saved results.
+1222|Thresholds follow the explicitly selected strategy. Evaluation labels do not select them.
+1223|Original report issues
+1224|The original configuration version needs updating
+1225|The original configuration cannot currently be restored
+1226|Native · Up to 160 classes
+1227|Native classification
+1228|Raw probabilities
+1229|Raw probabilities · No automatic thresholds
+1230|Raw probabilities · Uncalibrated
+1231|Raw probabilities; no calibrator fitted
+1232|Original structures and NMR remain in immutable snapshots. Tasks share feature blocks rather than copying the entire database.
+1233|Raw model probabilities
+1234|Original value
+1235|Original validation influenced historical model selection and is not independent evaluation. One scaffold diagram failed chemical validation; OTHER has no single structure.
+1236|Original run results
+1237|Source record index
+1238|Higher is better
+1239|Lower is better
+1240|Run history
+1241|Run name
+1242|Run inputs were not loaded completely. Current content was not replaced.
+1243|Run cancelled; no predictions were published.
+1244|Run metadata is incomplete. Current content was not replaced.
+1245|Running
+1246|Select at least one more class to define classification among these classes.
+1247|Select target CH₃ peaks in the plot or table, then validate the input.
+1248|Peak tables and settings edited in the workbench are saved here automatically. Submitted inputs remain available when requested.
+1249|Explicitly select Probability processing in the workbench sidebar. Raw probabilities are the default.
+1250|Load drawing
+1251|SMILES to load into the drawing editor
+1252|Analysis cannot start yet
+1253|Execution is blocked. Resolve the issues above first.
+1254|No representative index is available.
+1255|No individually valid records are available to preview. Correct the issues below.
+1256|No unfinished inputs
+1257|Interpretation
+1258|Increase
+1259|Add/remove environments →
+1260|Paste or inspect raw JSON (advanced)
+1261|Paste three columns or open CSV/TSV. Internal carbon–proton association identifiers are managed automatically.
+1262|Paste three columns. Internal carbon–proton association identifiers are managed automatically.
+1263|Pasted input
+1264|Expand all targets
+1265|First 6 shown · Complete set retained in this version
+1266|Recall
+1267|This is an unknown-sample prediction without known answers. No test performance was calculated.
+1268|This draft changed. Refresh the preview before continuing.
+1269|This draft changed. Refresh the preview before removing it.
+1270|This draft was updated or removed.
+1271|Another page changed this draft. Current content is preserved; save it as a separate copy.
+1272|This record has incomplete display data. Current content is preserved; retry or inspect the original record.
+1273|This input draft no longer exists. Refresh the list.
+1274|Built-in entries are general targets with explicit SMARTS rules, not the historical 412 ring fragments. Hiding entries preserves original versions and past tasks.
+1275|Existing annotations were used only for scoring, not threshold or calibration selection. Scores describe the whole test batch, not this sample's structure probability. Missing annotations are excluded from scoring.
+1276|This newly defined substructure rule does not replace the historical 412/584 definitions.
+1277|This reference has no recorded carbon–proton associations to plot.
+1278|The registered catalog is stored at 
+1279|Saving…
+1280|Saving reference version…
+1281|Saving input draft…
+1282|Viewing this run
+1283|Processing…
+1284|Creating task…
+1285|Opening…
+1286|Opening analysis record…
+1287|Registering this run. Current settings are temporarily locked.
+1288|Registering run…
+1289|Loading: 
+1290|Loading…
+1291|Loading saved quality report…
+1292|Reading local runtime status…
+1293|Loading references…
+1294|Loading configurations…
+1295|Loading structure and spectral records…
+1296|Loading results…
+1297|Loading selected version…
+1298|Loading prepared class catalog…
+1299|Loading original predictions…
+1300|Checking references and features
+1301|Restoring input draft…
+1302|Computing the next row
+1303|Checking references and features…
+1304|Checking project assets…
+1305|Connecting to local service
+1306|Cancelling
+1307|Fitting or reusing temperature on separate Calibration. Context and feature state remain fixed.
+1308|Preparing or reusing this target's thresholds using separate Calibration. Raw probabilities remain unchanged.
+1309|Using the class index…
+1310|Verifying
+1311|Loading configuration: 
+1312|Supports CH₃, CH₂, CH, C and unknown types. Prediction currently supports eligible CH₃ peaks only.
+1313|Insufficient support · Keep 0.5
+1314|Supports structure + NMR JSON, optional class labels and explicit roles. Inspect quality and grouping before import.
+1315|Raw NMR Query supported
+1316|Fatty acids
+1317|Execution method
+1318|Run predictions
+1319|Execution fingerprint
+1320|Reuses prepared label and feature indices. Classifies among selected classes only; parent branches do not automatically become output labels.
+1321|Describes this annotated batch, not the current sample's structure probability
+1322|Checks inputs, references and model conditions only, without starting computation.
+1323|Visible targets only
+1324|Evaluates this test batch only
+1325|Uses only the independent Evaluation-role 
+1326|At least 
+1327|Select at least two distinct classes. A single-class presence task also needs an independently defined negative source.
+1328|Select at least two candidate classes. The model compares only the selected scope.
+1329|Select at least one structural target to inspect.
+1330| candidate environments
+1331| local environments · 
+1332|Retry opening
+1333|Reload results
+1334|Recheck
+1335|Recheck references
+1336|Recheck project assets
+1337|Heavy atoms
+1338|Per-target calibrated thresholds
+1339|Carbon-level · Single label
+1340|Carbon-level analysis complete
+1341|Isolated carbon-level evaluation
+1342|Carbon resonance
+1343|Carbon-level results do not match the original samples or selected peaks.
+1344|Carbon-level tasks use target resonance rows and split by parent molecule. Diagrams show registered local environment classes with the central carbon highlighted, not complete predicted molecules.
+1345|Per-record check log
+1346|Per-record check results
+1347|Main navigation
+1348|The main view shows target carbon peaks and candidate local environments.
+1349|Specialist fine-tuned model 
+1350|Status
+1351|Prepare features and model
+1352|Accuracy
+1353|Substructure presence / Multilabel
+1354|Field
+1355|Custom chemical task
+1356|Custom prediction task
+1357| groups
+1358| groups · Absent: 
+1359|Maximum retained Contexts
+1360|Highest model score
+1361|The latest 100 versions can be selected here.
+1362|Most-supported class
+1363|Brier measures squared differences between probabilities and known answers. Log loss penalizes high-confidence errors more strongly.
+1364|CH₃ · Target peak highlighted
+1365|CONTEXT / Recommended representatives
+1366|Context / Calibration / Evaluation
+1367|Context selection
+1368|Local CPU computation with probabilities from the explicitly chosen method
+1369|F1 · Selected thresholds
+1370|F1 · Fixed 50%
+1371|Cannot parse JSON. Check quotes, commas and brackets. See Load held-out example for an input example.
+1372|The outermost JSON value must be a sample array.
+1373|LOCAL COMPUTATION
+1374|LOCAL ENVIRONMENT
+1375|Macro F1 · Fixed / selected
+1376|ManyClass · Up to 584 classes
+1377|ManyClass coding rows
+1378|ManyClass coding rows
+1379|ManyClass coding aggregation does not support native-logit temperature calibration
+1380|Mnova predicted spectra / 2026-10-31
+1381|MOL substructure
+1382|NMR peak table
+1383|NMR task workbench
+1384|NMR input passed validation; model not ready
+1385|NMR JSON input
+1386|Three-column NMR peak table
+1387|PFN-NMR · Research Workbench
+1388| ppm carbon peak
+1389|SMARTS query
+1390|SMILES substructure
+1391|TabPFN 3.0 · Local computation
+1392|tabpfn 8.0.8 · Native single-label limit: 160 classes · Separate Calibration fitting · Raw probabilities retained
+1393|δC\tCarbon type\tAssociated δH
+1394|δC / ppm　Carbon type　Associated δH / ppm
+1395|δC / ppm, carbon type, associated δH / ppm
+1396|δC&#9;Carbon type&#9;Associated δH&#10;18.5&#9;CH3&#9;1.20×3&#10;68.2&#9;CH2&#9;3.20;3.45
+1397|δC&#9;Carbon type&#9;Associated δH&#10;18.5&#9;CH3&#9;1.20×3&#10;68.2&#9;CH2&#9;3.20;3.45&#10;170.0&#9;C&#9;—

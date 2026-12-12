@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>PFN-NMR V1.0.0</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/nmr.css"><link rel="stylesheet" href="/tabular.css"><link rel="stylesheet" href="/quality.css"><link rel="stylesheet" href="/calibration.css"><link rel="stylesheet" href="/decisions.css"><link rel="stylesheet" href="/results.css"><link rel="stylesheet" href="/comparison.css"><link rel="stylesheet" href="/reviews.css"><link rel="stylesheet" href="/navigation.css"><link rel="stylesheet" href="/runtime.css"><link rel="stylesheet" href="/drafts.css"><link rel="stylesheet" href="/analysis.css"><link rel="stylesheet" href="/manual-features.css"><link rel="stylesheet" href="/typography.css"><link rel="stylesheet" href="/i18n.css"><link rel="stylesheet" href="/target-sets.css"><link rel="stylesheet" href="/taxonomy.css">
+<link rel="stylesheet" href="/history.css"><link rel="stylesheet" href="/scaffolds.css"><link rel="stylesheet" href="/reference-files.css"><link rel="stylesheet" href="/category-layouts.css"><link rel="stylesheet" href="/reports.css"><link rel="stylesheet" href="/fragment-tasks.css"><link rel="stylesheet" href="/fragment-preparations.css"><link rel="stylesheet" href="/structural-library.css"><link rel="stylesheet" href="/task-preparations.css"><link rel="stylesheet" href="/source-archives.css"><link rel="stylesheet" href="/matrix-features.css"><link rel="stylesheet" href="/task-builder.css"></head>
+<body>
+<div class="shell">
+ <aside class="navigation">
+  <a href="#workbench" data-view="workbench" class="brand"><span class="brand-mark">P</span><span>PFN-NMR<small>NMR 任务工作台</small></span></a>
+  <div class="workspace-label">本地工作区 <span class="dot"></span></div>
+  <nav aria-label="主导航">
+   <button disabled data-view="workbench" class="nav-item active"><span>◫</span>分析工作台</button>
+   <button disabled data-view="hierarchy" class="nav-item"><span>↳</span>逐级判别</button>
+   <button disabled data-view="drafts" class="nav-item"><span>▱</span>输入草稿 <b id="draft-count"></b></button>
+   <button disabled data-view="plans" class="nav-item"><span>≡</span>已保存任务</button>
+   <button disabled data-view="library" class="nav-item"><span>⌬</span>结构库</button>
+   <button disabled data-view="datasets" class="nav-item"><span>▤</span>参考数据库</button>
+   <button disabled data-view="methods" class="nav-item"><span>◇</span>模型与特征</button>
+   <button disabled data-view="runs" class="nav-item"><span>◷</span>运行记录 <b id="run-count">0</b></button>
+  </nav>
+  <div class="nav-bottom"><span class="local-icon">⌘</span><div>本机计算<small>数据与推理保留在本地</small></div></div>
+ </aside>
+ <div class="application">
+  <header class="topbar"><div><span class="project-name">天然产物研究</span><span class="separator">/</span><span id="breadcrumb">分析工作台</span></div><div class="top-meta"><span id="connection-dot" class="dot"></span><span id="connection-label">正在连接本地服务</span><div class="language-switch" role="group" aria-label="Language"><button id="language-zh" data-ui-locale="zh" lang="zh-CN" aria-pressed="true">中文</button><button id="language-en" data-ui-locale="en" lang="en" aria-pressed="false">EN</button></div></div></header>
+  <div id="notification" role="status" aria-live="polite" hidden></div>
+  <div id="app-content" class="content"></div>
+ </div>
+</div>
+<dialog id="fixed-task-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2>固定任务定义与参考状态</h2><button class="icon-button" aria-label="关闭任务说明">×</button></header></form>
+ <div id="fixed-task-content"></div>
+</dialog>
+<dialog id="target-sets-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2>常用结构</h2><button class="icon-button" aria-label="关闭常用结构">×</button></header></form>
+ <p>载入保存的结构目标；NMR输入和参考库设置保持原样。</p>
+ <div class="target-set-toolbar"><label for="target-set-search">查找集合</label><input id="target-set-search" type="search" placeholder="集合名称"><button id="target-set-import" data-action="target-set-import">导入为新集合</button></div>
+ <div id="target-sets-content"></div>
+ <footer><button id="target-set-export" data-action="target-set-export" disabled>导出此版本 JSON ↓</button><button id="target-set-apply" class="primary" data-action="target-set-apply" disabled>载入集合 →</button></footer>
+</dialog>
+<input id="target-set-file" type="file" accept=".json,application/json" hidden>
+<dialog id="target-set-save-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2>保存常用结构</h2><button class="icon-button" aria-label="关闭集合保存">×</button></header></form>
+ <label class="page-form-label" for="target-set-name">集合名称</label><input id="target-set-name" maxlength="100">
+ <label class="page-form-label" for="target-set-save-mode">保存方式</label><select id="target-set-save-mode"><option value="new">另存为新集合</option><option value="revision">保存为当前集合的新版本</option></select>
+ <p id="target-set-save-summary"></p><div id="target-set-save-error" class="error-text" role="alert"></div>
+ <footer><button id="target-set-submit" class="primary">保存结构选择 →</button></footer>
+</dialog>
+<dialog id="json-dialog"><form method="dialog"><header><h2>编辑 NMR 输入</h2><button class="icon-button" aria-label="关闭">×</button></header></form><p id="json-help">每个样本包含 sample_id、carbon_rows 和 proton_rows。碳行格式为 [共振ID, δC, 类型]，氢行为 [δH, parent碳ID]。</p><textarea id="json-editor" spellcheck="false" aria-label="NMR JSON输入"></textarea><div id="json-error" class="error-text" role="alert"></div><footer><button id="apply-json" class="primary">检查并应用</button></footer></dialog>
+<input id="draft-file" type="file" accept=".json,application/json" hidden>
+
+<dialog id="manual-feature-dialog" class="wide-dialog manual-feature-dialog">
+ <form method="dialog"><header><h2>配置NMR分箱</h2><button class="icon-button" aria-label="关闭分箱配置">×</button></header></form>
+ <div id="manual-feature-content"></div>
+</dialog>
+<input id="file-input" type="file" accept=".json,application/json" hidden>
+
+<dialog id="tabular-dialog" class="wide-dialog tabular-dialog">
+ <form method="dialog"><header><h2>导入批量NMR谱表</h2><button class="icon-button" aria-label="关闭谱表导入">×</button></header></form>
+ <input id="tabular-file" type="file" accept=".xlsx,.csv,.tsv,.txt" hidden>
+ <div id="tabular-content"></div>
+</dialog>
+<dialog id="nmr-table-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2 id="nmr-table-title">录入 / 粘贴 NMR 峰表</h2><button class="icon-button" aria-label="关闭分子峰表编辑">×</button></header></form>
+ <label class="page-form-label" for="nmr-sample-name">样本名称</label><input id="nmr-sample-name" maxlength="120" autocomplete="off">
+ <div class="nmr-editor-tools"><p><b>δC / ppm</b> · 碳类型、关联 δH 可留空</p><button id="nmr-load-file">打开 CSV / TSV 文件</button></div>
+ <p id="nmr-editor-note">可只粘贴一列碳位移，每行一个共振。</p>
+ <textarea id="nmr-table-text" spellcheck="false" wrap="off" aria-label="分子NMR三列峰表" placeholder="δC&#9;碳类型&#9;关联δH&#10;18.5&#9;CH3&#9;1.20×3&#10;68.2&#9;CH2&#9;3.20;3.45&#10;170.0&#9;C&#9;—"></textarea>
+ <details class="nmr-format-help"><summary>峰表格式</summary><p class="nmr-editor-format">碳类型可写C、CH、CH2、CH3或未知。多个氢位移用分号分隔；明确的等价氢可写1.20×3，系统不会按碳类型猜测氢数。位移与重复观测按原值保留。</p></details>
+ <div id="nmr-table-error" class="error-text" role="alert"></div><footer><button id="apply-nmr-table" class="primary">检查并保存峰表 →</button></footer>
+</dialog>
+<input id="nmr-table-file" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden>
+<dialog id="save-plan-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2>保存任务</h2><button class="icon-button" aria-label="关闭任务保存">×</button></header></form>
+ <label class="page-form-label" for="saved-plan-name">任务名称</label><input id="saved-plan-name" maxlength="100" autocomplete="off">
+ <label class="page-form-label" for="saved-plan-save-mode">保存方式</label><select id="saved-plan-save-mode"><option value="create">另存为新任务</option><option value="revision">保存为当前任务的新版本</option></select>
+ <p id="saved-plan-save-info" class="saved-plan-save-info"></p><div id="saved-plan-save-error" class="error-text" role="alert"></div>
+ <footer><button id="save-plan-submit" class="primary">保存任务 →</button></footer>
+</dialog>
+<dialog id="atomic-table-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2 id="atomic-table-title">录入 / 粘贴 NMR 峰表</h2><button class="icon-button" aria-label="关闭峰表编辑">×</button></header></form>
+ <label class="page-form-label" for="atomic-sample-name">样本名称</label><input id="atomic-sample-name" maxlength="120" autocomplete="off">
+ <p>三列：<b>δC / ppm、碳类型、关联 δH / ppm</b>。可从表格直接粘贴，用制表符或逗号分列。</p>
+ <p class="input-hint">碳类型填写 C、CH、CH2、CH3 或未知。多个氢位移用分号分隔；明确的3个等价氢可写 1.20×3。编辑后需重新选择当前样本的目标碳峰。</p>
+ <textarea id="atomic-table-text" spellcheck="false" wrap="off" aria-label="NMR三列峰表" placeholder="δC&#9;碳类型&#9;关联δH&#10;18.5&#9;CH3&#9;1.20×3&#10;68.2&#9;CH2&#9;3.20;3.45"></textarea>
+ <div id="atomic-table-error" class="error-text" role="alert"></div><footer><button id="apply-atomic-table" class="primary">保存峰表 →</button></footer>
+</dialog>
+<input id="reference-file" type="file" accept=".json,application/json" hidden>
+<input id="target-file" type="file" accept=".json,.sdf,.mol,.smi,.smarts" hidden>
+<dialog id="import-dialog" class="wide-dialog quality-import">
+ <form method="dialog"><header><h2>导入结构与 NMR 参考库</h2><button class="icon-button" aria-label="关闭导入">×</button></header></form>
+ <p>每条参考记录包含结构、可观测 NMR 和可选类别标签。未知 NMR 从分析工作台输入。</p>
+ <div class="input-tools"><button data-action="paired-open">结构文件＋NMR谱表</button><button data-action="reference-file">选择 JSON 文件</button><button data-action="reference-example">加载练习参考库</button><button data-action="reference-template">下载格式模板 ↓</button></div>
+ <div class="import-fields"><label>参考库名称<input id="import-name" maxlength="100"></label><label>谱数据类型<select id="import-kind"><option value="">请明确来源</option><option value="predicted">预测谱</option><option value="experimental">实验谱</option></select></label><label>数据角色划分<select id="import-split"><option value="provided">保留文件的角色划分</option><option value="group_hash">按结构组新建80/10/10划分</option></select></label><label>分组种子<input id="import-seed" type="number" min="0" value="20261101"></label></div>
+ <p id="import-file-summary" class="import-file-summary">选择参考库文件，或加载练习数据后检查。</p><details id="raw-reference-details"><summary>粘贴或查看原始 JSON（高级）</summary><textarea id="reference-json" spellcheck="false" aria-label="参考库JSON内容"></textarea></details>
+ <div id="import-report"></div><div id="import-error" class="error-text" role="alert"></div>
+ <footer><p id="import-commit-summary">先检查文件，再确认需要保留的记录。</p><button data-action="reference-preview">检查并预览</button><button id="commit-reference" data-action="reference-commit" class="primary" disabled>导入本地快照 →</button></footer>
+</dialog>
+<input id="paired-structure-file" type="file" accept=".sdf,.csv,.tsv,.xlsx" hidden>
+<input id="paired-nmr-file" type="file" accept=".csv,.tsv,.xlsx" hidden>
+<dialog id="paired-dialog" class="wide-dialog paired-dialog">
+ <form method="dialog"><header><h2>配对结构与NMR谱表</h2><button class="icon-button" aria-label="关闭参考配对">×</button></header></form>
+ <div id="paired-content"></div>
+</dialog>
+<input id="category-layout-file" type="file" accept=".json,application/json" hidden>
+<dialog id="category-layout-dialog" class="wide-dialog category-layout-dialog">
+ <form method="dialog"><header><h2>整理分类目录</h2><button class="icon-button" aria-label="关闭分类目录编辑">×</button></header></form>
+ <div id="category-layout-content"></div>
+</dialog>
+<dialog id="target-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2>添加结构</h2><button class="icon-button" aria-label="关闭目标编辑">×</button></header></form>
+ <div class="target-rule-choice"><label for="target-matching">这个目标要判断什么<select id="target-matching"><option value="substructure_presence">含有这个子结构</option><option value="exact_scaffold">整个骨架相同 · Murcko</option></select></label><p id="target-rule-description"></p></div>
+ <div class="target-editor-workspace"><section class="target-editor-main"><div class="editor-tabs"><button data-action="target-mode" data-value="draw" class="active">绘制结构</button><button data-action="target-mode" data-value="text">SMARTS / SMILES / MOL</button></div>
+ <div id="draw-area"><div class="editor-load"><input id="editor-smiles" placeholder="可先输入 SMILES，再继续绘制" aria-label="载入绘图的SMILES"><button data-action="editor-load">载入绘图</button></div><div id="structure-canvas"></div><p id="target-draw-help" class="input-hint">默认按图中元素与键匹配，不固定隐含氢或外部取代；需要限定 OH／COOH 等氢数时使用 SMARTS。</p></div>
+ <div id="target-text-area" hidden><label class="page-form-label" for="target-format">表达格式</label><select id="target-format"><option value="smarts">SMARTS 查询</option><option value="smiles">SMILES 结构</option><option value="mol">MOL 结构</option></select><textarea id="target-expression" spellcheck="false" aria-label="目标结构表达"></textarea></div>
+ <div class="target-options"><label>显示别名（可留空）<input id="target-alias" maxlength="100" placeholder="默认显示稳定 ID"></label><label class="check-option"><input id="target-stereo" type="checkbox">匹配立体约束</label></div><label class="check-option"><input id="target-cooccurrence" type="checkbox">若有不连通片段，同时要求所有片段出现</label>
+ </section><aside class="target-preview-panel"><h3>规则结构预览</h3><p id="target-preview-placeholder" class="input-hint">输入或绘制结构后，点击预览检查实际目标。</p><div id="target-preview-area" hidden><figure id="target-preview-source" class="target-preview-source" hidden><img id="target-source-image" alt="原输入结构中的骨架高亮"><figcaption>原输入结构 · 骨架已高亮</figcaption></figure><img id="target-preview-image" alt="后端验证的目标结构"><div><b id="target-preview-result-label">后端解析通过</b><p id="target-canonical" class="code"></p><small id="target-preview-semantics">这是新定义的子结构规则，不替代历史 412／584 定义。</small></div></div></aside></div><div id="target-error" class="error-text" role="alert"></div>
+ <footer><button data-action="target-preview">预览匹配规则</button><button data-action="target-save" class="primary">加入本次任务</button></footer>
+</dialog>
+<dialog id="quality-dialog" class="wide-dialog quality-import">
+ <form method="dialog"><header><h2 id="quality-title">参考库质量报告</h2><button class="icon-button" aria-label="关闭质量报告">×</button></header></form>
+ <div id="quality-content"></div>
+</dialog>
+<dialog id="task-scope-dialog" class="wide-dialog task-scope-dialog">
+ <form method="dialog"><header><h2>任务的比较范围</h2><button class="icon-button" aria-label="关闭比较范围">×</button></header></form>
+ <div id="task-scope-content"></div>
+</dialog>
+<dialog id="report-dialog" class="report-dialog">
+ <header><div><h2>导出分析报告</h2><p>保存本次分析的化学结论、观测与依据。</p></div><button class="icon-button" data-action="report-close" aria-label="关闭分析报告">×</button></header>
+ <div class="report-workspace"><aside id="report-settings" class="report-settings"></aside><div class="report-preview-area"><iframe id="report-preview" title="分析报告预览" sandbox="allow-same-origin allow-modals"></iframe></div></div>
+ <footer><div id="report-status" role="status" aria-live="polite"></div><button class="quiet" data-action="report-retry">重新读取</button><button class="quiet" data-action="report-manifest">来源JSON</button><button class="quiet" data-action="report-html">下载HTML</button><button class="primary" data-action="report-print">打印 / 保存PDF</button></footer>
+</dialog>
+<dialog id="preparation-dialog" class="preparation-dialog"><form method="dialog"><header><h2>准备参考片段索引</h2><button class="icon-button" aria-label="关闭片段准备">×</button></header></form><div id="preparation-content"></div><footer id="preparation-actions"></footer></dialog>
+<dialog id="task-preparation-dialog" class="task-preparation-dialog"><form method="dialog"><header><h2>准备结构任务</h2><button class="icon-button" aria-label="关闭任务准备">×</button></header></form><div id="task-preparation-content"></div><footer id="task-preparation-actions"></footer></dialog>
+<dialog id="source-archive-dialog" class="source-archive-dialog"><form method="dialog"><header><h2 id="source-archive-title">原文件与导入记录</h2><button class="icon-button" aria-label="关闭原文件记录">×</button></header></form><div id="source-archive-content"></div><footer><p id="source-archive-error" role="alert"></p><button id="source-archive-retry" data-action="source-retry" hidden>重新读取</button><button id="source-archive-manifest" data-action="source-manifest">下载导入记录</button></footer></dialog>
+<input id="matrix-reference-file" type="file" accept=".pfnmatrix" hidden>
+<input id="matrix-query-file" type="file" accept=".pfnmatrix" hidden>
+<dialog id="hierarchy-peak-dialog" class="wide-dialog">
+ <form method="dialog"><header><h2>录入 / 粘贴 NMR 峰表</h2><button class="icon-button" aria-label="关闭">×</button></header></form>
+ <form id="hierarchy-peak-form">
+  <label class="page-form-label" for="hierarchy-sample">样本名称</label><input id="hierarchy-sample" required maxlength="200">
+  <div class="nmr-editor-tools"><p>δC / ppm · 碳类型 · 关联 δH</p><label class="input-file-inline">CSV / TSV / JSON <input type="file" id="hierarchy-file" accept=".csv,.tsv,.txt,.json"></label></div>
+  <textarea id="hierarchy-peak-text" required spellcheck="false" rows="13" aria-label="NMR 峰表" placeholder="δC&#9;碳类型&#9;关联δH&#10;18.5&#9;CH3&#9;1.20&#10;68.2&#9;CH2&#9;3.20;3.45"></textarea>
+  <p id="hierarchy-peak-error" role="alert" class="error"></p>
+  <footer><button id="hierarchy-peak-apply" class="primary">检查并保存峰表</button></footer>
+ </form>
+</dialog>
+<dialog id="private-carbon-dialog" class="task-preparation-dialog">
+<form method="dialog"><header><h2>私有逐碳任务</h2><button class="icon-button" aria-label="关闭">×</button></header></form>
+<div id="private-carbon-content"></div>
+<footer><p id="private-carbon-error" role="alert"></p><button id="private-carbon-build" class="primary">构建任务</button></footer>
+</dialog>
+<dialog id="matrix-dialog" class="matrix-dialog"><form method="dialog"><header><h2>自定义特征与预测</h2><button class="icon-button" aria-label="关闭预计算特征">×</button></header></form><div id="matrix-content"></div><footer id="matrix-actions"></footer></dialog>
+<script src="/i18n-catalog.js" defer></script>
+<script src="/i18n.js" defer></script>
+<script src="/app.js" defer></script>
+<script src="/taxonomy.js" defer></script>
+<script src="/task-scope.js" defer></script>
+<script src="/navigation.js" defer></script>
+<script src="/atomic.js" defer></script>
+<script src="/nmr.js" defer></script>
+<script src="/tabular.js" defer></script>
+<script src="/plans.js" defer></script>
+<script src="/scaffolds.js" defer></script>
+<script src="/library.js" defer></script>
+<script src="/target-sets.js" defer></script>
+<script src="/quality.js" defer></script>
+<script src="/reference-files.js" defer></script>
+<script src="/source-archives.js" defer></script>
+<script src="/annotations.js" defer></script>
+<script src="/category-layouts.js" defer></script>
+<script src="/evaluation.js" defer></script>
+<script src="/calibration.js" defer></script>
+<script src="/decisions.js" defer></script>
+<script src="/results.js" defer></script>
+<script src="/reviews.js" defer></script>
+<script src="/recqc20.js" defer></script>
+<script src="/references.js" defer></script>
+<script src="/comparison.js" defer></script>
+<script src="/assets.js" defer></script>
+<script src="/models.js" defer></script>
+<script src="/history.js" defer></script>
+<script src="/runtime.js" defer></script>
+<script src="/drafts.js" defer></script>
+<script src="/analysis.js" defer></script>
+<script src="/manual-features.js" defer></script>
+<script src="/structural-features.js" defer></script>
+<script src="/reports.js" defer></script>
+<script src="/fragment-tasks.js" defer></script>
+<script src="/fragment-preparations.js" defer></script>
+<script src="/structural-library.js" defer></script>
+<script src="/task-preparations.js" defer></script>
+<script src="/matrix-features.js" defer></script>
+<script src="/task-builder.js" defer></script>
+<script src="/private-atomic.js" defer></script>
+<script src="/context-defaults.js" defer></script>
+<link rel="stylesheet" href="/corpus.css">
+<script src="/corpus.js" defer></script>
+<link rel="stylesheet" href="/hierarchy.css">
+<script src="/hierarchy.js" defer></script>
+</body></html>

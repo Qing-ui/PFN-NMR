@@ -1,0 +1,46 @@
+.hierarchy{max-width:1480px;margin:0 auto;padding:24px 32px 42px}
+.hierarchy .page-heading,.hierarchy-runbar,.hierarchy-match-heading{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hierarchy .page-heading h1{margin:0}
+.hierarchy-actions,.hierarchy-sample{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hierarchy-runbar{background:#f4f7f9;border:1px solid #d2dce3;padding:14px 16px;margin:16px 0;border-radius:8px;flex-wrap:wrap}
+.hierarchy-runbar label,.hierarchy-fields label{display:grid;gap:4px;font-size:13px;font-weight:600}
+.hierarchy-runbar input{min-width:190px}
+.hierarchy-sample span,.hierarchy-row small{color:#4d5f6b;font-size:13px}
+.hierarchy-grid{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px;align-items:start}
+.hierarchy-grid nav{display:flex;flex-direction:column;gap:2px;padding:6px;background:#eef2f5;border:1px solid #d2dce3;border-radius:8px}
+.hierarchy-row{display:grid;grid-template-columns:minmax(0,1fr) 36px;align-items:center}
+.hierarchy-row.current{background:white;box-shadow:0 0 0 1px #a9bac6 inset;border-radius:5px}
+.hierarchy-row button:first-child{text-align:left;background:transparent;border:0;padding:9px 12px;display:grid;gap:3px}
+.hierarchy-row button:last-child:only-child{grid-column:1/-1}
+.hierarchy-toggle-stage{padding:0;width:29px;height:29px;justify-self:center}
+.hierarchy-detail{background:#fff;border:1px solid #d2dce3;border-radius:8px;padding:18px;min-width:0}
+.hierarchy-detail h2{margin:0 0 12px;font-size:20px}
+.hierarchy-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px 14px;margin:10px 0}
+.hierarchy-scope{grid-column:1/-1}
+.hierarchy-fields :is(input,select),#hierarchy-peak-form :is(textarea,input:not([type=file])){width:100%;min-width:0;box-sizing:border-box}
+.hierarchy-targets{margin-top:16px;border-top:1px solid #d2dce3;padding-top:12px}
+.hierarchy-targets header{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.hierarchy-targets header strong{margin-right:auto}
+.hierarchy-targets ul{margin:7px 0 0;padding:0;max-height:240px;overflow:auto;list-style:none;border-top:1px solid #e7edf1}
+.hierarchy-targets li{display:flex;align-items:center;gap:8px;border-bottom:1px solid #e7edf1;padding:4px 0;min-height:32px}
+.hierarchy-targets li label{flex:1;display:flex;align-items:center;gap:9px}
+.hierarchy-targets li small{margin-left:auto;font-variant-numeric:tabular-nums;color:#435765}
+.hierarchy-targets li button{white-space:nowrap}
+.hierarchy-stage-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:18px}
+.hierarchy-stage-results section{border-top:2px solid #506e83;padding-top:8px}
+.hierarchy-stage-results h3{margin:0;font-size:14px}
+.hierarchy-stage-results li{padding:4px 0}
+.hierarchy-stage-results li label{display:flex;gap:7px;align-items:baseline}
+.hierarchy-stage-results li label input{flex-shrink:0}
+.hierarchy-stage-results li label span+span{margin-left:auto}
+.hierarchy-stage-results li span+span{float:right;margin-left:7px;font-variant-numeric:tabular-nums}
+.hierarchy-toggle{display:flex;align-items:center;gap:7px;margin:8px 0}
+.hierarchy-match-heading{padding:12px 0 8px;border-top:1px solid #d2dce3;margin-top:16px}
+.hierarchy-progress{border-left:4px solid #426783;background:#edf4f9;padding:9px 12px;margin-bottom:12px}
+.hierarchy-compounds{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.hierarchy-compounds article{border:1px solid #d2dce3;border-radius:5px;overflow:hidden}
+.hierarchy-compounds article img{display:block;width:100%;height:123px;object-fit:contain;background:#f5f7f8}
+.hierarchy-compounds article div{display:grid;gap:4px;padding:8px}
+.hierarchy-compounds article div strong{overflow-wrap:anywhere;font-size:13px}
+.hierarchy-compounds article div span{font-variant-numeric:tabular-nums}
+@media(max-width:850px){.hierarchy{padding:14px}.hierarchy-grid{grid-template-columns:1fr}.hierarchy-grid nav{flex-flow:row wrap}.hierarchy-row{min-width:104px}.hierarchy .page-heading{align-items:flex-start}}

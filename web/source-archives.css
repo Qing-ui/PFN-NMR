@@ -1,0 +1,25 @@
+.source-archive-dialog{width:min(1180px,95vw);max-width:95vw;padding:0;max-height:92vh}
+.source-pending-summary{border:1px solid var(--line);padding:15px 18px;margin:15px 0;font-size:12px;line-height:1.8}
+.source-pending-summary strong,.source-pending-summary span{display:block;overflow-wrap:anywhere}
+.source-pending-summary p{color:var(--muted);margin:3px 0 0}
+.source-archive-dialog>form>header{display:flex;align-items:center;justify-content:space-between;padding:22px 26px;border-bottom:1px solid var(--line);gap:20px}
+.source-archive-dialog>form>header h2{overflow-wrap:anywhere;margin:0;font-size:20px}
+#source-archive-content{min-height:230px;max-height:calc(92vh - 180px);overflow:auto}
+.source-archive-layout{display:grid;grid-template-columns:350px minmax(0,1fr)}
+.source-archive-files{background:var(--panel,#f5f7fa);border-right:1px solid var(--line);padding:25px}
+.source-archive-files>p,.source-archive-record>p,.source-mapping>p{font-size:12px;line-height:1.8;color:var(--muted);margin:9px 0 18px}
+.source-archive-files>section{border-top:1px solid var(--line);padding:21px 0}
+.source-archive-files h4{font-size:15px;overflow-wrap:anywhere;margin:9px 0}
+.source-archive-files section>span,.source-archive-files section>p{font-size:12px;color:var(--muted);margin-bottom:14px}
+.source-archive-record{padding:25px 30px;min-width:0}
+.source-import-settings,.source-mapping dl{margin:18px 0}
+.source-import-settings>div,.source-mapping dl>div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:18px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.source-import-settings dt,.source-mapping dt{color:var(--muted);overflow-wrap:anywhere}
+.source-import-settings dd,.source-mapping dd{margin:0;overflow-wrap:anywhere}
+.source-archive-dialog code{display:block;overflow-wrap:anywhere;font:11px/1.7 Consolas,monospace;margin:12px 0}
+.source-archive-dialog details{margin-top:18px;font-size:12px;color:var(--muted)}
+.source-mapping{border-top:1px solid var(--line);padding-top:18px}
+.source-archive-status{padding:32px;line-height:1.9}
+.source-archive-dialog>footer{display:flex;justify-content:space-between;align-items:center;gap:18px;border-top:1px solid var(--line);padding:17px 26px}
+#source-archive-error{color:#8c4222;overflow-wrap:anywhere;margin:0}
+@media(max-width:1050px){.source-archive-layout{grid-template-columns:285px minmax(0,1fr)}.source-archive-files,.source-archive-record{padding:20px}.source-import-settings>div,.source-mapping dl>div{grid-template-columns:100px minmax(0,1fr);gap:10px}}

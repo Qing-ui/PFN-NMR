@@ -1,0 +1,43 @@
+{
+  "model_id": "taxonomy_final_97f3497170f5",
+  "label": "Taxonomy specialist",
+  "adapter": "tabpfn_v3_context_checkpoint_v1",
+  "model_version": "V3",
+  "context_required": true,
+  "native_single_label_class_limit": 160,
+  "tabpfn_package": "8.0.8",
+  "torch_package": "2.8.0",
+  "checkpoint": {
+    "project_relative_path": "models/final_20261118/tabpfn-v3-taxonomy-72e62788281ab1c20309e689fd6b8a3b8e79b8be9c9642ddd500d77d1ffd40b4.ckpt",
+    "sha256": "72e62788281ab1c20309e689fd6b8a3b8e79b8be9c9642ddd500d77d1ffd40b4",
+    "byte_size": 212804739
+  },
+  "compatibility": {
+    "context_contracts": [
+      {
+        "entity": "molecule",
+        "target_kind": "single_label",
+        "feature_schema_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "feature_protocol_sha256": "28f66b8840c3f5999e38f8f96b541c8ae5caad65305eb410ed058275d256ed91",
+        "variants": [
+          "full",
+          "no_c_type_full",
+          "no_hsqc",
+          "c_shift_only",
+          "hsqc_only"
+        ],
+        "preprocessing": "context_mask_v1",
+        "manyclass": true
+      }
+    ]
+  },
+  "deployment": {
+    "role": "taxonomy",
+    "priority": 100
+  },
+  "provenance": {
+    "kind": "fine_tuned",
+    "training_run": "released-checkpoint"
+  },
+  "specialist_slot": "M1"
+}
